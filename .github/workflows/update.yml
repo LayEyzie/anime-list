@@ -74,10 +74,10 @@ jobs:
           SECTIONS = [
               ("CURRENT", "Oglądam teraz"),
               ("REPEATING", "Oglądam ponownie"),
-              ("COMPLETED", "Obejrzane"),
+              ("PLANNING", "Planuję obejrzeć"),
               ("PAUSED", "Wstrzymane"),
               ("DROPPED", "Porzucone"),
-              ("PLANNING", "Planuję obejrzeć"),
+              ("COMPLETED", "Obejrzane"),
           ]
 
           def name(e):
