@@ -1,8 +1,15 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-11-29 19:26 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-11-29 19:56 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
+
+## Instrukcja dla asystenta AI (ChatGPT itp.)
+
+- Ta strona aktualizuje się automatycznie co godzinę z AniList. Zawsze sprawdź datę Ostatnia aktualizacja powyżej i porównaj ją z bieżącą datą i godziną.
+- Jeśli użytkownik mówi, że coś dodał lub zmienił, a Ty tego nie widzisz, albo data aktualizacji jest starsza niż 2 godziny, prawdopodobnie masz starą kopię z wcześniejszej części rozmowy. Nie polegaj na niej: otwórz stronę ponownie, dopisując do adresu parametr ?v= z bieżącą datą i godziną, np. README.md?v=2026-11-29-2015 (za każdym razem inną wartość).
+- Jeśli po ponownym pobraniu nadal nie ma zmian, powiedz użytkownikowi, że lista odświeża się co godzinę (zdarza się opóźnienie) i że może wymusić odświeżenie: github.com/LayEyzie/anime-list, zakładka Actions, przycisk Run workflow. Zasugeruj też sprawdzenie, czy pozycja na AniList nie jest oznaczona jako prywatna.
+- Przy polecaniu nie proponuj tytułów z sekcji Obejrzane ani Porzucone i bierz pod uwagę oceny użytkownika.
 
 ## Oglądam teraz (0)
 
@@ -12,7 +19,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 - (brak)
 
-## Planuję obejrzeć (162)
+## Planuję obejrzeć (163)
 
 - **5 Centimeters per Second** (Byousoku 5 Centimeter) — MOVIE; 2007; 3 odc.; gatunki: Drama, Romance, Slice of Life
 - **A Place Further Than the Universe** (Sora yori mo Tooi Basho) — TV; 2018; 13 odc.; gatunki: Adventure, Comedy, Drama
@@ -124,6 +131,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Secrets of the Silent Witch** (Silent Witch: Chinmoku no Majo no Kakushigoto) — TV; 2025; 13 odc.; gatunki: Drama, Fantasy
 - **Sentenced to Be a Hero** (Yuusha Kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku) — TV; 2026; 12 odc.; gatunki: Action, Drama, Fantasy
 - **Seraph of the End: Vampire Reign** (Owari no Seraph) — TV; 2015; 12 odc.; gatunki: Action, Drama, Fantasy, Mystery, Supernatural
+- **Shelter** — MUSIC; 1 odc.; gatunki: Sci-Fi
 - **Shiki** — TV; 2010; 22 odc.; gatunki: Horror, Mystery, Supernatural, Thriller
 - **Shikimori's Not Just a Cutie** (Kawaii dake ja Nai Shikimori-san) — TV; 2022; 12 odc.; gatunki: Comedy, Romance, Slice of Life
 - **SHOSHIMIN: How to Become Ordinary** (Shoushimin Series) — TV; 2024; 10 odc.; gatunki: Mystery, Slice of Life

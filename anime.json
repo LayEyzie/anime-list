@@ -1,6 +1,6 @@
 {
  "user": "LayEyzie",
- "updated": "2026-11-29 19:26",
+ "updated": "2026-11-29 19:56",
  "current": [],
  "repeating": [],
  "planning": [
@@ -1723,6 +1723,19 @@
     "Supernatural"
    ],
    "url": "https://anilist.co/anime/20829"
+  },
+  {
+   "title": "Shelter",
+   "romaji": "Shelter",
+   "progress": 0,
+   "episodes": 1,
+   "score": null,
+   "format": "MUSIC",
+   "year": null,
+   "genres": [
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/97731"
   },
   {
    "title": "Shiki",
