@@ -1,6 +1,6 @@
 {
  "user": "LayEyzie",
- "updated": "2026-11-29 18:46",
+ "updated": "2026-11-29 19:24",
  "current": [],
  "repeating": [],
  "completed": [
@@ -1933,6 +1933,21 @@
    "url": "https://anilist.co/anime/20755"
   },
   {
+   "title": "ASTRA LOST IN SPACE",
+   "romaji": "Kanata no Astra",
+   "progress": 0,
+   "episodes": 12,
+   "score": null,
+   "format": "TV",
+   "year": 2019,
+   "genres": [
+    "Adventure",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/107663"
+  },
+  {
    "title": "Aura",
    "romaji": "AURA: Maryuuinkouga Saigo no Tatakai",
    "progress": 0,
@@ -1963,6 +1978,21 @@
     "Thriller"
    ],
    "url": "https://anilist.co/anime/21665"
+  },
+  {
+   "title": "Baccano!",
+   "romaji": "Baccano!",
+   "progress": 0,
+   "episodes": 13,
+   "score": null,
+   "format": "TV",
+   "year": 2007,
+   "genres": [
+    "Action",
+    "Mystery",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/2251"
   },
   {
    "title": "Bakemonogatari",
@@ -2031,6 +2061,21 @@
     "Fantasy"
    ],
    "url": "https://anilist.co/anime/97940"
+  },
+  {
+   "title": "Blood Blockade Battlefront",
+   "romaji": "Kekkai Sensen",
+   "progress": 0,
+   "episodes": 12,
+   "score": null,
+   "format": "TV",
+   "year": 2015,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/20727"
   },
   {
    "title": "Blue Box",
@@ -2469,6 +2514,24 @@
    "url": "https://anilist.co/anime/208044"
   },
   {
+   "title": "From the New World",
+   "romaji": "Shinsekai yori",
+   "progress": 0,
+   "episodes": 25,
+   "score": null,
+   "format": "TV",
+   "year": 2012,
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery",
+    "Psychological",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/13125"
+  },
+  {
    "title": "Fruits Basket (2019)",
    "romaji": "Fruits Basket: 1st Season",
    "progress": 0,
@@ -2543,6 +2606,22 @@
     "Romance"
    ],
    "url": "https://anilist.co/anime/17895"
+  },
+  {
+   "title": "Great Pretender",
+   "romaji": "GREAT PRETENDER",
+   "progress": 0,
+   "episodes": 23,
+   "score": null,
+   "format": "ONA",
+   "year": 2020,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/110349"
   },
   {
    "title": "Grimgar of Fantasy and Ash",
@@ -3258,6 +3337,22 @@
    "url": "https://anilist.co/anime/150672"
   },
   {
+   "title": "Outlaw Star",
+   "romaji": "Seihou Bukyou Outlaw Star",
+   "progress": 0,
+   "episodes": 24,
+   "score": null,
+   "format": "TV",
+   "year": 1998,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/400"
+  },
+  {
    "title": "Patema Inverted",
    "romaji": "Sakasama no Patema",
    "progress": 0,
@@ -3853,6 +3948,20 @@
    "url": "https://anilist.co/anime/112301"
   },
   {
+   "title": "The Orbital Children",
+   "romaji": "Chikyuugai Shounen Shoujo",
+   "progress": 0,
+   "episodes": 6,
+   "score": null,
+   "format": "ONA",
+   "year": 2022,
+   "genres": [
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/101705"
+  },
+  {
    "title": "The Quintessential Quintuplets",
    "romaji": "Go-toubun no Hanayome",
    "progress": 0,
@@ -4046,6 +4155,21 @@
     "Romance"
    ],
    "url": "https://anilist.co/anime/187942"
+  },
+  {
+   "title": "Undead Murder Farce",
+   "romaji": "Undead Girl Murder Farce",
+   "progress": 0,
+   "episodes": 13,
+   "score": null,
+   "format": "TV",
+   "year": 2023,
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/162983"
   },
   {
    "title": "Vampire in the Garden",

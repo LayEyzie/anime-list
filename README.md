@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-11-29 18:46 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-11-29 19:24 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -136,7 +136,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Knights of Sidonia: Love Woven in the Stars** (Sidonia no Kishi: Ai Tsumugu Hoshi) — MOVIE; 2021; obejrzane odc.: 0/1; gatunki: Action, Drama, Mecha, Sci-Fi
 - **Sidonia no Kishi Movie** — MOVIE; 2015; obejrzane odc.: 0/1; gatunki: Action, Fantasy, Mecha, Sci-Fi, Supernatural
 
-## Planuję obejrzeć (154)
+## Planuję obejrzeć (162)
 
 - **5 Centimeters per Second** (Byousoku 5 Centimeter) — MOVIE; 2007; 3 odc.; gatunki: Drama, Romance, Slice of Life
 - **A Place Further Than the Universe** (Sora yori mo Tooi Basho) — TV; 2018; 13 odc.; gatunki: Adventure, Comedy, Drama
@@ -146,12 +146,15 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Angels of Death** (Satsuriku no Tenshi) — TV; 2018; 12 odc.; gatunki: Action, Adventure, Horror, Psychological, Thriller
 - **Apocalypse Hotel** — TV; 2025; 12 odc.; gatunki: Comedy, Sci-Fi, Slice of Life
 - **Assassination Classroom** (Ansatsu Kyoushitsu) — TV; 2015; 22 odc.; gatunki: Action, Comedy, Drama, Supernatural
+- **ASTRA LOST IN SPACE** (Kanata no Astra) — TV; 2019; 12 odc.; gatunki: Adventure, Mystery, Sci-Fi
 - **Aura** (AURA: Maryuuinkouga Saigo no Tatakai) — MOVIE; 2013; 1 odc.; gatunki: Comedy, Drama, Romance
 - **B: The Beginning** — ONA; 2018; 12 odc.; gatunki: Action, Mystery, Psychological, Supernatural, Thriller
+- **Baccano!** — TV; 2007; 13 odc.; gatunki: Action, Mystery, Supernatural
 - **Bakemonogatari** — TV; 2009; 15 odc.; gatunki: Comedy, Drama, Mystery, Psychological, Romance, Supernatural
 - **Beyond the Boundary** (Kyoukai no Kanata) — TV; 2013; 12 odc.; gatunki: Action, Drama, Fantasy, Slice of Life, Supernatural
 - **Black Butler** (Kuroshitsuji) — TV; 2008; 24 odc.; gatunki: Action, Comedy, Fantasy, Mystery, Supernatural
 - **Black Clover** — TV; 2017; 170 odc.; gatunki: Action, Adventure, Comedy, Fantasy
+- **Blood Blockade Battlefront** (Kekkai Sensen) — TV; 2015; 12 odc.; gatunki: Action, Comedy, Supernatural
 - **Blue Box** (Ao no Hako) — ONA; 2024; 25 odc.; gatunki: Romance, Slice of Life, Sports
 - **Blue Spring Ride** (Ao Haru Ride) — TV; 2014; 12 odc.; gatunki: Drama, Romance, Slice of Life
 - **Bungo Stray Dogs** (Bungou Stray Dogs) — TV; 2016; 12 odc.; gatunki: Action, Comedy, Mystery, Supernatural
@@ -180,11 +183,13 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Fool Night** — ONA; 2026; 12 odc.; gatunki: Drama, Psychological, Sci-Fi, Thriller
 - **Free Fire Daybreak** — 2027; gatunki: Action
 - **From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage** (Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Bouken-roku) — ONA; 2026; 12 odc.; gatunki: Action, Adventure, Fantasy
+- **From the New World** (Shinsekai yori) — TV; 2012; 25 odc.; gatunki: Drama, Horror, Mystery, Psychological, Sci-Fi, Supernatural
 - **Fruits Basket (2019)** (Fruits Basket: 1st Season) — TV; 2019; 25 odc.; gatunki: Comedy, Drama, Romance, Slice of Life, Supernatural
 - **Gachiakuta** — TV; 2025; 24 odc.; gatunki: Action, Drama, Fantasy
 - **Girls und Panzer** — TV; 2012; 12 odc.; gatunki: Action, Comedy, Sports
 - **GOBLIN SLAYER** (Goblin Slayer) — TV; 2018; 12 odc.; gatunki: Action, Adventure, Fantasy
 - **Golden Time** — TV; 2013; 24 odc.; gatunki: Drama, Romance
+- **Great Pretender** (GREAT PRETENDER) — ONA; 2020; 23 odc.; gatunki: Action, Comedy, Drama, Thriller
 - **Grimgar of Fantasy and Ash** (Hai to Gensou no Grimgar) — TV; 2016; 12 odc.; gatunki: Action, Adventure, Drama, Fantasy
 - **GROTESQQQUE** — MOVIE; 2026; 3 odc.; gatunki: Action, Comedy, Drama, Sci-Fi, Slice of Life, Supernatural
 - **Guilty Crown** — TV; 2011; 22 odc.; gatunki: Action, Drama, Mecha, Psychological, Romance, Sci-Fi
@@ -231,6 +236,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Oh Boy, Was I Wrong About Her** (Tenkousaki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi datta Ken) — TV; 2026; 12 odc.; gatunki: Comedy, Romance
 - **Orb: On the Movements of the Earth** (Chi. Chikyuu no Undou ni Tsuite) — TV; 2024; 25 odc.; gatunki: Drama, Psychological
 - **OSHI NO KO** ([Oshi no Ko]) — TV; 2023; 11 odc.; gatunki: Drama, Mystery, Psychological, Supernatural
+- **Outlaw Star** (Seihou Bukyou Outlaw Star) — TV; 1998; 24 odc.; gatunki: Action, Adventure, Comedy, Sci-Fi
 - **Patema Inverted** (Sakasama no Patema) — MOVIE; 2013; 1 odc.; gatunki: Adventure, Romance, Sci-Fi
 - **Plastic Memories** — TV; 2015; 13 odc.; gatunki: Drama, Romance, Sci-Fi, Slice of Life
 - **Plunderer** — TV; 2020; 24 odc.; gatunki: Action, Adventure, Comedy, Drama, Ecchi, Fantasy, Romance
@@ -269,6 +275,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **The Future Diary** (Mirai Nikki) — TV; 2011; 26 odc.; gatunki: Action, Horror, Mystery, Psychological, Supernatural, Thriller
 - **The Guy She Was Interested In Wasn't a Guy At All** (Ki ni Natteru Hito ga Otoko ja Nakatta) — TV; 2027; gatunki: Music, Romance
 - **The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants** (Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou) — TV; 2020; 13 odc.; gatunki: Action, Comedy, Fantasy
+- **The Orbital Children** (Chikyuugai Shounen Shoujo) — ONA; 2022; 6 odc.; gatunki: Adventure, Sci-Fi
 - **The Quintessential Quintuplets** (Go-toubun no Hanayome) — TV; 2019; 12 odc.; gatunki: Comedy, Drama, Romance, Slice of Life
 - **The Ramparts of Ice** (Koori no Jouheki) — TV; 2026; 14 odc.; gatunki: Comedy, Drama, Romance, Slice of Life
 - **THE RIBBON HERO** — MOVIE; 2026; 1 odc.; gatunki: Action, Fantasy, Mahou Shoujo
@@ -282,6 +289,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **TONIKAWA: Over The Moon For You** (Tonikaku Kawaii) — TV; 2020; 12 odc.; gatunki: Comedy, Romance, Slice of Life
 - **Tsukimonogatari** — TV; 2014; 4 odc.; gatunki: Comedy, Ecchi, Mystery, Supernatural
 - **Tune In to the Midnight Heart** (Mayonaka Heart Tune) — TV; 2026; 12 odc.; gatunki: Comedy, Romance
+- **Undead Murder Farce** (Undead Girl Murder Farce) — TV; 2023; 13 odc.; gatunki: Drama, Mystery, Supernatural
 - **Vampire in the Garden** — ONA; 2022; 5 odc.; gatunki: Action, Adventure, Drama, Fantasy, Music, Sci-Fi
 - **Violet Evergarden** — TV; 2018; 13 odc.; gatunki: Drama, Fantasy, Slice of Life
 - **Weathering With You** (Tenki no Ko) — MOVIE; 2019; 1 odc.; gatunki: Drama, Romance, Slice of Life, Supernatural
