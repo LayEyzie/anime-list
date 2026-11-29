@@ -1,7 +1,23 @@
 {
  "user": "LayEyzie",
- "updated": "2026-11-29 19:56",
- "current": [],
+ "updated": "2026-11-29 21:20",
+ "current": [
+  {
+   "title": "ASTRA LOST IN SPACE",
+   "romaji": "Kanata no Astra",
+   "progress": 1,
+   "episodes": 12,
+   "score": null,
+   "format": "TV",
+   "year": 2019,
+   "genres": [
+    "Adventure",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/107663"
+  }
+ ],
  "repeating": [],
  "planning": [
   {
@@ -128,21 +144,6 @@
     "Supernatural"
    ],
    "url": "https://anilist.co/anime/20755"
-  },
-  {
-   "title": "ASTRA LOST IN SPACE",
-   "romaji": "Kanata no Astra",
-   "progress": 0,
-   "episodes": 12,
-   "score": null,
-   "format": "TV",
-   "year": 2019,
-   "genres": [
-    "Adventure",
-    "Mystery",
-    "Sci-Fi"
-   ],
-   "url": "https://anilist.co/anime/107663"
   },
   {
    "title": "Aura",

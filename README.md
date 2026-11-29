@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-11-29 19:56 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-11-29 21:20 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -11,15 +11,15 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - Jeśli po ponownym pobraniu nadal nie ma zmian, powiedz użytkownikowi, że lista odświeża się co godzinę (zdarza się opóźnienie) i że może wymusić odświeżenie: github.com/LayEyzie/anime-list, zakładka Actions, przycisk Run workflow. Zasugeruj też sprawdzenie, czy pozycja na AniList nie jest oznaczona jako prywatna.
 - Przy polecaniu nie proponuj tytułów z sekcji Obejrzane ani Porzucone i bierz pod uwagę oceny użytkownika.
 
-## Oglądam teraz (0)
+## Oglądam teraz (1)
 
-- (brak)
+- **ASTRA LOST IN SPACE** (Kanata no Astra) — TV; 2019; obejrzane odc.: 1/12; gatunki: Adventure, Mystery, Sci-Fi
 
 ## Oglądam ponownie (0)
 
 - (brak)
 
-## Planuję obejrzeć (163)
+## Planuję obejrzeć (162)
 
 - **5 Centimeters per Second** (Byousoku 5 Centimeter) — MOVIE; 2007; 3 odc.; gatunki: Drama, Romance, Slice of Life
 - **A Place Further Than the Universe** (Sora yori mo Tooi Basho) — TV; 2018; 13 odc.; gatunki: Adventure, Comedy, Drama
@@ -29,7 +29,6 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Angels of Death** (Satsuriku no Tenshi) — TV; 2018; 12 odc.; gatunki: Action, Adventure, Horror, Psychological, Thriller
 - **Apocalypse Hotel** — TV; 2025; 12 odc.; gatunki: Comedy, Sci-Fi, Slice of Life
 - **Assassination Classroom** (Ansatsu Kyoushitsu) — TV; 2015; 22 odc.; gatunki: Action, Comedy, Drama, Supernatural
-- **ASTRA LOST IN SPACE** (Kanata no Astra) — TV; 2019; 12 odc.; gatunki: Adventure, Mystery, Sci-Fi
 - **Aura** (AURA: Maryuuinkouga Saigo no Tatakai) — MOVIE; 2013; 1 odc.; gatunki: Comedy, Drama, Romance
 - **B: The Beginning** — ONA; 2018; 12 odc.; gatunki: Action, Mystery, Psychological, Supernatural, Thriller
 - **Baccano!** — TV; 2007; 13 odc.; gatunki: Action, Mystery, Supernatural
