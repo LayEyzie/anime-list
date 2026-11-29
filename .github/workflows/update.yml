@@ -2,7 +2,7 @@ name: Aktualizacja listy anime z AniList
 
 on:
   schedule:
-    - cron: "23 */4 * * *"   # co 4 godziny
+    - cron: "7 * * * *"   # co godzine
   workflow_dispatch:          # przycisk "Run workflow" do ręcznego uruchomienia
 
 permissions:
