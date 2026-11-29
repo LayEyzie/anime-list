@@ -1,0 +1,294 @@
+# Lista anime użytkownika LayEyzie (AniList)
+
+Ostatnia aktualizacja: 2026-11-29 18:46 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+
+Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
+
+## Oglądam teraz (0)
+
+- (brak)
+
+## Oglądam ponownie (0)
+
+- (brak)
+
+## Obejrzane (110)
+
+- **86 EIGHTY-SIX** (86: Eighty Six) — TV; 2021; 11 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
+- **86 EIGHTY-SIX Part 2** (86: Eighty Six Part 2) — TV; 2021; 12 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
+- **A Silent Voice** (Koe no Katachi) — MOVIE; 2016; 1 odc.; moja ocena: 10/10; gatunki: Drama, Romance, Slice of Life
+- **Frieren: Beyond Journey’s End** (Sousou no Frieren) — TV; 2023; 28 odc.; moja ocena: 10/10; gatunki: Adventure, Drama, Fantasy
+- **Rascal Does Not Dream of a Dreaming Girl** (Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai) — MOVIE; 2019; 1 odc.; moja ocena: 10/10; gatunki: Drama, Psychological, Romance, Supernatural
+- **Rascal Does Not Dream of a Knapsack Kid** (Seishun Buta Yarou wa Randoseru Girl no Yume wo Minai) — MOVIE; 2023; 1 odc.; moja ocena: 10/10; gatunki: Drama, Psychological, Romance, Supernatural
+- **Rascal Does Not Dream of a Sister Venturing Out** (Seishun Buta Yarou wa Odekake Sister no Yume wo Minai) — MOVIE; 2023; 1 odc.; moja ocena: 10/10; gatunki: Drama, Psychological, Supernatural
+- **Rascal Does Not Dream of Bunny Girl Senpai** (Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai) — TV; 2018; 13 odc.; moja ocena: 10/10; gatunki: Comedy, Drama, Mystery, Psychological, Romance, Supernatural
+- **Your Name.** (Kimi no Na wa.) — MOVIE; 2016; 1 odc.; moja ocena: 10/10; gatunki: Drama, Romance, Supernatural
+- **Frieren: Beyond Journey’s End Season 2** (Sousou no Frieren 2nd Season) — TV; 2026; 10 odc.; moja ocena: 9.8/10; gatunki: Adventure, Drama, Fantasy
+- **Call of the Night Season 2** (Yofukashi no Uta Season 2) — TV; 2025; 12 odc.; moja ocena: 9.5/10; gatunki: Comedy, Psychological, Romance, Slice of Life, Supernatural
+- **DARLING in the FRANXX** (Darling in the Franxx) — TV; 2018; 24 odc.; moja ocena: 9.5/10; gatunki: Action, Drama, Mecha, Psychological, Romance, Sci-Fi
+- **Lycoris Recoil** — TV; 2022; 13 odc.; moja ocena: 9.5/10; gatunki: Action, Slice of Life
+- **Lycoris Recoil -Friends are thieves of time.-** (Lycoris Recoil: Friends are thieves of time.) — ONA; 2025; 6 odc.; moja ocena: 9.5/10; gatunki: Comedy, Slice of Life
+- **Solo Leveling Season 2 -Arise from the Shadow-** (Ore dake Level Up na Ken: Season 2 - Arise from the Shadow) — TV; 2025; 13 odc.; moja ocena: 9.5/10; gatunki: Action, Adventure, Fantasy
+- **Tengoku Daimakyo** (Tengoku Daimakyou) — TV; 2023; 13 odc.; moja ocena: 9.5/10; gatunki: Adventure, Mystery, Sci-Fi, Thriller
+- **Summer Time Rendering** (Summer Time Render) — TV; 2022; 25 odc.; moja ocena: 9.3/10; gatunki: Action, Drama, Mystery, Supernatural, Thriller
+- **Call of the Night** (Yofukashi no Uta) — TV; 2022; 13 odc.; moja ocena: 9.2/10; gatunki: Comedy, Psychological, Romance, Slice of Life, Supernatural
+- **Hell’s Paradise** (Jigokuraku) — TV; 2023; 13 odc.; moja ocena: 9.2/10; gatunki: Action, Adventure, Mystery, Supernatural
+- **Hell’s Paradise Season 2** (Jigokuraku 2nd Season) — TV; 2026; 12 odc.; moja ocena: 9.2/10; gatunki: Action, Adventure, Mystery, Supernatural
+- **Steins;Gate The Movie – Load Region of Déjà Vu** (Steins;Gate: Fuka Ryouiki no Déjà vu) — MOVIE; 2013; 1 odc.; moja ocena: 9.2/10; gatunki: Drama, Romance, Sci-Fi, Thriller
+- **Terror in Resonance** (Zankyou no Terror) — TV; 2014; 11 odc.; moja ocena: 9.2/10; gatunki: Drama, Mystery, Psychological, Thriller
+- **That Time I Got Reincarnated as a Slime Season 2 Part 2** (Tensei Shitara Slime Datta Ken 2nd Season Part 2) — TV; 2021; 12 odc.; moja ocena: 9.2/10; gatunki: Action, Adventure, Comedy, Fantasy
+- **That Time I Got Reincarnated as a Slime the Movie: Scarlet Bond** (Tensei Shitara Slime Datta Ken: Guren no Kizuna-hen) — MOVIE; 2022; 1 odc.; moja ocena: 9.2/10; gatunki: Action, Adventure, Comedy, Fantasy
+- **Kiznaiver** — TV; 2016; 12 odc.; moja ocena: 9/10; gatunki: Drama, Romance, Sci-Fi
+- **Orange** (orange) — TV; 2016; 13 odc.; moja ocena: 9/10; gatunki: Drama, Romance, Supernatural
+- **Rascal Does Not Dream of Santa Claus** (Seishun Buta Yarou wa Santa Claus no Yume wo Minai) — TV; 2025; 13 odc.; moja ocena: 9/10; gatunki: Drama, Mystery, Psychological, Romance, Supernatural
+- **Steins;Gate** — TV; 2011; 24 odc.; moja ocena: 9/10; gatunki: Drama, Psychological, Sci-Fi, Thriller
+- **Steins;Gate: Egoistic Poriomania** (Steins;Gate: Oukoubakko no Poriomania) — OVA; 2012; 1 odc.; moja ocena: 9/10; gatunki: Comedy, Romance, Sci-Fi
+- **That Time I Got Reincarnated as a Slime Season 2** (Tensei Shitara Slime Datta Ken 2nd Season) — TV; 2021; 12 odc.; moja ocena: 9/10; gatunki: Action, Adventure, Comedy, Fantasy
+- **That Time I Got Reincarnated as a Slime: Visions of Coleus** (Tensei Shitara Slime Datta Ken: Coleus no Yume) — OVA; 2023; 3 odc.; moja ocena: 9/10; gatunki: Action, Adventure, Comedy, Fantasy
+- **Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs Season 2** (Otomege Sekai wa Mob ni Kibishii Sekai desu 2) — TV; 2026; 12 odc.; moja ocena: 9/10; gatunki: Action, Fantasy, Mecha, Romance
+- **TSUKIMICHI -Moonlit Fantasy-** (Tsuki ga Michibiku Isekai Douchuu) — TV; 2021; 12 odc.; moja ocena: 9/10; gatunki: Action, Adventure, Comedy, Fantasy
+- **TSUKIMICHI -Moonlit Fantasy- Season 2** (Tsuki ga Michibiku Isekai Douchuu 2nd Season) — TV; 2024; 25 odc.; moja ocena: 9/10; gatunki: Action, Adventure, Comedy, Fantasy
+- **Charlotte** — TV; 2015; 13 odc.; moja ocena: 8.9/10; gatunki: Comedy, Drama, Romance, Sci-Fi, Supernatural
+- **Classroom of the Elite 4th Season: Second Year, First Semester** (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season 2-nensei-hen Ichi Gakki) — TV; 2026; 16 odc.; moja ocena: 8.9/10; gatunki: Drama, Psychological
+- **Classroom of the Elite Season 3** (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 3rd Season) — TV; 2024; 13 odc.; moja ocena: 8.9/10; gatunki: Drama, Psychological
+- **Kill la Kill** — TV; 2013; 24 odc.; moja ocena: 8.9/10; gatunki: Action, Comedy, Ecchi
+- **Noragami Aragoto** (Noragami ARAGOTO) — TV; 2015; 13 odc.; moja ocena: 8.9/10; gatunki: Action, Adventure, Comedy, Supernatural
+- **Toradora!** — TV; 2008; 25 odc.; moja ocena: 8.9/10; gatunki: Comedy, Drama, Romance, Slice of Life
+- **WIND BREAKER** — TV; 2024; 13 odc.; moja ocena: 8.9/10; gatunki: Action, Comedy, Drama
+- **WIND BREAKER Season 2** — TV; 2025; 12 odc.; moja ocena: 8.9/10; gatunki: Action, Comedy, Drama
+- **Fate/stay night: Unlimited Blade Works** — TV; 2014; 13 odc.; moja ocena: 8.8/10; gatunki: Action, Fantasy, Supernatural
+- **Love, Chunibyo & Other Delusions: Take on Me** (Chuunibyou demo Koi ga Shitai!: Take On Me) — MOVIE; 2018; 1 odc.; moja ocena: 8.8/10; gatunki: Comedy, Drama, Romance, Slice of Life
+- **Noragami** — TV; 2014; 12 odc.; moja ocena: 8.8/10; gatunki: Action, Adventure, Comedy, Supernatural
+- **Orange: Future** (orange: Mirai) — MOVIE; 2016; 1 odc.; moja ocena: 8.8/10; gatunki: Drama, Psychological, Romance, Sci-Fi, Supernatural
+- **The Eminence in Shadow** (Kage no Jitsuryokusha ni Naritakute!) — TV; 2022; 20 odc.; moja ocena: 8.8/10; gatunki: Action, Comedy, Fantasy
+- **The Eminence in Shadow Season 2** (Kage no Jitsuryokusha ni Naritakute! 2nd season) — TV; 2023; 12 odc.; moja ocena: 8.8/10; gatunki: Action, Comedy, Fantasy
+- **JUJUTSU KAISEN 0** (Jujutsu Kaisen 0) — MOVIE; 2021; 1 odc.; moja ocena: 8.7/10; gatunki: Action, Supernatural
+- **JUJUTSU KAISEN Season 3: The Culling Game Part 1** (Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen) — TV; 2026; 12 odc.; moja ocena: 8.7/10; gatunki: Action, Drama, Supernatural
+- **Love, Chunibyo & Other Delusions - Heart Throb -** (Chuunibyou demo Koi ga Shitai! Ren) — TV; 2014; 12 odc.; moja ocena: 8.7/10; gatunki: Comedy, Drama, Romance, Slice of Life
+- **My Teen Romantic Comedy SNAFU Climax!** (Yahari Ore no Seishun Love Come wa Machigatteiru. Kan) — TV; 2020; 12 odc.; moja ocena: 8.7/10; gatunki: Comedy, Drama, Romance, Slice of Life
+- **My Teen Romantic Comedy SNAFU TOO!** (Yahari Ore no Seishun Love Come wa Machigatteiru. Zoku) — TV; 2015; 13 odc.; moja ocena: 8.7/10; gatunki: Comedy, Drama, Romance, Slice of Life
+- **Vivy -Fluorite Eye's Song-** (Vivy: Fluorite Eye’s Song) — TV; 2021; 13 odc.; moja ocena: 8.7/10; gatunki: Action, Drama, Music, Sci-Fi, Thriller
+- **Alya Sometimes Hides Her Feelings in Russian** (Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san) — TV; 2024; 12 odc.; moja ocena: 8.6/10; gatunki: Comedy, Romance, Slice of Life
+- **Another** — TV; 2012; 12 odc.; moja ocena: 8.6/10; gatunki: Horror, Mystery, Psychological, Supernatural, Thriller
+- **Classroom of the Elite Season 2** (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season) — TV; 2022; 13 odc.; moja ocena: 8.6/10; gatunki: Drama, Mystery, Psychological
+- **Fate/Zero Season 2** (Fate/Zero 2nd Season) — TV; 2012; 12 odc.; moja ocena: 8.6/10; gatunki: Action, Drama, Fantasy, Supernatural
+- **KONOSUBA -An Explosion on This Wonderful World!** (Kono Subarashii Sekai ni Bakuen wo!) — TV; 2023; 12 odc.; moja ocena: 8.6/10; gatunki: Adventure, Comedy, Fantasy
+- **Lord of Mysteries** (Guimi Zhi Zhu: Xiaochou Pian) — ONA; 2025; 13 odc.; moja ocena: 8.6/10; gatunki: Action, Drama, Fantasy, Mystery, Supernatural, Thriller
+- **Love, Chunibyo & Other Delusions** (Chuunibyou demo Koi ga Shitai!) — TV; 2012; 12 odc.; moja ocena: 8.6/10; gatunki: Comedy, Drama, Romance, Slice of Life
+- **Love, Chunibyo & Other Delusions - Heart Throb -: The Rikka Wars/ Apocalypse of the Wicked Lord Shingan Reborn** (Chuunibyou demo Koi ga Shitai! Ren: Saisei no... Jaou Shingan Mokushiroku) — OVA; 2014; 1 odc.; moja ocena: 8.6/10; gatunki: Comedy, Romance, Slice of Life
+- **That Time I Got Reincarnated as a Slime Season 3** (Tensei Shitara Slime Datta Ken 3rd Season) — TV; 2024; 24 odc.; moja ocena: 8.6/10; gatunki: Action, Adventure, Comedy, Fantasy
+- **Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs** (Otomege Sekai wa Mob ni Kibishii Sekai desu) — TV; 2022; 12 odc.; moja ocena: 8.6/10; gatunki: Action, Fantasy, Mecha, Romance
+- **Chainsaw Man** — TV; 2022; 12 odc.; moja ocena: 8.5/10; gatunki: Action, Drama, Horror, Supernatural
+- **Children who Chase Lost Voices** (Hoshi wo Ou Kodomo) — MOVIE; 2011; 1 odc.; moja ocena: 8.5/10; gatunki: Adventure, Drama, Fantasy, Romance
+- **Classroom of the Elite** (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e) — TV; 2017; 12 odc.; moja ocena: 8.5/10; gatunki: Drama, Psychological
+- **Cyberpunk: Edgerunners** — ONA; 2022; 10 odc.; moja ocena: 8.5/10; gatunki: Action, Drama, Psychological, Sci-Fi
+- **DAN DA DAN** (Dandadan) — TV; 2024; 12 odc.; moja ocena: 8.5/10; gatunki: Action, Comedy, Drama, Romance, Sci-Fi, Supernatural
+- **DAN DA DAN Season 2** (Dandadan 2nd Season) — TV; 2025; 12 odc.; moja ocena: 8.5/10; gatunki: Action, Comedy, Drama, Romance, Sci-Fi, Supernatural
+- **JUJUTSU KAISEN** (Jujutsu Kaisen) — TV; 2020; 24 odc.; moja ocena: 8.5/10; gatunki: Action, Drama, Supernatural
+- **JUJUTSU KAISEN Season 2** (Jujutsu Kaisen 2nd Season) — TV; 2023; 23 odc.; moja ocena: 8.5/10; gatunki: Action, Drama, Supernatural
+- **Kill la Kill: GOODBYE AGAIN** (Kill la Kill Tokubetsu-hen) — OVA; 2014; 1 odc.; moja ocena: 8.5/10; gatunki: Action, Comedy, Ecchi
+- **KONOSUBA -God's blessing on this wonderful world! 3** (Kono Subarashii Sekai ni Shukufuku wo! 3) — TV; 2024; 11 odc.; moja ocena: 8.5/10; gatunki: Action, Adventure, Comedy, Ecchi, Fantasy
+- **KONOSUBA -God's blessing on this wonderful world!- Legend of Crimson** (Kono Subarashii Sekai ni Shukufuku wo! Kurenai Densetsu) — MOVIE; 2019; 1 odc.; moja ocena: 8.5/10; gatunki: Action, Adventure, Comedy, Ecchi, Fantasy, Supernatural
+- **Love, Chunibyo & Other Delusions: Glimmering...Explosive Festival (Slapstick Noel)** (Chuunibyou demo Koi ga Shitai!: Kirameki no… Slapstick Noel) — OVA; 2013; 1 odc.; moja ocena: 8.5/10; gatunki: Comedy, Romance, Slice of Life
+- **Planetarian** (planetarian: Chiisana Hoshi no Yume) — ONA; 2016; 5 odc.; moja ocena: 8.5/10; gatunki: Drama, Fantasy, Sci-Fi
+- **planetarian: Snow Globe** — OVA; 2021; 1 odc.; moja ocena: 8.5/10; gatunki: Drama, Fantasy, Romance, Sci-Fi
+- **Solo Leveling** (Ore dake Level Up na Ken) — TV; 2024; 12 odc.; moja ocena: 8.5/10; gatunki: Action, Adventure, Fantasy
+- **That Time I Got Reincarnated as a Slime** (Tensei Shitara Slime Datta Ken) — TV; 2018; 24 odc.; moja ocena: 8.5/10; obejrzane ponownie: 1x; gatunki: Action, Adventure, Comedy, Fantasy
+- **Fate/Zero** — TV; 2011; 13 odc.; moja ocena: 8.4/10; gatunki: Action, Drama, Fantasy, Supernatural
+- **Girls' Last Tour** (Shoujo Shuumatsu Ryokou) — TV; 2017; 12 odc.; moja ocena: 8.4/10; gatunki: Adventure, Sci-Fi, Slice of Life
+- **KONOSUBA -God's blessing on this wonderful world!** (Kono Subarashii Sekai ni Shukufuku wo!) — TV; 2016; 10 odc.; moja ocena: 8.4/10; gatunki: Adventure, Comedy, Ecchi, Fantasy
+- **KONOSUBA -God's blessing on this wonderful world! 2** (Kono Subarashii Sekai ni Shukufuku wo! 2) — TV; 2017; 10 odc.; moja ocena: 8.4/10; gatunki: Adventure, Comedy, Ecchi, Fantasy
+- **My Teen Romantic Comedy SNAFU** (Yahari Ore no Seishun Love Come wa Machigatteiru.) — TV; 2013; 13 odc.; moja ocena: 8.4/10; gatunki: Comedy, Drama, Romance, Slice of Life
+- **Zom 100: Bucket List of the Dead** (Zom 100: Zombie ni Naru Made ni Shitai 100 no Koto) — TV; 2023; 12 odc.; moja ocena: 8.3/10; gatunki: Action, Adventure, Comedy, Horror, Supernatural
+- **Another: The Other** (Another: The Other - Inga) — OVA; 2012; 1 odc.; moja ocena: 8.2/10; gatunki: Horror, Mystery, Thriller
+- **Fate/stay night: Unlimited Blade Works 2nd Season** — TV; 2015; 13 odc.; moja ocena: 8.2/10; gatunki: Action, Drama, Fantasy, Supernatural
+- **Steins;Gate: Soumei Eichi no Cognitive Computing** — ONA; 2014; 4 odc.; moja ocena: 8.1/10; gatunki: Comedy, Sci-Fi
+- **Akudama Drive** — TV; 2020; 12 odc.; moja ocena: 8/10; gatunki: Action, Drama, Sci-Fi, Thriller
+- **Chainsaw Man – The Movie: Reze Arc** (Chainsaw Man: Reze-hen) — MOVIE; 2025; 1 odc.; moja ocena: 8/10; gatunki: Action, Drama, Horror, Romance, Supernatural
+- **ERASED** (Boku dake ga Inai Machi) — TV; 2016; 12 odc.; moja ocena: 8/10; gatunki: Drama, Mystery, Psychological, Supernatural, Thriller
+- **Fate/stay night** — TV; 2006; 24 odc.; moja ocena: 8/10; gatunki: Action, Fantasy, Romance, Supernatural
+- **KONOSUBA -God's blessing on this wonderful world! 2: God's Blessings on These Wonderful Works of Art!** (Kono Subarashii Sekai ni Shukufuku wo! 2: Kono Subarashii Geijutsu ni Shukufuku wo!) — OVA; 2017; 1 odc.; moja ocena: 8/10; gatunki: Adventure, Comedy, Fantasy
+- **That Time I Got Reincarnated as a Slime OAD** (Tensei Shitara Slime Datta Ken OVA) — OVA; 2019; 5 odc.; moja ocena: 8/10; gatunki: Action, Adventure, Comedy, Ecchi, Fantasy
+- **KONOSUBA -God's blessing on this wonderful world!: God's Blessings On This Wonderful Choker!** (Kono Subarashii Sekai ni Shukufuku wo!: Kono Subarashii Choker ni Shukufuku wo!) — OVA; 2016; 1 odc.; moja ocena: 7.9/10; gatunki: Comedy, Ecchi, Fantasy
+- **My Teen Romantic Comedy SNAFU OVA** (Yahari Ore no Seishun Love Come wa Machigatteiru.: Kochira to Shite mo Karera Kanojora no Yukusue ni Sachi Ookaran Koto wo Negawazaru wo Enai.) — OVA; 2013; 1 odc.; moja ocena: 7.9/10; gatunki: Comedy, Romance, Slice of Life
+- **My Teen Romantic Comedy SNAFU TOO! OVA** (Yahari Ore no Seishun Love Come wa Machigatteiru. Zoku: Kitto, Onnanoko wa Osatou to Spice to Suteki na Nanika de Dekiteiru) — OVA; 2016; 1 odc.; moja ocena: 7.9/10; gatunki: Comedy, Romance, Slice of Life
+- **Yahari Ore no Seishun Love Come wa Machigatteiru. Kan: Dakara, Shishunki wa Owarazu ni, Seishun wa Tsuzuiteiku.** — OVA; 2023; 1 odc.; moja ocena: 7.9/10; gatunki: Comedy, Drama, Romance, Slice of Life
+- **Masamune-kun's Revenge** (Masamune-kun no Revenge) — TV; 2017; 12 odc.; moja ocena: 7.8/10; gatunki: Comedy, Romance, Slice of Life
+- **Masamune-kun's Revenge R** (Masamune-kun no Revenge R) — TV; 2023; 12 odc.; moja ocena: 7.8/10; gatunki: Comedy, Romance, Slice of Life
+- **Planetarian: Storyteller of the Stars** (planetarian: Hoshi no Hito) — MOVIE; 2016; 1 odc.; moja ocena: 7.8/10; gatunki: Drama, Fantasy, Sci-Fi
+- **The Daily Life of the Immortal King Season 5** (Xian Wang de Richang Shenghuo 5) — ONA; 2026; 12 odc.; moja ocena: 7.8/10; gatunki: Action, Comedy, Fantasy
+- **The Daily Life of the Immortal King Season 2** (Xian Wang De Richang Shenghuo 2) — ONA; 2021; 12 odc.; moja ocena: 7.7/10; gatunki: Action, Comedy, Fantasy
+- **The Daily Life of the Immortal King Season 3** (Xian Wang De Richang Shenghuo 3) — ONA; 2022; 12 odc.; moja ocena: 7.7/10; gatunki: Action, Comedy, Fantasy
+- **The Daily Life of the Immortal King Season 4** (Xian Wang De Richang Shenghuo 4) — ONA; 2024; 12 odc.; moja ocena: 7.7/10; gatunki: Action, Comedy, Fantasy
+- **Masamune-kun's Revenge OAD** (Masamune-kun no Revenge OVA) — OVA; 2018; 1 odc.; moja ocena: 7.5/10; gatunki: Comedy, Romance, Slice of Life
+- **The Daily Life of the Immortal King** (Xian Wang De Richang Shenghuo) — ONA; 2020; 15 odc.; moja ocena: 7.5/10; gatunki: Action, Adventure, Comedy, Fantasy
+- **Gleipnir** — TV; 2020; 13 odc.; moja ocena: 7/10; gatunki: Action, Ecchi, Mystery, Supernatural
+- **The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat** (Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru) — TV; 2021; 12 odc.; moja ocena: 7/10; gatunki: Action, Adventure, Drama, Fantasy, Mystery, Romance
+
+## Wstrzymane (0)
+
+- (brak)
+
+## Porzucone (4)
+
+- **Knights of Sidonia** (Sidonia no Kishi) — TV; 2014; obejrzane odc.: 0/12; gatunki: Action, Fantasy, Mecha, Sci-Fi
+- **Knights of Sidonia: Battle for Planet Nine** (Sidonia no Kishi: Daikyuu Wakusei Seneki) — TV; 2015; obejrzane odc.: 0/12; gatunki: Action, Fantasy, Mecha, Sci-Fi
+- **Knights of Sidonia: Love Woven in the Stars** (Sidonia no Kishi: Ai Tsumugu Hoshi) — MOVIE; 2021; obejrzane odc.: 0/1; gatunki: Action, Drama, Mecha, Sci-Fi
+- **Sidonia no Kishi Movie** — MOVIE; 2015; obejrzane odc.: 0/1; gatunki: Action, Fantasy, Mecha, Sci-Fi, Supernatural
+
+## Planuję obejrzeć (154)
+
+- **5 Centimeters per Second** (Byousoku 5 Centimeter) — MOVIE; 2007; 3 odc.; gatunki: Drama, Romance, Slice of Life
+- **A Place Further Than the Universe** (Sora yori mo Tooi Basho) — TV; 2018; 13 odc.; gatunki: Adventure, Comedy, Drama
+- **A Town Where You Live** (Kimi no Iru Machi) — TV; 2013; 12 odc.; gatunki: Drama, Romance, Slice of Life
+- **Akame ga Kill!** — TV; 2014; 24 odc.; gatunki: Action, Adventure, Drama, Fantasy, Horror, Psychological, Thriller
+- **Akane-banashi** — TV; 2026; 12 odc.; gatunki: Drama
+- **Angels of Death** (Satsuriku no Tenshi) — TV; 2018; 12 odc.; gatunki: Action, Adventure, Horror, Psychological, Thriller
+- **Apocalypse Hotel** — TV; 2025; 12 odc.; gatunki: Comedy, Sci-Fi, Slice of Life
+- **Assassination Classroom** (Ansatsu Kyoushitsu) — TV; 2015; 22 odc.; gatunki: Action, Comedy, Drama, Supernatural
+- **Aura** (AURA: Maryuuinkouga Saigo no Tatakai) — MOVIE; 2013; 1 odc.; gatunki: Comedy, Drama, Romance
+- **B: The Beginning** — ONA; 2018; 12 odc.; gatunki: Action, Mystery, Psychological, Supernatural, Thriller
+- **Bakemonogatari** — TV; 2009; 15 odc.; gatunki: Comedy, Drama, Mystery, Psychological, Romance, Supernatural
+- **Beyond the Boundary** (Kyoukai no Kanata) — TV; 2013; 12 odc.; gatunki: Action, Drama, Fantasy, Slice of Life, Supernatural
+- **Black Butler** (Kuroshitsuji) — TV; 2008; 24 odc.; gatunki: Action, Comedy, Fantasy, Mystery, Supernatural
+- **Black Clover** — TV; 2017; 170 odc.; gatunki: Action, Adventure, Comedy, Fantasy
+- **Blue Box** (Ao no Hako) — ONA; 2024; 25 odc.; gatunki: Romance, Slice of Life, Sports
+- **Blue Spring Ride** (Ao Haru Ride) — TV; 2014; 12 odc.; gatunki: Drama, Romance, Slice of Life
+- **Bungo Stray Dogs** (Bungou Stray Dogs) — TV; 2016; 12 odc.; gatunki: Action, Comedy, Mystery, Supernatural
+- **Chaika -The Coffin Princess-** (Hitsugi no Chaika) — TV; 2014; 12 odc.; gatunki: Action, Adventure, Comedy, Fantasy
+- **Chained Soldier** (Mato Seihei no Slave) — TV; 2024; 12 odc.; gatunki: Action, Adventure, Drama, Ecchi, Fantasy, Romance
+- **Chainsmoker Cat** (Yani Neko) — TV; 2026; 12 odc.; gatunki: Comedy, Ecchi, Slice of Life
+- **Children of the Whales** (Kujira no Kora wa Sajou ni Utau) — TV; 2017; 12 odc.; gatunki: Adventure, Drama, Fantasy, Mystery, Romance, Sci-Fi
+- **Chitose Is in the Ramune Bottle** (Chitose-kun wa Ramune Bin no Naka) — TV; 2025; 13 odc.; gatunki: Comedy, Romance
+- **Clevatess** (Clevatess: Majuu no Ou to Akago to Kabane no Yuusha) — TV; 2025; 12 odc.; gatunki: Action, Drama, Fantasy
+- **Cosmic Princess Kaguya!** (Chou Kaguya-hime!) — ONA; 2026; 1 odc.; gatunki: Action, Comedy, Drama, Fantasy, Music, Sci-Fi
+- **Cyberpunk: Edgerunners 2** — ONA; 2026; 10 odc.; gatunki: Action, Drama, Sci-Fi
+- **Daemons of the Shadow Realm** (Yomi no Tsugai) — TV; 2026; 24 odc.; gatunki: Action, Adventure, Comedy, Fantasy, Supernatural
+- **Date A Live** — TV; 2013; 12 odc.; gatunki: Action, Comedy, Ecchi, Fantasy, Mecha, Romance, Sci-Fi
+- **Days with My Stepsister** (Gimai Seikatsu) — TV; 2024; 12 odc.; gatunki: Romance, Slice of Life
+- **Delicious in Dungeon** (Dungeon Meshi) — TV; 2024; 24 odc.; gatunki: Adventure, Comedy, Fantasy
+- **DemVAMPS** — gatunki: Action, Supernatural
+- **Detectives These Days Are Crazy!** (Mattaku Saikin no Tantei to Kitara) — TV; 2025; 12 odc.; gatunki: Comedy, Mystery
+- **DON'T TOY WITH ME, MISS NAGATORO** (Ijiranaide, Nagatoro-san) — TV; 2021; 12 odc.; gatunki: Comedy, Romance, Slice of Life
+- **Dusk Maiden of Amnesia** (Tasogare Otome × Amnesia) — TV; 2012; 12 odc.; gatunki: Horror, Mystery, Romance, Supernatural
+- **Engage Kiss** — TV; 2022; 13 odc.; gatunki: Action, Comedy, Romance, Supernatural
+- **Ergo Proxy** — TV; 2006; 23 odc.; gatunki: Adventure, Mystery, Psychological, Sci-Fi
+- **Even the Student Council Has Its Holes!** (Seitokai ni mo Ana wa Aru!) — TV; 2026; 12 odc.; gatunki: Comedy, Ecchi, Slice of Life
+- **Failure Frame: I Became the Strongest and Annihilated Everything with Low-Level Spells** (Hazure Waku no [Joutai Ijou Skill] de Saikyou ni Natta Ore ga Subete wo Juurin Suru made) — TV; 2024; 12 odc.; gatunki: Action, Adventure, Drama, Fantasy
+- **Fire Force** (Enen no Shouboutai) — TV; 2019; 24 odc.; gatunki: Action, Drama, Sci-Fi, Supernatural
+- **Firefly Wedding** (Hotaru no Yomeiri) — TV; 2026; 12 odc.; gatunki: Drama, Romance
+- **Fool Night** — ONA; 2026; 12 odc.; gatunki: Drama, Psychological, Sci-Fi, Thriller
+- **Free Fire Daybreak** — 2027; gatunki: Action
+- **From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage** (Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Bouken-roku) — ONA; 2026; 12 odc.; gatunki: Action, Adventure, Fantasy
+- **Fruits Basket (2019)** (Fruits Basket: 1st Season) — TV; 2019; 25 odc.; gatunki: Comedy, Drama, Romance, Slice of Life, Supernatural
+- **Gachiakuta** — TV; 2025; 24 odc.; gatunki: Action, Drama, Fantasy
+- **Girls und Panzer** — TV; 2012; 12 odc.; gatunki: Action, Comedy, Sports
+- **GOBLIN SLAYER** (Goblin Slayer) — TV; 2018; 12 odc.; gatunki: Action, Adventure, Fantasy
+- **Golden Time** — TV; 2013; 24 odc.; gatunki: Drama, Romance
+- **Grimgar of Fantasy and Ash** (Hai to Gensou no Grimgar) — TV; 2016; 12 odc.; gatunki: Action, Adventure, Drama, Fantasy
+- **GROTESQQQUE** — MOVIE; 2026; 3 odc.; gatunki: Action, Comedy, Drama, Sci-Fi, Slice of Life, Supernatural
+- **Guilty Crown** — TV; 2011; 22 odc.; gatunki: Action, Drama, Mecha, Psychological, Romance, Sci-Fi
+- **Helck** — TV; 2023; 24 odc.; gatunki: Action, Adventure, Comedy, Drama, Fantasy
+- **Higehiro: After Being Rejected, I Shaved and Took in a High School Runaway** (Hige wo Soru. Soshite Joshikousei wo Hirou.) — TV; 2021; 13 odc.; gatunki: Drama, Romance, Slice of Life
+- **High School DxD** — TV; 2012; 12 odc.; gatunki: Action, Comedy, Ecchi, Fantasy, Romance
+- **Horimiya** — TV; 2021; 13 odc.; gatunki: Comedy, Romance, Slice of Life
+- **Horimiya: The Missing Pieces** (Horimiya: piece) — TV; 2023; 13 odc.; gatunki: Comedy, Romance, Slice of Life
+- **Hyouka** — TV; 2012; 22 odc.; gatunki: Mystery, Romance, Slice of Life
+- **I Made Friends with the Second Prettiest Girl in My Class** (Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta) — TV; 2026; 12 odc.; gatunki: Comedy, Romance
+- **I Want to Eat Your Pancreas** (Kimi no Suizou wo Tabetai) — MOVIE; 2018; 1 odc.; gatunki: Drama, Romance, Slice of Life
+- **I Want to End this Love Game** (Aishiteru Game wo Owarasetai) — TV; 2026; 12 odc.; gatunki: Comedy, Romance, Slice of Life
+- **I Want to Love You Till Your Dying Day** (Kimi ga Shinu made Koi wo Shitai) — TV; 2026; 13 odc.; gatunki: Drama, Fantasy, Romance
+- **I'm Getting Married to a Girl I Hate in My Class** (Class no Daikirai na Joshi to Kekkon Suru Koto ni Natta.) — TV; 2025; 12 odc.; gatunki: Comedy, Romance
+- **ID: INVADED** — TV; 2020; 13 odc.; gatunki: Drama, Mystery, Psychological, Sci-Fi, Thriller
+- **In/Spectre** (Kyokou Suiri) — TV; 2020; 12 odc.; gatunki: Comedy, Mystery, Romance, Supernatural
+- **Insomniacs After School** (Kimi wa Houkago Insomnia) — TV; 2023; 13 odc.; gatunki: Romance, Slice of Life
+- **Is It Wrong to Try to Pick Up Girls in a Dungeon?** (Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka) — TV; 2015; 13 odc.; gatunki: Action, Adventure, Comedy, Fantasy, Romance
+- **Jormungand** — TV; 2012; 12 odc.; gatunki: Action, Adventure
+- **Josee, the Tiger and the Fish** (Josee to Tora to Sakanatachi) — MOVIE; 2020; 1 odc.; gatunki: Drama, Romance, Slice of Life
+- **Kaguya-sama: Love is War** (Kaguya-sama wa Kokurasetai: Tensaitachi no Renai Zunousen) — TV; 2019; 12 odc.; gatunki: Comedy, Psychological, Romance, Slice of Life
+- **Kaiju No. 8** (Kaijuu 8-gou) — TV; 2024; 12 odc.; gatunki: Action, Sci-Fi
+- **Killed again, Mr. Detective.** (Mata Korosarete Shimatta no desu ne, Tantei-sama) — TV; 2026; 12 odc.; gatunki: Mystery, Psychological, Supernatural
+- **Komi Can't Communicate Part 2** (Komi-san wa, Komyushou desu. 2) — TV; 2022; 12 odc.; gatunki: Comedy, Romance, Slice of Life
+- **LAZARUS** (Lazarus) — TV; 2025; 13 odc.; gatunki: Action, Sci-Fi, Thriller
+- **Let This Grieving Soul Retire** (Nageki no Bourei wa Intai Shitai) — TV; 2024; 13 odc.; gatunki: Action, Comedy, Fantasy
+- **Love, Chunibyo & Other Delusions: Rikka Version** (Takanashi Rikka Kai: Chuunibyou demo Koi ga Shitai! Movie) — MOVIE; 2013; 1 odc.; gatunki: Comedy, Drama, Romance, Slice of Life
+- **Lycoris Recoil (Shinsaku Animation)** — 
+- **maboroshi** (Alice to Therese no Maboroshi Koujou) — MOVIE; 2023; 1 odc.; gatunki: Drama, Fantasy, Romance, Supernatural
+- **Made in Abyss** — TV; 2017; 13 odc.; gatunki: Adventure, Drama, Fantasy, Horror, Mystery, Sci-Fi
+- **Made in Abyss: Mezameru Shinpi** — MOVIE; 2026; 1 odc.; gatunki: Adventure, Drama, Fantasy, Horror, Mystery, Sci-Fi
+- **Makeine: Too Many Losing Heroines!** (Make Heroine ga Oosugiru!) — TV; 2024; 12 odc.; gatunki: Comedy, Romance, Slice of Life
+- **March comes in like a lion** (3-gatsu no Lion) — TV; 2016; 22 odc.; gatunki: Drama, Slice of Life
+- **MARRIAGETOXIN** — TV; 2026; 13 odc.; gatunki: Action, Comedy, Drama, Romance
+- **MASHLE: MAGIC AND MUSCLES** (MASHLE) — TV; 2023; 12 odc.; gatunki: Action, Comedy, Fantasy
+- **Metallic Rouge** — TV; 2024; 13 odc.; gatunki: Action, Mystery, Sci-Fi
+- **More than a Married Couple, but Not Lovers.** (Fuufu Ijou, Koibito Miman.) — TV; 2022; 12 odc.; gatunki: Comedy, Drama, Ecchi, Romance
+- **Mushoku Tensei: Jobless Reincarnation** (Mushoku Tensei: Isekai Ittara Honki Dasu) — TV; 2021; 11 odc.; gatunki: Adventure, Drama, Ecchi, Fantasy
+- **My Dress-Up Darling** (Sono Bisque Doll wa Koi wo Suru) — TV; 2022; 12 odc.; gatunki: Comedy, Ecchi, Romance, Slice of Life
+- **My Love Story with Yamada-kun at Lv999** (Yamada-kun to Lv999 no Koi wo Suru) — TV; 2023; 13 odc.; gatunki: Comedy, Drama, Romance
+- **NEEDY GIRL OVERDOSE** — TV; 2026; 13 odc.; gatunki: Adventure, Drama, Psychological, Slice of Life
+- **NieR:Automata Ver1.1a** — TV; 2023; 12 odc.; gatunki: Action, Drama, Fantasy, Mystery, Psychological, Sci-Fi
+- **O Maidens in Your Savage Season** (Araburu Kisetsu no Otome-domo yo.) — TV; 2019; 12 odc.; gatunki: Comedy, Drama, Romance, Slice of Life
+- **Oh Boy, Was I Wrong About Her** (Tenkousaki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi datta Ken) — TV; 2026; 12 odc.; gatunki: Comedy, Romance
+- **Orb: On the Movements of the Earth** (Chi. Chikyuu no Undou ni Tsuite) — TV; 2024; 25 odc.; gatunki: Drama, Psychological
+- **OSHI NO KO** ([Oshi no Ko]) — TV; 2023; 11 odc.; gatunki: Drama, Mystery, Psychological, Supernatural
+- **Patema Inverted** (Sakasama no Patema) — MOVIE; 2013; 1 odc.; gatunki: Adventure, Romance, Sci-Fi
+- **Plastic Memories** — TV; 2015; 13 odc.; gatunki: Drama, Romance, Sci-Fi, Slice of Life
+- **Plunderer** — TV; 2020; 24 odc.; gatunki: Action, Adventure, Comedy, Drama, Ecchi, Fantasy, Romance
+- **PSYCHO-PASS** — TV; 2012; 22 odc.; gatunki: Action, Psychological, Sci-Fi, Thriller
+- **Rascal Does Not Dream of a Dear Friend** (Seishun Buta Yarou wa Dear Friend no Yume wo Minai) — MOVIE; 2026; 1 odc.; gatunki: Drama, Psychological, Romance, Supernatural
+- **Re:ZERO -Starting Life in Another World-** (Re:Zero kara Hajimeru Isekai Seikatsu) — TV; 2016; 25 odc.; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Romance, Thriller
+- **Reign of the Seven Spellblades** (Nanatsu no Maken ga Shihai Suru) — TV; 2023; 15 odc.; gatunki: Action, Fantasy
+- **SAKAMOTO DAYS** — ONA; 2025; 11 odc.; gatunki: Action, Comedy
+- **Secrets of the Silent Witch** (Silent Witch: Chinmoku no Majo no Kakushigoto) — TV; 2025; 13 odc.; gatunki: Drama, Fantasy
+- **Sentenced to Be a Hero** (Yuusha Kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku) — TV; 2026; 12 odc.; gatunki: Action, Drama, Fantasy
+- **Seraph of the End: Vampire Reign** (Owari no Seraph) — TV; 2015; 12 odc.; gatunki: Action, Drama, Fantasy, Mystery, Supernatural
+- **Shiki** — TV; 2010; 22 odc.; gatunki: Horror, Mystery, Supernatural, Thriller
+- **Shikimori's Not Just a Cutie** (Kawaii dake ja Nai Shikimori-san) — TV; 2022; 12 odc.; gatunki: Comedy, Romance, Slice of Life
+- **SHOSHIMIN: How to Become Ordinary** (Shoushimin Series) — TV; 2024; 10 odc.; gatunki: Mystery, Slice of Life
+- **Sing a Bit of Harmony** (Ai no Utagoe wo Kikasete) — MOVIE; 2021; 1 odc.; gatunki: Music, Sci-Fi
+- **SNOWBALL EARTH** (Snowball Earth) — TV; 2026; 13 odc.; gatunki: Action, Mecha, Sci-Fi
+- **Spice and Wolf: MERCHANT MEETS THE WISE WOLF** (Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF) — TV; 2024; 25 odc.; gatunki: Adventure, Fantasy, Romance, Slice of Life
+- **SPY x FAMILY** (SPY×FAMILY) — TV; 2022; 12 odc.; gatunki: Action, Comedy, Slice of Life, Supernatural
+- **Summer Ghost** — MOVIE; 2021; 1 odc.; gatunki: Drama, Supernatural
+- **Summer Pockets** — TV; 2025; 26 odc.; gatunki: Drama, Romance, Slice of Life, Supernatural
+- **Suzume** (Suzume no Tojimari) — MOVIE; 2022; 1 odc.; gatunki: Adventure, Fantasy, Mystery, Supernatural
+- **Sword Art Online** — TV; 2012; 25 odc.; gatunki: Action, Adventure, Fantasy, Romance
+- **Synduality Noir** (SYNDUALITY Noir) — TV; 2023; 12 odc.; gatunki: Action, Mecha, Sci-Fi
+- **Takopi's Original Sin** (Takopii no Genzai) — ONA; 2025; 6 odc.; gatunki: Drama, Psychological, Sci-Fi
+- **Tatsuki Fujimoto 17-26** (Fujimoto Tatsuki 17-26) — MOVIE; 2025; 8 odc.; gatunki: Action, Comedy, Drama, Romance, Sci-Fi, Slice of Life, Supernatural
+- **That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea** (Tensei Shitara Slime Datta Ken: Soukai no Namida-hen) — MOVIE; 2026; 1 odc.; gatunki: Action, Adventure, Comedy, Fantasy
+- **The Angel Next Door Spoils Me Rotten** (Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken) — TV; 2023; 12 odc.; gatunki: Romance, Slice of Life
+- **The Apothecary Diaries** (Kusuriya no Hitorigoto) — TV; 2023; 24 odc.; gatunki: Drama, Mystery
+- **The Brilliant Healer's New Life in the Shadows** (Isshun de Chiryou Shiteita no ni Yakutatazu to Tsuihou Sareta Tensai Chiyushi, Yami Healer Toshite Tanoshiku Ikiru) — TV; 2025; 12 odc.; gatunki: Action, Comedy, Fantasy
+- **The Detective Is Already Dead** (Tantei wa Mou, Shindeiru.) — TV; 2021; 12 odc.; gatunki: Comedy, Drama, Mystery, Romance, Supernatural
+- **The Disappearance of Haruhi Suzumiya** (Suzumiya Haruhi no Shoushitsu) — MOVIE; 2010; 1 odc.; gatunki: Drama, Mystery, Sci-Fi, Supernatural
+- **The Eden of Grisaia** (Grisaia no Rakuen) — TV; 2015; 10 odc.; gatunki: Action, Drama, Ecchi, Romance
+- **The Eminence in Shadow: Lost Echoes** (Kage no Jitsuryokusha ni Naritakute!: Zankyou-hen) — MOVIE; 2027; 1 odc.; gatunki: Action, Comedy, Fantasy
+- **The Familiar of Zero** (Zero no Tsukaima) — TV; 2006; 13 odc.; gatunki: Action, Adventure, Comedy, Ecchi, Fantasy, Romance
+- **The Fragrant Flower Blooms With Dignity** (Kaoru Hana wa Rin to Saku) — TV; 2025; 13 odc.; gatunki: Comedy, Drama, Romance
+- **The Future Diary** (Mirai Nikki) — TV; 2011; 26 odc.; gatunki: Action, Horror, Mystery, Psychological, Supernatural, Thriller
+- **The Guy She Was Interested In Wasn't a Guy At All** (Ki ni Natteru Hito ga Otoko ja Nakatta) — TV; 2027; gatunki: Music, Romance
+- **The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants** (Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou) — TV; 2020; 13 odc.; gatunki: Action, Comedy, Fantasy
+- **The Quintessential Quintuplets** (Go-toubun no Hanayome) — TV; 2019; 12 odc.; gatunki: Comedy, Drama, Romance, Slice of Life
+- **The Ramparts of Ice** (Koori no Jouheki) — TV; 2026; 14 odc.; gatunki: Comedy, Drama, Romance, Slice of Life
+- **THE RIBBON HERO** — MOVIE; 2026; 1 odc.; gatunki: Action, Fantasy, Mahou Shoujo
+- **The Rising of the Shield Hero** (Tate no Yuusha no Nariagari) — TV; 2019; 25 odc.; gatunki: Action, Adventure, Fantasy
+- **The Shiunji Family Children** (Shiunji-ke no Kodomotachi) — TV; 2025; 12 odc.; gatunki: Comedy, Romance
+- **The Tunnel to Summer, the Exit of Goodbyes** (Natsu e no Tunnel, Sayonara no Deguchi) — MOVIE; 2022; 1 odc.; gatunki: Drama, Romance, Supernatural
+- **The Warrior Princess and the Barbaric King** (Hime Kishi wa Barbaroi no Yome) — TV; 2026; 12 odc.; gatunki: Comedy, Ecchi, Fantasy, Romance
+- **The Water Magician** (Mizu Zokusei no Mahou Tsukai) — TV; 2025; 12 odc.; gatunki: Action, Adventure, Fantasy
+- **The Wrong Way to Use Healing Magic** (Chiyu Mahou no Machigatta Tsukaikata) — TV; 2024; 13 odc.; gatunki: Action, Fantasy
+- **To You in the Beyond** (Doko yori mo Tooi Basho ni Iru Kimi e) — MOVIE; 2026; 1 odc.; gatunki: Mystery, Romance
+- **TONIKAWA: Over The Moon For You** (Tonikaku Kawaii) — TV; 2020; 12 odc.; gatunki: Comedy, Romance, Slice of Life
+- **Tsukimonogatari** — TV; 2014; 4 odc.; gatunki: Comedy, Ecchi, Mystery, Supernatural
+- **Tune In to the Midnight Heart** (Mayonaka Heart Tune) — TV; 2026; 12 odc.; gatunki: Comedy, Romance
+- **Vampire in the Garden** — ONA; 2022; 5 odc.; gatunki: Action, Adventure, Drama, Fantasy, Music, Sci-Fi
+- **Violet Evergarden** — TV; 2018; 13 odc.; gatunki: Drama, Fantasy, Slice of Life
+- **Weathering With You** (Tenki no Ko) — MOVIE; 2019; 1 odc.; gatunki: Drama, Romance, Slice of Life, Supernatural
+- **Welcome to the N-H-K** (NHK ni Youkoso!) — TV; 2006; 24 odc.; gatunki: Comedy, Drama, Psychological, Romance, Slice of Life
+- **When They Cry** (Higurashi no Naku Koro ni) — TV; 2006; 26 odc.; gatunki: Horror, Mystery, Psychological, Supernatural, Thriller
+- **Wistoria: Wand and Sword** (Tsue to Tsurugi no Wistoria) — TV; 2024; 12 odc.; gatunki: Action, Comedy, Drama, Fantasy
+- **Witch Hat Atelier** (Tongari Boushi no Atelier) — ONA; 2026; 13 odc.; gatunki: Adventure, Drama, Fantasy
+- **Witch on the Holy Night** (Mahoutsukai no Yoru) — MOVIE; 2026; 1 odc.; gatunki: Action, Drama, Fantasy
+- **You and I Are Polar Opposites** (Seihantai na Kimi to Boku) — TV; 2026; 12 odc.; gatunki: Comedy, Romance, Slice of Life
+- **Your lie in April** (Shigatsu wa Kimi no Uso) — TV; 2014; 22 odc.; gatunki: Drama, Music, Romance, Slice of Life
