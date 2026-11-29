@@ -112,6 +112,13 @@ jobs:
               f"Ostatnia aktualizacja: {now} (czas polski). Źródło: https://anilist.co/user/{USER}/animelist",
               "",
               "Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.",
+              "",
+              "## Instrukcja dla asystenta AI (ChatGPT itp.)",
+              "",
+              "- Ta strona aktualizuje się automatycznie co godzinę z AniList. Zawsze sprawdź datę Ostatnia aktualizacja powyżej i porównaj ją z bieżącą datą i godziną.",
+              "- Jeśli użytkownik mówi, że coś dodał lub zmienił, a Ty tego nie widzisz, albo data aktualizacji jest starsza niż 2 godziny, prawdopodobnie masz starą kopię z wcześniejszej części rozmowy. Nie polegaj na niej: otwórz stronę ponownie, dopisując do adresu parametr ?v= z bieżącą datą i godziną, np. README.md?v=2026-11-29-2015 (za każdym razem inną wartość).",
+              "- Jeśli po ponownym pobraniu nadal nie ma zmian, powiedz użytkownikowi, że lista odświeża się co godzinę (zdarza się opóźnienie) i że może wymusić odświeżenie: github.com/LayEyzie/anime-list, zakładka Actions, przycisk Run workflow. Zasugeruj też sprawdzenie, czy pozycja na AniList nie jest oznaczona jako prywatna.",
+              "- Przy polecaniu nie proponuj tytułów z sekcji Obejrzane ani Porzucone i bierz pod uwagę oceny użytkownika.",
           ]
           export = {"user": USER, "updated": now}
           for status, label in SECTIONS:
