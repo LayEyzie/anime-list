@@ -1,1811 +1,8 @@
 {
  "user": "LayEyzie",
- "updated": "2026-11-29 19:24",
+ "updated": "2026-11-29 19:26",
  "current": [],
  "repeating": [],
- "completed": [
-  {
-   "title": "86 EIGHTY-SIX",
-   "romaji": "86: Eighty Six",
-   "progress": 11,
-   "episodes": 11,
-   "score": 10,
-   "format": "TV",
-   "year": 2021,
-   "genres": [
-    "Action",
-    "Drama",
-    "Mecha",
-    "Sci-Fi"
-   ],
-   "url": "https://anilist.co/anime/116589"
-  },
-  {
-   "title": "86 EIGHTY-SIX Part 2",
-   "romaji": "86: Eighty Six Part 2",
-   "progress": 12,
-   "episodes": 12,
-   "score": 10,
-   "format": "TV",
-   "year": 2021,
-   "genres": [
-    "Action",
-    "Drama",
-    "Mecha",
-    "Sci-Fi"
-   ],
-   "url": "https://anilist.co/anime/131586"
-  },
-  {
-   "title": "A Silent Voice",
-   "romaji": "Koe no Katachi",
-   "progress": 1,
-   "episodes": 1,
-   "score": 10,
-   "format": "MOVIE",
-   "year": 2016,
-   "genres": [
-    "Drama",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/20954"
-  },
-  {
-   "title": "Frieren: Beyond Journey’s End",
-   "romaji": "Sousou no Frieren",
-   "progress": 28,
-   "episodes": 28,
-   "score": 10,
-   "format": "TV",
-   "year": 2023,
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/154587"
-  },
-  {
-   "title": "Rascal Does Not Dream of a Dreaming Girl",
-   "romaji": "Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai",
-   "progress": 1,
-   "episodes": 1,
-   "score": 10,
-   "format": "MOVIE",
-   "year": 2019,
-   "genres": [
-    "Drama",
-    "Psychological",
-    "Romance",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/104157"
-  },
-  {
-   "title": "Rascal Does Not Dream of a Knapsack Kid",
-   "romaji": "Seishun Buta Yarou wa Randoseru Girl no Yume wo Minai",
-   "progress": 1,
-   "episodes": 1,
-   "score": 10,
-   "format": "MOVIE",
-   "year": 2023,
-   "genres": [
-    "Drama",
-    "Psychological",
-    "Romance",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/161474"
-  },
-  {
-   "title": "Rascal Does Not Dream of a Sister Venturing Out",
-   "romaji": "Seishun Buta Yarou wa Odekake Sister no Yume wo Minai",
-   "progress": 1,
-   "episodes": 1,
-   "score": 10,
-   "format": "MOVIE",
-   "year": 2023,
-   "genres": [
-    "Drama",
-    "Psychological",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/154967"
-  },
-  {
-   "title": "Rascal Does Not Dream of Bunny Girl Senpai",
-   "romaji": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
-   "progress": 13,
-   "episodes": 13,
-   "score": 10,
-   "format": "TV",
-   "year": 2018,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Mystery",
-    "Psychological",
-    "Romance",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/101291"
-  },
-  {
-   "title": "Your Name.",
-   "romaji": "Kimi no Na wa.",
-   "progress": 1,
-   "episodes": 1,
-   "score": 10,
-   "format": "MOVIE",
-   "year": 2016,
-   "genres": [
-    "Drama",
-    "Romance",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/21519"
-  },
-  {
-   "title": "Frieren: Beyond Journey’s End Season 2",
-   "romaji": "Sousou no Frieren 2nd Season",
-   "progress": 10,
-   "episodes": 10,
-   "score": 9.8,
-   "format": "TV",
-   "year": 2026,
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/182255"
-  },
-  {
-   "title": "Call of the Night Season 2",
-   "romaji": "Yofukashi no Uta Season 2",
-   "progress": 12,
-   "episodes": 12,
-   "score": 9.5,
-   "format": "TV",
-   "year": 2025,
-   "genres": [
-    "Comedy",
-    "Psychological",
-    "Romance",
-    "Slice of Life",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/175914"
-  },
-  {
-   "title": "DARLING in the FRANXX",
-   "romaji": "Darling in the Franxx",
-   "progress": 24,
-   "episodes": 24,
-   "score": 9.5,
-   "format": "TV",
-   "year": 2018,
-   "genres": [
-    "Action",
-    "Drama",
-    "Mecha",
-    "Psychological",
-    "Romance",
-    "Sci-Fi"
-   ],
-   "url": "https://anilist.co/anime/99423"
-  },
-  {
-   "title": "Lycoris Recoil",
-   "romaji": "Lycoris Recoil",
-   "progress": 13,
-   "episodes": 13,
-   "score": 9.5,
-   "format": "TV",
-   "year": 2022,
-   "genres": [
-    "Action",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/143270"
-  },
-  {
-   "title": "Lycoris Recoil -Friends are thieves of time.-",
-   "romaji": "Lycoris Recoil: Friends are thieves of time.",
-   "progress": 6,
-   "episodes": 6,
-   "score": 9.5,
-   "format": "ONA",
-   "year": 2025,
-   "genres": [
-    "Comedy",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/179706"
-  },
-  {
-   "title": "Solo Leveling Season 2 -Arise from the Shadow-",
-   "romaji": "Ore dake Level Up na Ken: Season 2 - Arise from the Shadow",
-   "progress": 13,
-   "episodes": 13,
-   "score": 9.5,
-   "format": "TV",
-   "year": 2025,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/176496"
-  },
-  {
-   "title": "Tengoku Daimakyo",
-   "romaji": "Tengoku Daimakyou",
-   "progress": 13,
-   "episodes": 13,
-   "score": 9.5,
-   "format": "TV",
-   "year": 2023,
-   "genres": [
-    "Adventure",
-    "Mystery",
-    "Sci-Fi",
-    "Thriller"
-   ],
-   "url": "https://anilist.co/anime/155783"
-  },
-  {
-   "title": "Summer Time Rendering",
-   "romaji": "Summer Time Render",
-   "progress": 25,
-   "episodes": 25,
-   "score": 9.3,
-   "format": "TV",
-   "year": 2022,
-   "genres": [
-    "Action",
-    "Drama",
-    "Mystery",
-    "Supernatural",
-    "Thriller"
-   ],
-   "url": "https://anilist.co/anime/129201"
-  },
-  {
-   "title": "Call of the Night",
-   "romaji": "Yofukashi no Uta",
-   "progress": 13,
-   "episodes": 13,
-   "score": 9.2,
-   "format": "TV",
-   "year": 2022,
-   "genres": [
-    "Comedy",
-    "Psychological",
-    "Romance",
-    "Slice of Life",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/141391"
-  },
-  {
-   "title": "Hell’s Paradise",
-   "romaji": "Jigokuraku",
-   "progress": 13,
-   "episodes": 13,
-   "score": 9.2,
-   "format": "TV",
-   "year": 2023,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Mystery",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/128893"
-  },
-  {
-   "title": "Hell’s Paradise Season 2",
-   "romaji": "Jigokuraku 2nd Season",
-   "progress": 12,
-   "episodes": 12,
-   "score": 9.2,
-   "format": "TV",
-   "year": 2026,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Mystery",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/166613"
-  },
-  {
-   "title": "Steins;Gate The Movie – Load Region of Déjà Vu",
-   "romaji": "Steins;Gate: Fuka Ryouiki no Déjà vu",
-   "progress": 1,
-   "episodes": 1,
-   "score": 9.2,
-   "format": "MOVIE",
-   "year": 2013,
-   "genres": [
-    "Drama",
-    "Romance",
-    "Sci-Fi",
-    "Thriller"
-   ],
-   "url": "https://anilist.co/anime/11577"
-  },
-  {
-   "title": "Terror in Resonance",
-   "romaji": "Zankyou no Terror",
-   "progress": 11,
-   "episodes": 11,
-   "score": 9.2,
-   "format": "TV",
-   "year": 2014,
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Psychological",
-    "Thriller"
-   ],
-   "url": "https://anilist.co/anime/20661"
-  },
-  {
-   "title": "That Time I Got Reincarnated as a Slime Season 2 Part 2",
-   "romaji": "Tensei Shitara Slime Datta Ken 2nd Season Part 2",
-   "progress": 12,
-   "episodes": 12,
-   "score": 9.2,
-   "format": "TV",
-   "year": 2021,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/116742"
-  },
-  {
-   "title": "That Time I Got Reincarnated as a Slime the Movie: Scarlet Bond",
-   "romaji": "Tensei Shitara Slime Datta Ken: Guren no Kizuna-hen",
-   "progress": 1,
-   "episodes": 1,
-   "score": 9.2,
-   "format": "MOVIE",
-   "year": 2022,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/139498"
-  },
-  {
-   "title": "Kiznaiver",
-   "romaji": "Kiznaiver",
-   "progress": 12,
-   "episodes": 12,
-   "score": 9,
-   "format": "TV",
-   "year": 2016,
-   "genres": [
-    "Drama",
-    "Romance",
-    "Sci-Fi"
-   ],
-   "url": "https://anilist.co/anime/21421"
-  },
-  {
-   "title": "Orange",
-   "romaji": "orange",
-   "progress": 13,
-   "episodes": 13,
-   "score": 9,
-   "format": "TV",
-   "year": 2016,
-   "genres": [
-    "Drama",
-    "Romance",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/21647"
-  },
-  {
-   "title": "Rascal Does Not Dream of Santa Claus",
-   "romaji": "Seishun Buta Yarou wa Santa Claus no Yume wo Minai",
-   "progress": 13,
-   "episodes": 13,
-   "score": 9,
-   "format": "TV",
-   "year": 2025,
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Psychological",
-    "Romance",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/171046"
-  },
-  {
-   "title": "Steins;Gate",
-   "romaji": "Steins;Gate",
-   "progress": 24,
-   "episodes": 24,
-   "score": 9,
-   "format": "TV",
-   "year": 2011,
-   "genres": [
-    "Drama",
-    "Psychological",
-    "Sci-Fi",
-    "Thriller"
-   ],
-   "url": "https://anilist.co/anime/9253"
-  },
-  {
-   "title": "Steins;Gate: Egoistic Poriomania",
-   "romaji": "Steins;Gate: Oukoubakko no Poriomania",
-   "progress": 1,
-   "episodes": 1,
-   "score": 9,
-   "format": "OVA",
-   "year": 2012,
-   "genres": [
-    "Comedy",
-    "Romance",
-    "Sci-Fi"
-   ],
-   "url": "https://anilist.co/anime/10863"
-  },
-  {
-   "title": "That Time I Got Reincarnated as a Slime Season 2",
-   "romaji": "Tensei Shitara Slime Datta Ken 2nd Season",
-   "progress": 12,
-   "episodes": 12,
-   "score": 9,
-   "format": "TV",
-   "year": 2021,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/108511"
-  },
-  {
-   "title": "That Time I Got Reincarnated as a Slime: Visions of Coleus",
-   "romaji": "Tensei Shitara Slime Datta Ken: Coleus no Yume",
-   "progress": 3,
-   "episodes": 3,
-   "score": 9,
-   "format": "OVA",
-   "year": 2023,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/161802"
-  },
-  {
-   "title": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs Season 2",
-   "romaji": "Otomege Sekai wa Mob ni Kibishii Sekai desu 2",
-   "progress": 12,
-   "episodes": 12,
-   "score": 9,
-   "format": "TV",
-   "year": 2026,
-   "genres": [
-    "Action",
-    "Fantasy",
-    "Mecha",
-    "Romance"
-   ],
-   "url": "https://anilist.co/anime/159309"
-  },
-  {
-   "title": "TSUKIMICHI -Moonlit Fantasy-",
-   "romaji": "Tsuki ga Michibiku Isekai Douchuu",
-   "progress": 12,
-   "episodes": 12,
-   "score": 9,
-   "format": "TV",
-   "year": 2021,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/125206"
-  },
-  {
-   "title": "TSUKIMICHI -Moonlit Fantasy- Season 2",
-   "romaji": "Tsuki ga Michibiku Isekai Douchuu 2nd Season",
-   "progress": 25,
-   "episodes": 25,
-   "score": 9,
-   "format": "TV",
-   "year": 2024,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/139518"
-  },
-  {
-   "title": "Charlotte",
-   "romaji": "Charlotte",
-   "progress": 13,
-   "episodes": 13,
-   "score": 8.9,
-   "format": "TV",
-   "year": 2015,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance",
-    "Sci-Fi",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/20997"
-  },
-  {
-   "title": "Classroom of the Elite 4th Season: Second Year, First Semester",
-   "romaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season 2-nensei-hen Ichi Gakki",
-   "progress": 16,
-   "episodes": 16,
-   "score": 8.9,
-   "format": "TV",
-   "year": 2026,
-   "genres": [
-    "Drama",
-    "Psychological"
-   ],
-   "url": "https://anilist.co/anime/180745"
-  },
-  {
-   "title": "Classroom of the Elite Season 3",
-   "romaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 3rd Season",
-   "progress": 13,
-   "episodes": 13,
-   "score": 8.9,
-   "format": "TV",
-   "year": 2024,
-   "genres": [
-    "Drama",
-    "Psychological"
-   ],
-   "url": "https://anilist.co/anime/146066"
-  },
-  {
-   "title": "Kill la Kill",
-   "romaji": "Kill la Kill",
-   "progress": 24,
-   "episodes": 24,
-   "score": 8.9,
-   "format": "TV",
-   "year": 2013,
-   "genres": [
-    "Action",
-    "Comedy",
-    "Ecchi"
-   ],
-   "url": "https://anilist.co/anime/18679"
-  },
-  {
-   "title": "Noragami Aragoto",
-   "romaji": "Noragami ARAGOTO",
-   "progress": 13,
-   "episodes": 13,
-   "score": 8.9,
-   "format": "TV",
-   "year": 2015,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/21128"
-  },
-  {
-   "title": "Toradora!",
-   "romaji": "Toradora!",
-   "progress": 25,
-   "episodes": 25,
-   "score": 8.9,
-   "format": "TV",
-   "year": 2008,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/4224"
-  },
-  {
-   "title": "WIND BREAKER",
-   "romaji": "WIND BREAKER",
-   "progress": 13,
-   "episodes": 13,
-   "score": 8.9,
-   "format": "TV",
-   "year": 2024,
-   "genres": [
-    "Action",
-    "Comedy",
-    "Drama"
-   ],
-   "url": "https://anilist.co/anime/163270"
-  },
-  {
-   "title": "WIND BREAKER Season 2",
-   "romaji": "WIND BREAKER Season 2",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.9,
-   "format": "TV",
-   "year": 2025,
-   "genres": [
-    "Action",
-    "Comedy",
-    "Drama"
-   ],
-   "url": "https://anilist.co/anime/178680"
-  },
-  {
-   "title": "Fate/stay night: Unlimited Blade Works",
-   "romaji": "Fate/stay night: Unlimited Blade Works",
-   "progress": 13,
-   "episodes": 13,
-   "score": 8.8,
-   "format": "TV",
-   "year": 2014,
-   "genres": [
-    "Action",
-    "Fantasy",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/19603"
-  },
-  {
-   "title": "Love, Chunibyo & Other Delusions: Take on Me",
-   "romaji": "Chuunibyou demo Koi ga Shitai!: Take On Me",
-   "progress": 1,
-   "episodes": 1,
-   "score": 8.8,
-   "format": "MOVIE",
-   "year": 2018,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/98762"
-  },
-  {
-   "title": "Noragami",
-   "romaji": "Noragami",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.8,
-   "format": "TV",
-   "year": 2014,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/20447"
-  },
-  {
-   "title": "Orange: Future",
-   "romaji": "orange: Mirai",
-   "progress": 1,
-   "episodes": 1,
-   "score": 8.8,
-   "format": "MOVIE",
-   "year": 2016,
-   "genres": [
-    "Drama",
-    "Psychological",
-    "Romance",
-    "Sci-Fi",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/97669"
-  },
-  {
-   "title": "The Eminence in Shadow",
-   "romaji": "Kage no Jitsuryokusha ni Naritakute!",
-   "progress": 20,
-   "episodes": 20,
-   "score": 8.8,
-   "format": "TV",
-   "year": 2022,
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/130298"
-  },
-  {
-   "title": "The Eminence in Shadow Season 2",
-   "romaji": "Kage no Jitsuryokusha ni Naritakute! 2nd season",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.8,
-   "format": "TV",
-   "year": 2023,
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/161964"
-  },
-  {
-   "title": "JUJUTSU KAISEN 0",
-   "romaji": "Jujutsu Kaisen 0",
-   "progress": 1,
-   "episodes": 1,
-   "score": 8.7,
-   "format": "MOVIE",
-   "year": 2021,
-   "genres": [
-    "Action",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/131573"
-  },
-  {
-   "title": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
-   "romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.7,
-   "format": "TV",
-   "year": 2026,
-   "genres": [
-    "Action",
-    "Drama",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/172463"
-  },
-  {
-   "title": "Love, Chunibyo & Other Delusions - Heart Throb -",
-   "romaji": "Chuunibyou demo Koi ga Shitai! Ren",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.7,
-   "format": "TV",
-   "year": 2014,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/18671"
-  },
-  {
-   "title": "My Teen Romantic Comedy SNAFU Climax!",
-   "romaji": "Yahari Ore no Seishun Love Come wa Machigatteiru. Kan",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.7,
-   "format": "TV",
-   "year": 2020,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/108489"
-  },
-  {
-   "title": "My Teen Romantic Comedy SNAFU TOO!",
-   "romaji": "Yahari Ore no Seishun Love Come wa Machigatteiru. Zoku",
-   "progress": 13,
-   "episodes": 13,
-   "score": 8.7,
-   "format": "TV",
-   "year": 2015,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/20698"
-  },
-  {
-   "title": "Vivy -Fluorite Eye's Song-",
-   "romaji": "Vivy: Fluorite Eye’s Song",
-   "progress": 13,
-   "episodes": 13,
-   "score": 8.7,
-   "format": "TV",
-   "year": 2021,
-   "genres": [
-    "Action",
-    "Drama",
-    "Music",
-    "Sci-Fi",
-    "Thriller"
-   ],
-   "url": "https://anilist.co/anime/128546"
-  },
-  {
-   "title": "Alya Sometimes Hides Her Feelings in Russian",
-   "romaji": "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.6,
-   "format": "TV",
-   "year": 2024,
-   "genres": [
-    "Comedy",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/162804"
-  },
-  {
-   "title": "Another",
-   "romaji": "Another",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.6,
-   "format": "TV",
-   "year": 2012,
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Psychological",
-    "Supernatural",
-    "Thriller"
-   ],
-   "url": "https://anilist.co/anime/11111"
-  },
-  {
-   "title": "Classroom of the Elite Season 2",
-   "romaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season",
-   "progress": 13,
-   "episodes": 13,
-   "score": 8.6,
-   "format": "TV",
-   "year": 2022,
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Psychological"
-   ],
-   "url": "https://anilist.co/anime/145545"
-  },
-  {
-   "title": "Fate/Zero Season 2",
-   "romaji": "Fate/Zero 2nd Season",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.6,
-   "format": "TV",
-   "year": 2012,
-   "genres": [
-    "Action",
-    "Drama",
-    "Fantasy",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/11741"
-  },
-  {
-   "title": "KONOSUBA -An Explosion on This Wonderful World!",
-   "romaji": "Kono Subarashii Sekai ni Bakuen wo!",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.6,
-   "format": "TV",
-   "year": 2023,
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/150075"
-  },
-  {
-   "title": "Lord of Mysteries",
-   "romaji": "Guimi Zhi Zhu: Xiaochou Pian",
-   "progress": 13,
-   "episodes": 13,
-   "score": 8.6,
-   "format": "ONA",
-   "year": 2025,
-   "genres": [
-    "Action",
-    "Drama",
-    "Fantasy",
-    "Mystery",
-    "Supernatural",
-    "Thriller"
-   ],
-   "url": "https://anilist.co/anime/137667"
-  },
-  {
-   "title": "Love, Chunibyo & Other Delusions",
-   "romaji": "Chuunibyou demo Koi ga Shitai!",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.6,
-   "format": "TV",
-   "year": 2012,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/14741"
-  },
-  {
-   "title": "Love, Chunibyo & Other Delusions - Heart Throb -: The Rikka Wars/ Apocalypse of the Wicked Lord Shingan Reborn",
-   "romaji": "Chuunibyou demo Koi ga Shitai! Ren: Saisei no... Jaou Shingan Mokushiroku",
-   "progress": 1,
-   "episodes": 1,
-   "score": 8.6,
-   "format": "OVA",
-   "year": 2014,
-   "genres": [
-    "Comedy",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/20889"
-  },
-  {
-   "title": "That Time I Got Reincarnated as a Slime Season 3",
-   "romaji": "Tensei Shitara Slime Datta Ken 3rd Season",
-   "progress": 24,
-   "episodes": 24,
-   "score": 8.6,
-   "format": "TV",
-   "year": 2024,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/156822"
-  },
-  {
-   "title": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
-   "romaji": "Otomege Sekai wa Mob ni Kibishii Sekai desu",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.6,
-   "format": "TV",
-   "year": 2022,
-   "genres": [
-    "Action",
-    "Fantasy",
-    "Mecha",
-    "Romance"
-   ],
-   "url": "https://anilist.co/anime/142074"
-  },
-  {
-   "title": "Chainsaw Man",
-   "romaji": "Chainsaw Man",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.5,
-   "format": "TV",
-   "year": 2022,
-   "genres": [
-    "Action",
-    "Drama",
-    "Horror",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/127230"
-  },
-  {
-   "title": "Children who Chase Lost Voices",
-   "romaji": "Hoshi wo Ou Kodomo",
-   "progress": 1,
-   "episodes": 1,
-   "score": 8.5,
-   "format": "MOVIE",
-   "year": 2011,
-   "genres": [
-    "Adventure",
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "url": "https://anilist.co/anime/9760"
-  },
-  {
-   "title": "Classroom of the Elite",
-   "romaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.5,
-   "format": "TV",
-   "year": 2017,
-   "genres": [
-    "Drama",
-    "Psychological"
-   ],
-   "url": "https://anilist.co/anime/98659"
-  },
-  {
-   "title": "Cyberpunk: Edgerunners",
-   "romaji": "Cyberpunk: Edgerunners",
-   "progress": 10,
-   "episodes": 10,
-   "score": 8.5,
-   "format": "ONA",
-   "year": 2022,
-   "genres": [
-    "Action",
-    "Drama",
-    "Psychological",
-    "Sci-Fi"
-   ],
-   "url": "https://anilist.co/anime/120377"
-  },
-  {
-   "title": "DAN DA DAN",
-   "romaji": "Dandadan",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.5,
-   "format": "TV",
-   "year": 2024,
-   "genres": [
-    "Action",
-    "Comedy",
-    "Drama",
-    "Romance",
-    "Sci-Fi",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/171018"
-  },
-  {
-   "title": "DAN DA DAN Season 2",
-   "romaji": "Dandadan 2nd Season",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.5,
-   "format": "TV",
-   "year": 2025,
-   "genres": [
-    "Action",
-    "Comedy",
-    "Drama",
-    "Romance",
-    "Sci-Fi",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/185660"
-  },
-  {
-   "title": "JUJUTSU KAISEN",
-   "romaji": "Jujutsu Kaisen",
-   "progress": 24,
-   "episodes": 24,
-   "score": 8.5,
-   "format": "TV",
-   "year": 2020,
-   "genres": [
-    "Action",
-    "Drama",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/113415"
-  },
-  {
-   "title": "JUJUTSU KAISEN Season 2",
-   "romaji": "Jujutsu Kaisen 2nd Season",
-   "progress": 23,
-   "episodes": 23,
-   "score": 8.5,
-   "format": "TV",
-   "year": 2023,
-   "genres": [
-    "Action",
-    "Drama",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/145064"
-  },
-  {
-   "title": "Kill la Kill: GOODBYE AGAIN",
-   "romaji": "Kill la Kill Tokubetsu-hen",
-   "progress": 1,
-   "episodes": 1,
-   "score": 8.5,
-   "format": "OVA",
-   "year": 2014,
-   "genres": [
-    "Action",
-    "Comedy",
-    "Ecchi"
-   ],
-   "url": "https://anilist.co/anime/20572"
-  },
-  {
-   "title": "KONOSUBA -God's blessing on this wonderful world! 3",
-   "romaji": "Kono Subarashii Sekai ni Shukufuku wo! 3",
-   "progress": 11,
-   "episodes": 11,
-   "score": 8.5,
-   "format": "TV",
-   "year": 2024,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Ecchi",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/136804"
-  },
-  {
-   "title": "KONOSUBA -God's blessing on this wonderful world!- Legend of Crimson",
-   "romaji": "Kono Subarashii Sekai ni Shukufuku wo! Kurenai Densetsu",
-   "progress": 1,
-   "episodes": 1,
-   "score": 8.5,
-   "format": "MOVIE",
-   "year": 2019,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Ecchi",
-    "Fantasy",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/102976"
-  },
-  {
-   "title": "Love, Chunibyo & Other Delusions: Glimmering...Explosive Festival (Slapstick Noel)",
-   "romaji": "Chuunibyou demo Koi ga Shitai!: Kirameki no… Slapstick Noel",
-   "progress": 1,
-   "episodes": 1,
-   "score": 8.5,
-   "format": "OVA",
-   "year": 2013,
-   "genres": [
-    "Comedy",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/16934"
-  },
-  {
-   "title": "Planetarian",
-   "romaji": "planetarian: Chiisana Hoshi no Yume",
-   "progress": 5,
-   "episodes": 5,
-   "score": 8.5,
-   "format": "ONA",
-   "year": 2016,
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "url": "https://anilist.co/anime/21732"
-  },
-  {
-   "title": "planetarian: Snow Globe",
-   "romaji": "planetarian: Snow Globe",
-   "progress": 1,
-   "episodes": 1,
-   "score": 8.5,
-   "format": "OVA",
-   "year": 2021,
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Romance",
-    "Sci-Fi"
-   ],
-   "url": "https://anilist.co/anime/113595"
-  },
-  {
-   "title": "Solo Leveling",
-   "romaji": "Ore dake Level Up na Ken",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.5,
-   "format": "TV",
-   "year": 2024,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/151807"
-  },
-  {
-   "title": "That Time I Got Reincarnated as a Slime",
-   "romaji": "Tensei Shitara Slime Datta Ken",
-   "progress": 24,
-   "episodes": 24,
-   "score": 8.5,
-   "format": "TV",
-   "year": 2018,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/101280"
-  },
-  {
-   "title": "Fate/Zero",
-   "romaji": "Fate/Zero",
-   "progress": 13,
-   "episodes": 13,
-   "score": 8.4,
-   "format": "TV",
-   "year": 2011,
-   "genres": [
-    "Action",
-    "Drama",
-    "Fantasy",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/10087"
-  },
-  {
-   "title": "Girls' Last Tour",
-   "romaji": "Shoujo Shuumatsu Ryokou",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.4,
-   "format": "TV",
-   "year": 2017,
-   "genres": [
-    "Adventure",
-    "Sci-Fi",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/99420"
-  },
-  {
-   "title": "KONOSUBA -God's blessing on this wonderful world!",
-   "romaji": "Kono Subarashii Sekai ni Shukufuku wo!",
-   "progress": 10,
-   "episodes": 10,
-   "score": 8.4,
-   "format": "TV",
-   "year": 2016,
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Ecchi",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/21202"
-  },
-  {
-   "title": "KONOSUBA -God's blessing on this wonderful world! 2",
-   "romaji": "Kono Subarashii Sekai ni Shukufuku wo! 2",
-   "progress": 10,
-   "episodes": 10,
-   "score": 8.4,
-   "format": "TV",
-   "year": 2017,
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Ecchi",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/21699"
-  },
-  {
-   "title": "My Teen Romantic Comedy SNAFU",
-   "romaji": "Yahari Ore no Seishun Love Come wa Machigatteiru.",
-   "progress": 13,
-   "episodes": 13,
-   "score": 8.4,
-   "format": "TV",
-   "year": 2013,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/14813"
-  },
-  {
-   "title": "Zom 100: Bucket List of the Dead",
-   "romaji": "Zom 100: Zombie ni Naru Made ni Shitai 100 no Koto",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8.3,
-   "format": "TV",
-   "year": 2023,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Horror",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/159831"
-  },
-  {
-   "title": "Another: The Other",
-   "romaji": "Another: The Other - Inga",
-   "progress": 1,
-   "episodes": 1,
-   "score": 8.2,
-   "format": "OVA",
-   "year": 2012,
-   "genres": [
-    "Horror",
-    "Mystery",
-    "Thriller"
-   ],
-   "url": "https://anilist.co/anime/11701"
-  },
-  {
-   "title": "Fate/stay night: Unlimited Blade Works 2nd Season",
-   "romaji": "Fate/stay night: Unlimited Blade Works 2nd Season",
-   "progress": 13,
-   "episodes": 13,
-   "score": 8.2,
-   "format": "TV",
-   "year": 2015,
-   "genres": [
-    "Action",
-    "Drama",
-    "Fantasy",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/20792"
-  },
-  {
-   "title": "Steins;Gate: Soumei Eichi no Cognitive Computing",
-   "romaji": "Steins;Gate: Soumei Eichi no Cognitive Computing",
-   "progress": 4,
-   "episodes": 4,
-   "score": 8.1,
-   "format": "ONA",
-   "year": 2014,
-   "genres": [
-    "Comedy",
-    "Sci-Fi"
-   ],
-   "url": "https://anilist.co/anime/20907"
-  },
-  {
-   "title": "Akudama Drive",
-   "romaji": "Akudama Drive",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8,
-   "format": "TV",
-   "year": 2020,
-   "genres": [
-    "Action",
-    "Drama",
-    "Sci-Fi",
-    "Thriller"
-   ],
-   "url": "https://anilist.co/anime/116566"
-  },
-  {
-   "title": "Chainsaw Man – The Movie: Reze Arc",
-   "romaji": "Chainsaw Man: Reze-hen",
-   "progress": 1,
-   "episodes": 1,
-   "score": 8,
-   "format": "MOVIE",
-   "year": 2025,
-   "genres": [
-    "Action",
-    "Drama",
-    "Horror",
-    "Romance",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/171627"
-  },
-  {
-   "title": "ERASED",
-   "romaji": "Boku dake ga Inai Machi",
-   "progress": 12,
-   "episodes": 12,
-   "score": 8,
-   "format": "TV",
-   "year": 2016,
-   "genres": [
-    "Drama",
-    "Mystery",
-    "Psychological",
-    "Supernatural",
-    "Thriller"
-   ],
-   "url": "https://anilist.co/anime/21234"
-  },
-  {
-   "title": "Fate/stay night",
-   "romaji": "Fate/stay night",
-   "progress": 24,
-   "episodes": 24,
-   "score": 8,
-   "format": "TV",
-   "year": 2006,
-   "genres": [
-    "Action",
-    "Fantasy",
-    "Romance",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/356"
-  },
-  {
-   "title": "KONOSUBA -God's blessing on this wonderful world! 2: God's Blessings on These Wonderful Works of Art!",
-   "romaji": "Kono Subarashii Sekai ni Shukufuku wo! 2: Kono Subarashii Geijutsu ni Shukufuku wo!",
-   "progress": 1,
-   "episodes": 1,
-   "score": 8,
-   "format": "OVA",
-   "year": 2017,
-   "genres": [
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/97996"
-  },
-  {
-   "title": "That Time I Got Reincarnated as a Slime OAD",
-   "romaji": "Tensei Shitara Slime Datta Ken OVA",
-   "progress": 5,
-   "episodes": 5,
-   "score": 8,
-   "format": "OVA",
-   "year": 2019,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Ecchi",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/106509"
-  },
-  {
-   "title": "KONOSUBA -God's blessing on this wonderful world!: God's Blessings On This Wonderful Choker!",
-   "romaji": "Kono Subarashii Sekai ni Shukufuku wo!: Kono Subarashii Choker ni Shukufuku wo!",
-   "progress": 1,
-   "episodes": 1,
-   "score": 7.9,
-   "format": "OVA",
-   "year": 2016,
-   "genres": [
-    "Comedy",
-    "Ecchi",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/21574"
-  },
-  {
-   "title": "My Teen Romantic Comedy SNAFU OVA",
-   "romaji": "Yahari Ore no Seishun Love Come wa Machigatteiru.: Kochira to Shite mo Karera Kanojora no Yukusue ni Sachi Ookaran Koto wo Negawazaru wo Enai.",
-   "progress": 1,
-   "episodes": 1,
-   "score": 7.9,
-   "format": "OVA",
-   "year": 2013,
-   "genres": [
-    "Comedy",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/18753"
-  },
-  {
-   "title": "My Teen Romantic Comedy SNAFU TOO! OVA",
-   "romaji": "Yahari Ore no Seishun Love Come wa Machigatteiru. Zoku: Kitto, Onnanoko wa Osatou to Spice to Suteki na Nanika de Dekiteiru",
-   "progress": 1,
-   "episodes": 1,
-   "score": 7.9,
-   "format": "OVA",
-   "year": 2016,
-   "genres": [
-    "Comedy",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/21769"
-  },
-  {
-   "title": "Yahari Ore no Seishun Love Come wa Machigatteiru. Kan: Dakara, Shishunki wa Owarazu ni, Seishun wa Tsuzuiteiku.",
-   "romaji": "Yahari Ore no Seishun Love Come wa Machigatteiru. Kan: Dakara, Shishunki wa Owarazu ni, Seishun wa Tsuzuiteiku.",
-   "progress": 1,
-   "episodes": 1,
-   "score": 7.9,
-   "format": "OVA",
-   "year": 2023,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/128643"
-  },
-  {
-   "title": "Masamune-kun's Revenge",
-   "romaji": "Masamune-kun no Revenge",
-   "progress": 12,
-   "episodes": 12,
-   "score": 7.8,
-   "format": "TV",
-   "year": 2017,
-   "genres": [
-    "Comedy",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/21857"
-  },
-  {
-   "title": "Masamune-kun's Revenge R",
-   "romaji": "Masamune-kun no Revenge R",
-   "progress": 12,
-   "episodes": 12,
-   "score": 7.8,
-   "format": "TV",
-   "year": 2023,
-   "genres": [
-    "Comedy",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/146953"
-  },
-  {
-   "title": "Planetarian: Storyteller of the Stars",
-   "romaji": "planetarian: Hoshi no Hito",
-   "progress": 1,
-   "episodes": 1,
-   "score": 7.8,
-   "format": "MOVIE",
-   "year": 2016,
-   "genres": [
-    "Drama",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "url": "https://anilist.co/anime/21771"
-  },
-  {
-   "title": "The Daily Life of the Immortal King Season 5",
-   "romaji": "Xian Wang de Richang Shenghuo 5",
-   "progress": 12,
-   "episodes": 12,
-   "score": 7.8,
-   "format": "ONA",
-   "year": 2026,
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/185857"
-  },
-  {
-   "title": "The Daily Life of the Immortal King Season 2",
-   "romaji": "Xian Wang De Richang Shenghuo 2",
-   "progress": 12,
-   "episodes": 12,
-   "score": 7.7,
-   "format": "ONA",
-   "year": 2021,
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/126357"
-  },
-  {
-   "title": "The Daily Life of the Immortal King Season 3",
-   "romaji": "Xian Wang De Richang Shenghuo 3",
-   "progress": 12,
-   "episodes": 12,
-   "score": 7.7,
-   "format": "ONA",
-   "year": 2022,
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/141852"
-  },
-  {
-   "title": "The Daily Life of the Immortal King Season 4",
-   "romaji": "Xian Wang De Richang Shenghuo 4",
-   "progress": 12,
-   "episodes": 12,
-   "score": 7.7,
-   "format": "ONA",
-   "year": 2024,
-   "genres": [
-    "Action",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/156110"
-  },
-  {
-   "title": "Masamune-kun's Revenge OAD",
-   "romaji": "Masamune-kun no Revenge OVA",
-   "progress": 1,
-   "episodes": 1,
-   "score": 7.5,
-   "format": "OVA",
-   "year": 2018,
-   "genres": [
-    "Comedy",
-    "Romance",
-    "Slice of Life"
-   ],
-   "url": "https://anilist.co/anime/101213"
-  },
-  {
-   "title": "The Daily Life of the Immortal King",
-   "romaji": "Xian Wang De Richang Shenghuo",
-   "progress": 15,
-   "episodes": 15,
-   "score": 7.5,
-   "format": "ONA",
-   "year": 2020,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Fantasy"
-   ],
-   "url": "https://anilist.co/anime/114121"
-  },
-  {
-   "title": "Gleipnir",
-   "romaji": "Gleipnir",
-   "progress": 13,
-   "episodes": 13,
-   "score": 7,
-   "format": "TV",
-   "year": 2020,
-   "genres": [
-    "Action",
-    "Ecchi",
-    "Mystery",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/108241"
-  },
-  {
-   "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
-   "romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
-   "progress": 12,
-   "episodes": 12,
-   "score": 7,
-   "format": "TV",
-   "year": 2021,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Fantasy",
-    "Mystery",
-    "Romance"
-   ],
-   "url": "https://anilist.co/anime/129898"
-  }
- ],
- "paused": [],
- "dropped": [
-  {
-   "title": "Knights of Sidonia",
-   "romaji": "Sidonia no Kishi",
-   "progress": 0,
-   "episodes": 12,
-   "score": null,
-   "format": "TV",
-   "year": 2014,
-   "genres": [
-    "Action",
-    "Fantasy",
-    "Mecha",
-    "Sci-Fi"
-   ],
-   "url": "https://anilist.co/anime/19775"
-  },
-  {
-   "title": "Knights of Sidonia: Battle for Planet Nine",
-   "romaji": "Sidonia no Kishi: Daikyuu Wakusei Seneki",
-   "progress": 0,
-   "episodes": 12,
-   "score": null,
-   "format": "TV",
-   "year": 2015,
-   "genres": [
-    "Action",
-    "Fantasy",
-    "Mecha",
-    "Sci-Fi"
-   ],
-   "url": "https://anilist.co/anime/20762"
-  },
-  {
-   "title": "Knights of Sidonia: Love Woven in the Stars",
-   "romaji": "Sidonia no Kishi: Ai Tsumugu Hoshi",
-   "progress": 0,
-   "episodes": 1,
-   "score": null,
-   "format": "MOVIE",
-   "year": 2021,
-   "genres": [
-    "Action",
-    "Drama",
-    "Mecha",
-    "Sci-Fi"
-   ],
-   "url": "https://anilist.co/anime/99730"
-  },
-  {
-   "title": "Sidonia no Kishi Movie",
-   "romaji": "Sidonia no Kishi Movie",
-   "progress": 0,
-   "episodes": 1,
-   "score": null,
-   "format": "MOVIE",
-   "year": 2015,
-   "genres": [
-    "Action",
-    "Fantasy",
-    "Mecha",
-    "Sci-Fi",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/21154"
-  }
- ],
  "planning": [
   {
    "title": "5 Centimeters per Second",
@@ -4330,6 +2527,1809 @@
     "Slice of Life"
    ],
    "url": "https://anilist.co/anime/20665"
+  }
+ ],
+ "paused": [],
+ "dropped": [
+  {
+   "title": "Knights of Sidonia",
+   "romaji": "Sidonia no Kishi",
+   "progress": 0,
+   "episodes": 12,
+   "score": null,
+   "format": "TV",
+   "year": 2014,
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/19775"
+  },
+  {
+   "title": "Knights of Sidonia: Battle for Planet Nine",
+   "romaji": "Sidonia no Kishi: Daikyuu Wakusei Seneki",
+   "progress": 0,
+   "episodes": 12,
+   "score": null,
+   "format": "TV",
+   "year": 2015,
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/20762"
+  },
+  {
+   "title": "Knights of Sidonia: Love Woven in the Stars",
+   "romaji": "Sidonia no Kishi: Ai Tsumugu Hoshi",
+   "progress": 0,
+   "episodes": 1,
+   "score": null,
+   "format": "MOVIE",
+   "year": 2021,
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/99730"
+  },
+  {
+   "title": "Sidonia no Kishi Movie",
+   "romaji": "Sidonia no Kishi Movie",
+   "progress": 0,
+   "episodes": 1,
+   "score": null,
+   "format": "MOVIE",
+   "year": 2015,
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Mecha",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/21154"
+  }
+ ],
+ "completed": [
+  {
+   "title": "86 EIGHTY-SIX",
+   "romaji": "86: Eighty Six",
+   "progress": 11,
+   "episodes": 11,
+   "score": 10,
+   "format": "TV",
+   "year": 2021,
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/116589"
+  },
+  {
+   "title": "86 EIGHTY-SIX Part 2",
+   "romaji": "86: Eighty Six Part 2",
+   "progress": 12,
+   "episodes": 12,
+   "score": 10,
+   "format": "TV",
+   "year": 2021,
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/131586"
+  },
+  {
+   "title": "A Silent Voice",
+   "romaji": "Koe no Katachi",
+   "progress": 1,
+   "episodes": 1,
+   "score": 10,
+   "format": "MOVIE",
+   "year": 2016,
+   "genres": [
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/20954"
+  },
+  {
+   "title": "Frieren: Beyond Journey’s End",
+   "romaji": "Sousou no Frieren",
+   "progress": 28,
+   "episodes": 28,
+   "score": 10,
+   "format": "TV",
+   "year": 2023,
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/154587"
+  },
+  {
+   "title": "Rascal Does Not Dream of a Dreaming Girl",
+   "romaji": "Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai",
+   "progress": 1,
+   "episodes": 1,
+   "score": 10,
+   "format": "MOVIE",
+   "year": 2019,
+   "genres": [
+    "Drama",
+    "Psychological",
+    "Romance",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/104157"
+  },
+  {
+   "title": "Rascal Does Not Dream of a Knapsack Kid",
+   "romaji": "Seishun Buta Yarou wa Randoseru Girl no Yume wo Minai",
+   "progress": 1,
+   "episodes": 1,
+   "score": 10,
+   "format": "MOVIE",
+   "year": 2023,
+   "genres": [
+    "Drama",
+    "Psychological",
+    "Romance",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/161474"
+  },
+  {
+   "title": "Rascal Does Not Dream of a Sister Venturing Out",
+   "romaji": "Seishun Buta Yarou wa Odekake Sister no Yume wo Minai",
+   "progress": 1,
+   "episodes": 1,
+   "score": 10,
+   "format": "MOVIE",
+   "year": 2023,
+   "genres": [
+    "Drama",
+    "Psychological",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/154967"
+  },
+  {
+   "title": "Rascal Does Not Dream of Bunny Girl Senpai",
+   "romaji": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
+   "progress": 13,
+   "episodes": 13,
+   "score": 10,
+   "format": "TV",
+   "year": 2018,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery",
+    "Psychological",
+    "Romance",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/101291"
+  },
+  {
+   "title": "Your Name.",
+   "romaji": "Kimi no Na wa.",
+   "progress": 1,
+   "episodes": 1,
+   "score": 10,
+   "format": "MOVIE",
+   "year": 2016,
+   "genres": [
+    "Drama",
+    "Romance",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/21519"
+  },
+  {
+   "title": "Frieren: Beyond Journey’s End Season 2",
+   "romaji": "Sousou no Frieren 2nd Season",
+   "progress": 10,
+   "episodes": 10,
+   "score": 9.8,
+   "format": "TV",
+   "year": 2026,
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/182255"
+  },
+  {
+   "title": "Call of the Night Season 2",
+   "romaji": "Yofukashi no Uta Season 2",
+   "progress": 12,
+   "episodes": 12,
+   "score": 9.5,
+   "format": "TV",
+   "year": 2025,
+   "genres": [
+    "Comedy",
+    "Psychological",
+    "Romance",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/175914"
+  },
+  {
+   "title": "DARLING in the FRANXX",
+   "romaji": "Darling in the Franxx",
+   "progress": 24,
+   "episodes": 24,
+   "score": 9.5,
+   "format": "TV",
+   "year": 2018,
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Psychological",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/99423"
+  },
+  {
+   "title": "Lycoris Recoil",
+   "romaji": "Lycoris Recoil",
+   "progress": 13,
+   "episodes": 13,
+   "score": 9.5,
+   "format": "TV",
+   "year": 2022,
+   "genres": [
+    "Action",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/143270"
+  },
+  {
+   "title": "Lycoris Recoil -Friends are thieves of time.-",
+   "romaji": "Lycoris Recoil: Friends are thieves of time.",
+   "progress": 6,
+   "episodes": 6,
+   "score": 9.5,
+   "format": "ONA",
+   "year": 2025,
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/179706"
+  },
+  {
+   "title": "Solo Leveling Season 2 -Arise from the Shadow-",
+   "romaji": "Ore dake Level Up na Ken: Season 2 - Arise from the Shadow",
+   "progress": 13,
+   "episodes": 13,
+   "score": 9.5,
+   "format": "TV",
+   "year": 2025,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/176496"
+  },
+  {
+   "title": "Tengoku Daimakyo",
+   "romaji": "Tengoku Daimakyou",
+   "progress": 13,
+   "episodes": 13,
+   "score": 9.5,
+   "format": "TV",
+   "year": 2023,
+   "genres": [
+    "Adventure",
+    "Mystery",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/155783"
+  },
+  {
+   "title": "Summer Time Rendering",
+   "romaji": "Summer Time Render",
+   "progress": 25,
+   "episodes": 25,
+   "score": 9.3,
+   "format": "TV",
+   "year": 2022,
+   "genres": [
+    "Action",
+    "Drama",
+    "Mystery",
+    "Supernatural",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/129201"
+  },
+  {
+   "title": "Call of the Night",
+   "romaji": "Yofukashi no Uta",
+   "progress": 13,
+   "episodes": 13,
+   "score": 9.2,
+   "format": "TV",
+   "year": 2022,
+   "genres": [
+    "Comedy",
+    "Psychological",
+    "Romance",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/141391"
+  },
+  {
+   "title": "Hell’s Paradise",
+   "romaji": "Jigokuraku",
+   "progress": 13,
+   "episodes": 13,
+   "score": 9.2,
+   "format": "TV",
+   "year": 2023,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Mystery",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/128893"
+  },
+  {
+   "title": "Hell’s Paradise Season 2",
+   "romaji": "Jigokuraku 2nd Season",
+   "progress": 12,
+   "episodes": 12,
+   "score": 9.2,
+   "format": "TV",
+   "year": 2026,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Mystery",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/166613"
+  },
+  {
+   "title": "Steins;Gate The Movie – Load Region of Déjà Vu",
+   "romaji": "Steins;Gate: Fuka Ryouiki no Déjà vu",
+   "progress": 1,
+   "episodes": 1,
+   "score": 9.2,
+   "format": "MOVIE",
+   "year": 2013,
+   "genres": [
+    "Drama",
+    "Romance",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/11577"
+  },
+  {
+   "title": "Terror in Resonance",
+   "romaji": "Zankyou no Terror",
+   "progress": 11,
+   "episodes": 11,
+   "score": 9.2,
+   "format": "TV",
+   "year": 2014,
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Psychological",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/20661"
+  },
+  {
+   "title": "That Time I Got Reincarnated as a Slime Season 2 Part 2",
+   "romaji": "Tensei Shitara Slime Datta Ken 2nd Season Part 2",
+   "progress": 12,
+   "episodes": 12,
+   "score": 9.2,
+   "format": "TV",
+   "year": 2021,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/116742"
+  },
+  {
+   "title": "That Time I Got Reincarnated as a Slime the Movie: Scarlet Bond",
+   "romaji": "Tensei Shitara Slime Datta Ken: Guren no Kizuna-hen",
+   "progress": 1,
+   "episodes": 1,
+   "score": 9.2,
+   "format": "MOVIE",
+   "year": 2022,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/139498"
+  },
+  {
+   "title": "Kiznaiver",
+   "romaji": "Kiznaiver",
+   "progress": 12,
+   "episodes": 12,
+   "score": 9,
+   "format": "TV",
+   "year": 2016,
+   "genres": [
+    "Drama",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/21421"
+  },
+  {
+   "title": "Orange",
+   "romaji": "orange",
+   "progress": 13,
+   "episodes": 13,
+   "score": 9,
+   "format": "TV",
+   "year": 2016,
+   "genres": [
+    "Drama",
+    "Romance",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/21647"
+  },
+  {
+   "title": "Rascal Does Not Dream of Santa Claus",
+   "romaji": "Seishun Buta Yarou wa Santa Claus no Yume wo Minai",
+   "progress": 13,
+   "episodes": 13,
+   "score": 9,
+   "format": "TV",
+   "year": 2025,
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Psychological",
+    "Romance",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/171046"
+  },
+  {
+   "title": "Steins;Gate",
+   "romaji": "Steins;Gate",
+   "progress": 24,
+   "episodes": 24,
+   "score": 9,
+   "format": "TV",
+   "year": 2011,
+   "genres": [
+    "Drama",
+    "Psychological",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/9253"
+  },
+  {
+   "title": "Steins;Gate: Egoistic Poriomania",
+   "romaji": "Steins;Gate: Oukoubakko no Poriomania",
+   "progress": 1,
+   "episodes": 1,
+   "score": 9,
+   "format": "OVA",
+   "year": 2012,
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/10863"
+  },
+  {
+   "title": "That Time I Got Reincarnated as a Slime Season 2",
+   "romaji": "Tensei Shitara Slime Datta Ken 2nd Season",
+   "progress": 12,
+   "episodes": 12,
+   "score": 9,
+   "format": "TV",
+   "year": 2021,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/108511"
+  },
+  {
+   "title": "That Time I Got Reincarnated as a Slime: Visions of Coleus",
+   "romaji": "Tensei Shitara Slime Datta Ken: Coleus no Yume",
+   "progress": 3,
+   "episodes": 3,
+   "score": 9,
+   "format": "OVA",
+   "year": 2023,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/161802"
+  },
+  {
+   "title": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs Season 2",
+   "romaji": "Otomege Sekai wa Mob ni Kibishii Sekai desu 2",
+   "progress": 12,
+   "episodes": 12,
+   "score": 9,
+   "format": "TV",
+   "year": 2026,
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Mecha",
+    "Romance"
+   ],
+   "url": "https://anilist.co/anime/159309"
+  },
+  {
+   "title": "TSUKIMICHI -Moonlit Fantasy-",
+   "romaji": "Tsuki ga Michibiku Isekai Douchuu",
+   "progress": 12,
+   "episodes": 12,
+   "score": 9,
+   "format": "TV",
+   "year": 2021,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/125206"
+  },
+  {
+   "title": "TSUKIMICHI -Moonlit Fantasy- Season 2",
+   "romaji": "Tsuki ga Michibiku Isekai Douchuu 2nd Season",
+   "progress": 25,
+   "episodes": 25,
+   "score": 9,
+   "format": "TV",
+   "year": 2024,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/139518"
+  },
+  {
+   "title": "Charlotte",
+   "romaji": "Charlotte",
+   "progress": 13,
+   "episodes": 13,
+   "score": 8.9,
+   "format": "TV",
+   "year": 2015,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/20997"
+  },
+  {
+   "title": "Classroom of the Elite 4th Season: Second Year, First Semester",
+   "romaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season 2-nensei-hen Ichi Gakki",
+   "progress": 16,
+   "episodes": 16,
+   "score": 8.9,
+   "format": "TV",
+   "year": 2026,
+   "genres": [
+    "Drama",
+    "Psychological"
+   ],
+   "url": "https://anilist.co/anime/180745"
+  },
+  {
+   "title": "Classroom of the Elite Season 3",
+   "romaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 3rd Season",
+   "progress": 13,
+   "episodes": 13,
+   "score": 8.9,
+   "format": "TV",
+   "year": 2024,
+   "genres": [
+    "Drama",
+    "Psychological"
+   ],
+   "url": "https://anilist.co/anime/146066"
+  },
+  {
+   "title": "Kill la Kill",
+   "romaji": "Kill la Kill",
+   "progress": 24,
+   "episodes": 24,
+   "score": 8.9,
+   "format": "TV",
+   "year": 2013,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Ecchi"
+   ],
+   "url": "https://anilist.co/anime/18679"
+  },
+  {
+   "title": "Noragami Aragoto",
+   "romaji": "Noragami ARAGOTO",
+   "progress": 13,
+   "episodes": 13,
+   "score": 8.9,
+   "format": "TV",
+   "year": 2015,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/21128"
+  },
+  {
+   "title": "Toradora!",
+   "romaji": "Toradora!",
+   "progress": 25,
+   "episodes": 25,
+   "score": 8.9,
+   "format": "TV",
+   "year": 2008,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/4224"
+  },
+  {
+   "title": "WIND BREAKER",
+   "romaji": "WIND BREAKER",
+   "progress": 13,
+   "episodes": 13,
+   "score": 8.9,
+   "format": "TV",
+   "year": 2024,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama"
+   ],
+   "url": "https://anilist.co/anime/163270"
+  },
+  {
+   "title": "WIND BREAKER Season 2",
+   "romaji": "WIND BREAKER Season 2",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.9,
+   "format": "TV",
+   "year": 2025,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama"
+   ],
+   "url": "https://anilist.co/anime/178680"
+  },
+  {
+   "title": "Fate/stay night: Unlimited Blade Works",
+   "romaji": "Fate/stay night: Unlimited Blade Works",
+   "progress": 13,
+   "episodes": 13,
+   "score": 8.8,
+   "format": "TV",
+   "year": 2014,
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/19603"
+  },
+  {
+   "title": "Love, Chunibyo & Other Delusions: Take on Me",
+   "romaji": "Chuunibyou demo Koi ga Shitai!: Take On Me",
+   "progress": 1,
+   "episodes": 1,
+   "score": 8.8,
+   "format": "MOVIE",
+   "year": 2018,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/98762"
+  },
+  {
+   "title": "Noragami",
+   "romaji": "Noragami",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.8,
+   "format": "TV",
+   "year": 2014,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/20447"
+  },
+  {
+   "title": "Orange: Future",
+   "romaji": "orange: Mirai",
+   "progress": 1,
+   "episodes": 1,
+   "score": 8.8,
+   "format": "MOVIE",
+   "year": 2016,
+   "genres": [
+    "Drama",
+    "Psychological",
+    "Romance",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/97669"
+  },
+  {
+   "title": "The Eminence in Shadow",
+   "romaji": "Kage no Jitsuryokusha ni Naritakute!",
+   "progress": 20,
+   "episodes": 20,
+   "score": 8.8,
+   "format": "TV",
+   "year": 2022,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/130298"
+  },
+  {
+   "title": "The Eminence in Shadow Season 2",
+   "romaji": "Kage no Jitsuryokusha ni Naritakute! 2nd season",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.8,
+   "format": "TV",
+   "year": 2023,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/161964"
+  },
+  {
+   "title": "JUJUTSU KAISEN 0",
+   "romaji": "Jujutsu Kaisen 0",
+   "progress": 1,
+   "episodes": 1,
+   "score": 8.7,
+   "format": "MOVIE",
+   "year": 2021,
+   "genres": [
+    "Action",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/131573"
+  },
+  {
+   "title": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+   "romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.7,
+   "format": "TV",
+   "year": 2026,
+   "genres": [
+    "Action",
+    "Drama",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/172463"
+  },
+  {
+   "title": "Love, Chunibyo & Other Delusions - Heart Throb -",
+   "romaji": "Chuunibyou demo Koi ga Shitai! Ren",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.7,
+   "format": "TV",
+   "year": 2014,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/18671"
+  },
+  {
+   "title": "My Teen Romantic Comedy SNAFU Climax!",
+   "romaji": "Yahari Ore no Seishun Love Come wa Machigatteiru. Kan",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.7,
+   "format": "TV",
+   "year": 2020,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/108489"
+  },
+  {
+   "title": "My Teen Romantic Comedy SNAFU TOO!",
+   "romaji": "Yahari Ore no Seishun Love Come wa Machigatteiru. Zoku",
+   "progress": 13,
+   "episodes": 13,
+   "score": 8.7,
+   "format": "TV",
+   "year": 2015,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/20698"
+  },
+  {
+   "title": "Vivy -Fluorite Eye's Song-",
+   "romaji": "Vivy: Fluorite Eye’s Song",
+   "progress": 13,
+   "episodes": 13,
+   "score": 8.7,
+   "format": "TV",
+   "year": 2021,
+   "genres": [
+    "Action",
+    "Drama",
+    "Music",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/128546"
+  },
+  {
+   "title": "Alya Sometimes Hides Her Feelings in Russian",
+   "romaji": "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.6,
+   "format": "TV",
+   "year": 2024,
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/162804"
+  },
+  {
+   "title": "Another",
+   "romaji": "Another",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.6,
+   "format": "TV",
+   "year": 2012,
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Psychological",
+    "Supernatural",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/11111"
+  },
+  {
+   "title": "Classroom of the Elite Season 2",
+   "romaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season",
+   "progress": 13,
+   "episodes": 13,
+   "score": 8.6,
+   "format": "TV",
+   "year": 2022,
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Psychological"
+   ],
+   "url": "https://anilist.co/anime/145545"
+  },
+  {
+   "title": "Fate/Zero Season 2",
+   "romaji": "Fate/Zero 2nd Season",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.6,
+   "format": "TV",
+   "year": 2012,
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/11741"
+  },
+  {
+   "title": "KONOSUBA -An Explosion on This Wonderful World!",
+   "romaji": "Kono Subarashii Sekai ni Bakuen wo!",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.6,
+   "format": "TV",
+   "year": 2023,
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/150075"
+  },
+  {
+   "title": "Lord of Mysteries",
+   "romaji": "Guimi Zhi Zhu: Xiaochou Pian",
+   "progress": 13,
+   "episodes": 13,
+   "score": 8.6,
+   "format": "ONA",
+   "year": 2025,
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Supernatural",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/137667"
+  },
+  {
+   "title": "Love, Chunibyo & Other Delusions",
+   "romaji": "Chuunibyou demo Koi ga Shitai!",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.6,
+   "format": "TV",
+   "year": 2012,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/14741"
+  },
+  {
+   "title": "Love, Chunibyo & Other Delusions - Heart Throb -: The Rikka Wars/ Apocalypse of the Wicked Lord Shingan Reborn",
+   "romaji": "Chuunibyou demo Koi ga Shitai! Ren: Saisei no... Jaou Shingan Mokushiroku",
+   "progress": 1,
+   "episodes": 1,
+   "score": 8.6,
+   "format": "OVA",
+   "year": 2014,
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/20889"
+  },
+  {
+   "title": "That Time I Got Reincarnated as a Slime Season 3",
+   "romaji": "Tensei Shitara Slime Datta Ken 3rd Season",
+   "progress": 24,
+   "episodes": 24,
+   "score": 8.6,
+   "format": "TV",
+   "year": 2024,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/156822"
+  },
+  {
+   "title": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
+   "romaji": "Otomege Sekai wa Mob ni Kibishii Sekai desu",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.6,
+   "format": "TV",
+   "year": 2022,
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Mecha",
+    "Romance"
+   ],
+   "url": "https://anilist.co/anime/142074"
+  },
+  {
+   "title": "Chainsaw Man",
+   "romaji": "Chainsaw Man",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.5,
+   "format": "TV",
+   "year": 2022,
+   "genres": [
+    "Action",
+    "Drama",
+    "Horror",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/127230"
+  },
+  {
+   "title": "Children who Chase Lost Voices",
+   "romaji": "Hoshi wo Ou Kodomo",
+   "progress": 1,
+   "episodes": 1,
+   "score": 8.5,
+   "format": "MOVIE",
+   "year": 2011,
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "url": "https://anilist.co/anime/9760"
+  },
+  {
+   "title": "Classroom of the Elite",
+   "romaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.5,
+   "format": "TV",
+   "year": 2017,
+   "genres": [
+    "Drama",
+    "Psychological"
+   ],
+   "url": "https://anilist.co/anime/98659"
+  },
+  {
+   "title": "Cyberpunk: Edgerunners",
+   "romaji": "Cyberpunk: Edgerunners",
+   "progress": 10,
+   "episodes": 10,
+   "score": 8.5,
+   "format": "ONA",
+   "year": 2022,
+   "genres": [
+    "Action",
+    "Drama",
+    "Psychological",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/120377"
+  },
+  {
+   "title": "DAN DA DAN",
+   "romaji": "Dandadan",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.5,
+   "format": "TV",
+   "year": 2024,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/171018"
+  },
+  {
+   "title": "DAN DA DAN Season 2",
+   "romaji": "Dandadan 2nd Season",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.5,
+   "format": "TV",
+   "year": 2025,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/185660"
+  },
+  {
+   "title": "JUJUTSU KAISEN",
+   "romaji": "Jujutsu Kaisen",
+   "progress": 24,
+   "episodes": 24,
+   "score": 8.5,
+   "format": "TV",
+   "year": 2020,
+   "genres": [
+    "Action",
+    "Drama",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/113415"
+  },
+  {
+   "title": "JUJUTSU KAISEN Season 2",
+   "romaji": "Jujutsu Kaisen 2nd Season",
+   "progress": 23,
+   "episodes": 23,
+   "score": 8.5,
+   "format": "TV",
+   "year": 2023,
+   "genres": [
+    "Action",
+    "Drama",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/145064"
+  },
+  {
+   "title": "Kill la Kill: GOODBYE AGAIN",
+   "romaji": "Kill la Kill Tokubetsu-hen",
+   "progress": 1,
+   "episodes": 1,
+   "score": 8.5,
+   "format": "OVA",
+   "year": 2014,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Ecchi"
+   ],
+   "url": "https://anilist.co/anime/20572"
+  },
+  {
+   "title": "KONOSUBA -God's blessing on this wonderful world! 3",
+   "romaji": "Kono Subarashii Sekai ni Shukufuku wo! 3",
+   "progress": 11,
+   "episodes": 11,
+   "score": 8.5,
+   "format": "TV",
+   "year": 2024,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Ecchi",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/136804"
+  },
+  {
+   "title": "KONOSUBA -God's blessing on this wonderful world!- Legend of Crimson",
+   "romaji": "Kono Subarashii Sekai ni Shukufuku wo! Kurenai Densetsu",
+   "progress": 1,
+   "episodes": 1,
+   "score": 8.5,
+   "format": "MOVIE",
+   "year": 2019,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Ecchi",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/102976"
+  },
+  {
+   "title": "Love, Chunibyo & Other Delusions: Glimmering...Explosive Festival (Slapstick Noel)",
+   "romaji": "Chuunibyou demo Koi ga Shitai!: Kirameki no… Slapstick Noel",
+   "progress": 1,
+   "episodes": 1,
+   "score": 8.5,
+   "format": "OVA",
+   "year": 2013,
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/16934"
+  },
+  {
+   "title": "Planetarian",
+   "romaji": "planetarian: Chiisana Hoshi no Yume",
+   "progress": 5,
+   "episodes": 5,
+   "score": 8.5,
+   "format": "ONA",
+   "year": 2016,
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/21732"
+  },
+  {
+   "title": "planetarian: Snow Globe",
+   "romaji": "planetarian: Snow Globe",
+   "progress": 1,
+   "episodes": 1,
+   "score": 8.5,
+   "format": "OVA",
+   "year": 2021,
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/113595"
+  },
+  {
+   "title": "Solo Leveling",
+   "romaji": "Ore dake Level Up na Ken",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.5,
+   "format": "TV",
+   "year": 2024,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/151807"
+  },
+  {
+   "title": "That Time I Got Reincarnated as a Slime",
+   "romaji": "Tensei Shitara Slime Datta Ken",
+   "progress": 24,
+   "episodes": 24,
+   "score": 8.5,
+   "format": "TV",
+   "year": 2018,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/101280"
+  },
+  {
+   "title": "Fate/Zero",
+   "romaji": "Fate/Zero",
+   "progress": 13,
+   "episodes": 13,
+   "score": 8.4,
+   "format": "TV",
+   "year": 2011,
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/10087"
+  },
+  {
+   "title": "Girls' Last Tour",
+   "romaji": "Shoujo Shuumatsu Ryokou",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.4,
+   "format": "TV",
+   "year": 2017,
+   "genres": [
+    "Adventure",
+    "Sci-Fi",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/99420"
+  },
+  {
+   "title": "KONOSUBA -God's blessing on this wonderful world!",
+   "romaji": "Kono Subarashii Sekai ni Shukufuku wo!",
+   "progress": 10,
+   "episodes": 10,
+   "score": 8.4,
+   "format": "TV",
+   "year": 2016,
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Ecchi",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/21202"
+  },
+  {
+   "title": "KONOSUBA -God's blessing on this wonderful world! 2",
+   "romaji": "Kono Subarashii Sekai ni Shukufuku wo! 2",
+   "progress": 10,
+   "episodes": 10,
+   "score": 8.4,
+   "format": "TV",
+   "year": 2017,
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Ecchi",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/21699"
+  },
+  {
+   "title": "My Teen Romantic Comedy SNAFU",
+   "romaji": "Yahari Ore no Seishun Love Come wa Machigatteiru.",
+   "progress": 13,
+   "episodes": 13,
+   "score": 8.4,
+   "format": "TV",
+   "year": 2013,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/14813"
+  },
+  {
+   "title": "Zom 100: Bucket List of the Dead",
+   "romaji": "Zom 100: Zombie ni Naru Made ni Shitai 100 no Koto",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.3,
+   "format": "TV",
+   "year": 2023,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Horror",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/159831"
+  },
+  {
+   "title": "Another: The Other",
+   "romaji": "Another: The Other - Inga",
+   "progress": 1,
+   "episodes": 1,
+   "score": 8.2,
+   "format": "OVA",
+   "year": 2012,
+   "genres": [
+    "Horror",
+    "Mystery",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/11701"
+  },
+  {
+   "title": "Fate/stay night: Unlimited Blade Works 2nd Season",
+   "romaji": "Fate/stay night: Unlimited Blade Works 2nd Season",
+   "progress": 13,
+   "episodes": 13,
+   "score": 8.2,
+   "format": "TV",
+   "year": 2015,
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/20792"
+  },
+  {
+   "title": "Steins;Gate: Soumei Eichi no Cognitive Computing",
+   "romaji": "Steins;Gate: Soumei Eichi no Cognitive Computing",
+   "progress": 4,
+   "episodes": 4,
+   "score": 8.1,
+   "format": "ONA",
+   "year": 2014,
+   "genres": [
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/20907"
+  },
+  {
+   "title": "Akudama Drive",
+   "romaji": "Akudama Drive",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8,
+   "format": "TV",
+   "year": 2020,
+   "genres": [
+    "Action",
+    "Drama",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/116566"
+  },
+  {
+   "title": "Chainsaw Man – The Movie: Reze Arc",
+   "romaji": "Chainsaw Man: Reze-hen",
+   "progress": 1,
+   "episodes": 1,
+   "score": 8,
+   "format": "MOVIE",
+   "year": 2025,
+   "genres": [
+    "Action",
+    "Drama",
+    "Horror",
+    "Romance",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/171627"
+  },
+  {
+   "title": "ERASED",
+   "romaji": "Boku dake ga Inai Machi",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8,
+   "format": "TV",
+   "year": 2016,
+   "genres": [
+    "Drama",
+    "Mystery",
+    "Psychological",
+    "Supernatural",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/21234"
+  },
+  {
+   "title": "Fate/stay night",
+   "romaji": "Fate/stay night",
+   "progress": 24,
+   "episodes": 24,
+   "score": 8,
+   "format": "TV",
+   "year": 2006,
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Romance",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/356"
+  },
+  {
+   "title": "KONOSUBA -God's blessing on this wonderful world! 2: God's Blessings on These Wonderful Works of Art!",
+   "romaji": "Kono Subarashii Sekai ni Shukufuku wo! 2: Kono Subarashii Geijutsu ni Shukufuku wo!",
+   "progress": 1,
+   "episodes": 1,
+   "score": 8,
+   "format": "OVA",
+   "year": 2017,
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/97996"
+  },
+  {
+   "title": "That Time I Got Reincarnated as a Slime OAD",
+   "romaji": "Tensei Shitara Slime Datta Ken OVA",
+   "progress": 5,
+   "episodes": 5,
+   "score": 8,
+   "format": "OVA",
+   "year": 2019,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Ecchi",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/106509"
+  },
+  {
+   "title": "KONOSUBA -God's blessing on this wonderful world!: God's Blessings On This Wonderful Choker!",
+   "romaji": "Kono Subarashii Sekai ni Shukufuku wo!: Kono Subarashii Choker ni Shukufuku wo!",
+   "progress": 1,
+   "episodes": 1,
+   "score": 7.9,
+   "format": "OVA",
+   "year": 2016,
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/21574"
+  },
+  {
+   "title": "My Teen Romantic Comedy SNAFU OVA",
+   "romaji": "Yahari Ore no Seishun Love Come wa Machigatteiru.: Kochira to Shite mo Karera Kanojora no Yukusue ni Sachi Ookaran Koto wo Negawazaru wo Enai.",
+   "progress": 1,
+   "episodes": 1,
+   "score": 7.9,
+   "format": "OVA",
+   "year": 2013,
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/18753"
+  },
+  {
+   "title": "My Teen Romantic Comedy SNAFU TOO! OVA",
+   "romaji": "Yahari Ore no Seishun Love Come wa Machigatteiru. Zoku: Kitto, Onnanoko wa Osatou to Spice to Suteki na Nanika de Dekiteiru",
+   "progress": 1,
+   "episodes": 1,
+   "score": 7.9,
+   "format": "OVA",
+   "year": 2016,
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/21769"
+  },
+  {
+   "title": "Yahari Ore no Seishun Love Come wa Machigatteiru. Kan: Dakara, Shishunki wa Owarazu ni, Seishun wa Tsuzuiteiku.",
+   "romaji": "Yahari Ore no Seishun Love Come wa Machigatteiru. Kan: Dakara, Shishunki wa Owarazu ni, Seishun wa Tsuzuiteiku.",
+   "progress": 1,
+   "episodes": 1,
+   "score": 7.9,
+   "format": "OVA",
+   "year": 2023,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/128643"
+  },
+  {
+   "title": "Masamune-kun's Revenge",
+   "romaji": "Masamune-kun no Revenge",
+   "progress": 12,
+   "episodes": 12,
+   "score": 7.8,
+   "format": "TV",
+   "year": 2017,
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/21857"
+  },
+  {
+   "title": "Masamune-kun's Revenge R",
+   "romaji": "Masamune-kun no Revenge R",
+   "progress": 12,
+   "episodes": 12,
+   "score": 7.8,
+   "format": "TV",
+   "year": 2023,
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/146953"
+  },
+  {
+   "title": "Planetarian: Storyteller of the Stars",
+   "romaji": "planetarian: Hoshi no Hito",
+   "progress": 1,
+   "episodes": 1,
+   "score": 7.8,
+   "format": "MOVIE",
+   "year": 2016,
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/21771"
+  },
+  {
+   "title": "The Daily Life of the Immortal King Season 5",
+   "romaji": "Xian Wang de Richang Shenghuo 5",
+   "progress": 12,
+   "episodes": 12,
+   "score": 7.8,
+   "format": "ONA",
+   "year": 2026,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/185857"
+  },
+  {
+   "title": "The Daily Life of the Immortal King Season 2",
+   "romaji": "Xian Wang De Richang Shenghuo 2",
+   "progress": 12,
+   "episodes": 12,
+   "score": 7.7,
+   "format": "ONA",
+   "year": 2021,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/126357"
+  },
+  {
+   "title": "The Daily Life of the Immortal King Season 3",
+   "romaji": "Xian Wang De Richang Shenghuo 3",
+   "progress": 12,
+   "episodes": 12,
+   "score": 7.7,
+   "format": "ONA",
+   "year": 2022,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/141852"
+  },
+  {
+   "title": "The Daily Life of the Immortal King Season 4",
+   "romaji": "Xian Wang De Richang Shenghuo 4",
+   "progress": 12,
+   "episodes": 12,
+   "score": 7.7,
+   "format": "ONA",
+   "year": 2024,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/156110"
+  },
+  {
+   "title": "Masamune-kun's Revenge OAD",
+   "romaji": "Masamune-kun no Revenge OVA",
+   "progress": 1,
+   "episodes": 1,
+   "score": 7.5,
+   "format": "OVA",
+   "year": 2018,
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "url": "https://anilist.co/anime/101213"
+  },
+  {
+   "title": "The Daily Life of the Immortal King",
+   "romaji": "Xian Wang De Richang Shenghuo",
+   "progress": 15,
+   "episodes": 15,
+   "score": 7.5,
+   "format": "ONA",
+   "year": 2020,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/114121"
+  },
+  {
+   "title": "Gleipnir",
+   "romaji": "Gleipnir",
+   "progress": 13,
+   "episodes": 13,
+   "score": 7,
+   "format": "TV",
+   "year": 2020,
+   "genres": [
+    "Action",
+    "Ecchi",
+    "Mystery",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/108241"
+  },
+  {
+   "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+   "romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
+   "progress": 12,
+   "episodes": 12,
+   "score": 7,
+   "format": "TV",
+   "year": 2021,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Romance"
+   ],
+   "url": "https://anilist.co/anime/129898"
   }
  ]
 }
