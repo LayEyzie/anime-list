@@ -1,0 +1,147 @@
+name: Aktualizacja listy anime z AniList
+
+on:
+  schedule:
+    - cron: "23 */4 * * *"   # co 4 godziny
+  workflow_dispatch:          # przycisk "Run workflow" do ręcznego uruchomienia
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      ANILIST_USER: "LayEyzie"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pobierz listę z AniList
+        run: |
+          python3 - <<'EOF'
+          import json, os, urllib.request, datetime
+          from zoneinfo import ZoneInfo
+
+          USER = os.environ["ANILIST_USER"]
+          QUERY = """
+          query ($u: String) {
+            MediaListCollection(userName: $u, type: ANIME) {
+              lists {
+                isCustomList
+                entries {
+                  status
+                  score(format: POINT_10_DECIMAL)
+                  progress
+                  repeat
+                  updatedAt
+                  media {
+                    id
+                    siteUrl
+                    episodes
+                    format
+                    seasonYear
+                    genres
+                    title { romaji english }
+                  }
+                }
+              }
+            }
+          }
+          """
+
+          req = urllib.request.Request(
+              "https://graphql.anilist.co",
+              data=json.dumps({"query": QUERY, "variables": {"u": USER}}).encode(),
+              headers={"Content-Type": "application/json",
+                       "Accept": "application/json",
+                       "User-Agent": "anime-list-sync"},
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=60) as r:
+                  data = json.load(r)
+          except urllib.error.HTTPError as e:
+              raise SystemExit(f"AniList zwrócił błąd {e.code}: {e.read().decode()[:500]}")
+          if data.get("errors"):
+              raise SystemExit(f"Błąd AniList: {data['errors']}")
+
+          entries = {}
+          for lst in data["data"]["MediaListCollection"]["lists"]:
+              if lst["isCustomList"]:
+                  continue
+              for e in lst["entries"]:
+                  entries[e["media"]["id"]] = e
+
+          SECTIONS = [
+              ("CURRENT", "Oglądam teraz"),
+              ("REPEATING", "Oglądam ponownie"),
+              ("COMPLETED", "Obejrzane"),
+              ("PAUSED", "Wstrzymane"),
+              ("DROPPED", "Porzucone"),
+              ("PLANNING", "Planuję obejrzeć"),
+          ]
+
+          def name(e):
+              t = e["media"]["title"]
+              return t["english"] or t["romaji"]
+
+          def line(e):
+              m, t = e["media"], e["media"]["title"]
+              title = f"**{name(e)}**"
+              if t["english"] and t["romaji"] and t["romaji"] != t["english"]:
+                  title += f" ({t['romaji']})"
+              parts = []
+              if m["format"]: parts.append(m["format"])
+              if m["seasonYear"]: parts.append(str(m["seasonYear"]))
+              eps = m["episodes"] or "?"
+              if e["status"] in ("CURRENT", "REPEATING", "PAUSED", "DROPPED"):
+                  parts.append(f"obejrzane odc.: {e['progress']}/{eps}")
+              elif m["episodes"]:
+                  parts.append(f"{eps} odc.")
+              if e["score"]:
+                  parts.append(f"moja ocena: {e['score']:g}/10")
+              if e["repeat"]:
+                  parts.append(f"obejrzane ponownie: {e['repeat']}x")
+              if m["genres"]:
+                  parts.append("gatunki: " + ", ".join(m["genres"]))
+              return f"- {title} — " + "; ".join(parts)
+
+          now = datetime.datetime.now(ZoneInfo("Europe/Warsaw")).strftime("%Y-%m-%d %H:%M")
+          out = [
+              f"# Lista anime użytkownika {USER} (AniList)",
+              "",
+              f"Ostatnia aktualizacja: {now} (czas polski). Źródło: https://anilist.co/user/{USER}/animelist",
+              "",
+              "Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.",
+          ]
+          export = {"user": USER, "updated": now}
+          for status, label in SECTIONS:
+              items = [e for e in entries.values() if e["status"] == status]
+              if status == "COMPLETED":
+                  items.sort(key=lambda e: (-(e["score"] or 0), name(e).lower()))
+              elif status in ("CURRENT", "REPEATING"):
+                  items.sort(key=lambda e: -(e["updatedAt"] or 0))
+              else:
+                  items.sort(key=lambda e: name(e).lower())
+              out += ["", f"## {label} ({len(items)})", ""]
+              out += [line(e) for e in items] or ["- (brak)"]
+              export[status.lower()] = [
+                  {"title": name(e), "romaji": e["media"]["title"]["romaji"],
+                   "progress": e["progress"], "episodes": e["media"]["episodes"],
+                   "score": e["score"] or None, "format": e["media"]["format"],
+                   "year": e["media"]["seasonYear"], "genres": e["media"]["genres"],
+                   "url": e["media"]["siteUrl"]}
+                  for e in items
+              ]
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write("\n".join(out) + "\n")
+          with open("anime.json", "w", encoding="utf-8") as f:
+              json.dump(export, f, ensure_ascii=False, indent=1)
+          print(f"Zapisano {len(entries)} pozycji.")
+          EOF
+
+      - name: Zapisz zmiany
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: Aktualizacja listy anime
+          file_pattern: README.md anime.json
