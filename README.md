@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-11-29 21:20 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-11-30 02:17 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -13,7 +13,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 ## Oglądam teraz (1)
 
-- **ASTRA LOST IN SPACE** (Kanata no Astra) — TV; 2019; obejrzane odc.: 1/12; gatunki: Adventure, Mystery, Sci-Fi
+- **ASTRA LOST IN SPACE** (Kanata no Astra) — TV; 2019; obejrzane odc.: 4/12; gatunki: Adventure, Mystery, Sci-Fi
 
 ## Oglądam ponownie (0)
 
