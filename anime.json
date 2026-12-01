@@ -1,21 +1,20 @@
 {
  "user": "LayEyzie",
- "updated": "2026-12-01 04:08",
+ "updated": "2026-12-01 20:08",
  "current": [
   {
-   "title": "ASTRA LOST IN SPACE",
-   "romaji": "Kanata no Astra",
-   "progress": 10,
-   "episodes": 12,
+   "title": "SAKAMOTO DAYS",
+   "romaji": "SAKAMOTO DAYS",
+   "progress": 0,
+   "episodes": 11,
    "score": null,
-   "format": "TV",
-   "year": 2019,
+   "format": "ONA",
+   "year": 2025,
    "genres": [
-    "Adventure",
-    "Mystery",
-    "Sci-Fi"
+    "Action",
+    "Comedy"
    ],
-   "url": "https://anilist.co/anime/107663"
+   "url": "https://anilist.co/anime/177709"
   }
  ],
  "repeating": [],
@@ -1664,20 +1663,6 @@
     "Fantasy"
    ],
    "url": "https://anilist.co/anime/142598"
-  },
-  {
-   "title": "SAKAMOTO DAYS",
-   "romaji": "SAKAMOTO DAYS",
-   "progress": 0,
-   "episodes": 11,
-   "score": null,
-   "format": "ONA",
-   "year": 2025,
-   "genres": [
-    "Action",
-    "Comedy"
-   ],
-   "url": "https://anilist.co/anime/177709"
   },
   {
    "title": "Secrets of the Silent Witch",
@@ -3619,6 +3604,21 @@
     "Romance"
    ],
    "url": "https://anilist.co/anime/142074"
+  },
+  {
+   "title": "ASTRA LOST IN SPACE",
+   "romaji": "Kanata no Astra",
+   "progress": 12,
+   "episodes": 12,
+   "score": 8.5,
+   "format": "TV",
+   "year": 2019,
+   "genres": [
+    "Adventure",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/107663"
   },
   {
    "title": "Chainsaw Man",

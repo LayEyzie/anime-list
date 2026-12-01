@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-01 04:08 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-01 20:08 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -13,13 +13,13 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 ## Oglądam teraz (1)
 
-- **ASTRA LOST IN SPACE** (Kanata no Astra) — TV; 2019; obejrzane odc.: 10/12; gatunki: Adventure, Mystery, Sci-Fi
+- **SAKAMOTO DAYS** — ONA; 2025; obejrzane odc.: 0/11; gatunki: Action, Comedy
 
 ## Oglądam ponownie (0)
 
 - (brak)
 
-## Planuję obejrzeć (162)
+## Planuję obejrzeć (161)
 
 - **5 Centimeters per Second** (Byousoku 5 Centimeter) — MOVIE; 2007; 3 odc.; gatunki: Drama, Romance, Slice of Life
 - **A Place Further Than the Universe** (Sora yori mo Tooi Basho) — TV; 2018; 13 odc.; gatunki: Adventure, Comedy, Drama
@@ -126,7 +126,6 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Rascal Does Not Dream of a Dear Friend** (Seishun Buta Yarou wa Dear Friend no Yume wo Minai) — MOVIE; 2026; 1 odc.; gatunki: Drama, Psychological, Romance, Supernatural
 - **Re:ZERO -Starting Life in Another World-** (Re:Zero kara Hajimeru Isekai Seikatsu) — TV; 2016; 25 odc.; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Romance, Thriller
 - **Reign of the Seven Spellblades** (Nanatsu no Maken ga Shihai Suru) — TV; 2023; 15 odc.; gatunki: Action, Fantasy
-- **SAKAMOTO DAYS** — ONA; 2025; 11 odc.; gatunki: Action, Comedy
 - **Secrets of the Silent Witch** (Silent Witch: Chinmoku no Majo no Kakushigoto) — TV; 2025; 13 odc.; gatunki: Drama, Fantasy
 - **Sentenced to Be a Hero** (Yuusha Kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku) — TV; 2026; 12 odc.; gatunki: Action, Drama, Fantasy
 - **Seraph of the End: Vampire Reign** (Owari no Seraph) — TV; 2015; 12 odc.; gatunki: Action, Drama, Fantasy, Mystery, Supernatural
@@ -195,7 +194,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Knights of Sidonia: Love Woven in the Stars** (Sidonia no Kishi: Ai Tsumugu Hoshi) — MOVIE; 2021; obejrzane odc.: 0/1; gatunki: Action, Drama, Mecha, Sci-Fi
 - **Sidonia no Kishi Movie** — MOVIE; 2015; obejrzane odc.: 0/1; gatunki: Action, Fantasy, Mecha, Sci-Fi, Supernatural
 
-## Obejrzane (110)
+## Obejrzane (111)
 
 - **86 EIGHTY-SIX** (86: Eighty Six) — TV; 2021; 11 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
 - **86 EIGHTY-SIX Part 2** (86: Eighty Six Part 2) — TV; 2021; 12 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
@@ -261,6 +260,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Love, Chunibyo & Other Delusions - Heart Throb -: The Rikka Wars/ Apocalypse of the Wicked Lord Shingan Reborn** (Chuunibyou demo Koi ga Shitai! Ren: Saisei no... Jaou Shingan Mokushiroku) — OVA; 2014; 1 odc.; moja ocena: 8.6/10; gatunki: Comedy, Romance, Slice of Life
 - **That Time I Got Reincarnated as a Slime Season 3** (Tensei Shitara Slime Datta Ken 3rd Season) — TV; 2024; 24 odc.; moja ocena: 8.6/10; gatunki: Action, Adventure, Comedy, Fantasy
 - **Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs** (Otomege Sekai wa Mob ni Kibishii Sekai desu) — TV; 2022; 12 odc.; moja ocena: 8.6/10; gatunki: Action, Fantasy, Mecha, Romance
+- **ASTRA LOST IN SPACE** (Kanata no Astra) — TV; 2019; 12 odc.; moja ocena: 8.5/10; gatunki: Adventure, Mystery, Sci-Fi
 - **Chainsaw Man** — TV; 2022; 12 odc.; moja ocena: 8.5/10; gatunki: Action, Drama, Horror, Supernatural
 - **Children who Chase Lost Voices** (Hoshi wo Ou Kodomo) — MOVIE; 2011; 1 odc.; moja ocena: 8.5/10; gatunki: Adventure, Drama, Fantasy, Romance
 - **Classroom of the Elite** (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e) — TV; 2017; 12 odc.; moja ocena: 8.5/10; gatunki: Drama, Psychological
