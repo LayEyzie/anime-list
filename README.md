@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-03 20:58 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-04 10:39 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -13,7 +13,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 ## Oglądam teraz (1)
 
-- **SAKAMOTO DAYS** — ONA; 2025; obejrzane odc.: 9/11; gatunki: Action, Comedy
+- **SAKAMOTO DAYS Part 2** — ONA; 2025; obejrzane odc.: 1/11; gatunki: Action, Comedy
 
 ## Oglądam ponownie (0)
 
@@ -194,7 +194,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Knights of Sidonia: Love Woven in the Stars** (Sidonia no Kishi: Ai Tsumugu Hoshi) — MOVIE; 2021; obejrzane odc.: 0/1; gatunki: Action, Drama, Mecha, Sci-Fi
 - **Sidonia no Kishi Movie** — MOVIE; 2015; obejrzane odc.: 0/1; gatunki: Action, Fantasy, Mecha, Sci-Fi, Supernatural
 
-## Obejrzane (111)
+## Obejrzane (112)
 
 - **86 EIGHTY-SIX** (86: Eighty Six) — TV; 2021; 11 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
 - **86 EIGHTY-SIX Part 2** (86: Eighty Six Part 2) — TV; 2021; 12 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
@@ -275,6 +275,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Love, Chunibyo & Other Delusions: Glimmering...Explosive Festival (Slapstick Noel)** (Chuunibyou demo Koi ga Shitai!: Kirameki no… Slapstick Noel) — OVA; 2013; 1 odc.; moja ocena: 8.5/10; gatunki: Comedy, Romance, Slice of Life
 - **Planetarian** (planetarian: Chiisana Hoshi no Yume) — ONA; 2016; 5 odc.; moja ocena: 8.5/10; gatunki: Drama, Fantasy, Sci-Fi
 - **planetarian: Snow Globe** — OVA; 2021; 1 odc.; moja ocena: 8.5/10; gatunki: Drama, Fantasy, Romance, Sci-Fi
+- **SAKAMOTO DAYS** — ONA; 2025; 11 odc.; moja ocena: 8.5/10; gatunki: Action, Comedy
 - **Solo Leveling** (Ore dake Level Up na Ken) — TV; 2024; 12 odc.; moja ocena: 8.5/10; gatunki: Action, Adventure, Fantasy
 - **That Time I Got Reincarnated as a Slime** (Tensei Shitara Slime Datta Ken) — TV; 2018; 24 odc.; moja ocena: 8.5/10; obejrzane ponownie: 1x; gatunki: Action, Adventure, Comedy, Fantasy
 - **Fate/Zero** — TV; 2011; 13 odc.; moja ocena: 8.4/10; gatunki: Action, Drama, Fantasy, Supernatural

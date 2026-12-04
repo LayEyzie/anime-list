@@ -1,11 +1,11 @@
 {
  "user": "LayEyzie",
- "updated": "2026-12-03 20:58",
+ "updated": "2026-12-04 10:39",
  "current": [
   {
-   "title": "SAKAMOTO DAYS",
-   "romaji": "SAKAMOTO DAYS",
-   "progress": 9,
+   "title": "SAKAMOTO DAYS Part 2",
+   "romaji": "SAKAMOTO DAYS Part 2",
+   "progress": 1,
    "episodes": 11,
    "score": null,
    "format": "ONA",
@@ -14,7 +14,7 @@
     "Action",
     "Comedy"
    ],
-   "url": "https://anilist.co/anime/177709"
+   "url": "https://anilist.co/anime/184237"
   }
  ],
  "repeating": [],
@@ -3843,6 +3843,20 @@
     "Sci-Fi"
    ],
    "url": "https://anilist.co/anime/113595"
+  },
+  {
+   "title": "SAKAMOTO DAYS",
+   "romaji": "SAKAMOTO DAYS",
+   "progress": 11,
+   "episodes": 11,
+   "score": 8.5,
+   "format": "ONA",
+   "year": 2025,
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "url": "https://anilist.co/anime/177709"
   },
   {
    "title": "Solo Leveling",
