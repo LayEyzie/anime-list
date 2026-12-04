@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-04 11:25 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-04 19:59 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -52,7 +52,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Date A Live** — TV; 2013; 12 odc.; gatunki: Action, Comedy, Ecchi, Fantasy, Mecha, Romance, Sci-Fi
 - **Days with My Stepsister** (Gimai Seikatsu) — TV; 2024; 12 odc.; gatunki: Romance, Slice of Life
 - **Delicious in Dungeon** (Dungeon Meshi) — TV; 2024; 24 odc.; gatunki: Adventure, Comedy, Fantasy
-- **DemVAMPS** — gatunki: Action, Supernatural
+- **DemVAMPS** — ONA; 2026; gatunki: Action, Supernatural
 - **Detectives These Days Are Crazy!** (Mattaku Saikin no Tantei to Kitara) — TV; 2025; 12 odc.; gatunki: Comedy, Mystery
 - **DON'T TOY WITH ME, MISS NAGATORO** (Ijiranaide, Nagatoro-san) — TV; 2021; 12 odc.; gatunki: Comedy, Romance, Slice of Life
 - **Dusk Maiden of Amnesia** (Tasogare Otome × Amnesia) — TV; 2012; 12 odc.; gatunki: Horror, Mystery, Romance, Supernatural

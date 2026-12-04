@@ -1,6 +1,6 @@
 {
  "user": "LayEyzie",
- "updated": "2026-12-04 11:25",
+ "updated": "2026-12-04 19:59",
  "current": [
   {
    "title": "SAKAMOTO DAYS Part 2",
@@ -520,8 +520,8 @@
    "progress": 0,
    "episodes": null,
    "score": null,
-   "format": null,
-   "year": null,
+   "format": "ONA",
+   "year": 2026,
    "genres": [
     "Action",
     "Supernatural"
