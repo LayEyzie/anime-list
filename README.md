@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-05 20:29 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-06 02:13 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -13,7 +13,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 ## Oglądam teraz (1)
 
-- **SAKAMOTO DAYS Part 2** — ONA; 2025; obejrzane odc.: 4/11; gatunki: Action, Comedy
+- **SAKAMOTO DAYS Part 2** — ONA; 2025; obejrzane odc.: 5/11; gatunki: Action, Comedy
 
 ## Oglądam ponownie (0)
 
