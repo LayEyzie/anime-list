@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-08 14:06 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-08 23:37 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -13,13 +13,13 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 ## Oglądam teraz (1)
 
-- **SAKAMOTO DAYS Part 2** — ONA; 2025; obejrzane odc.: 10/11; gatunki: Action, Comedy
+- **From the New World** (Shinsekai yori) — TV; 2012; obejrzane odc.: 4/25; gatunki: Drama, Horror, Mystery, Psychological, Sci-Fi, Supernatural
 
 ## Oglądam ponownie (0)
 
 - (brak)
 
-## Planuję obejrzeć (161)
+## Planuję obejrzeć (160)
 
 - **5 Centimeters per Second** (Byousoku 5 Centimeter) — MOVIE; 2007; 3 odc.; gatunki: Drama, Romance, Slice of Life
 - **A Place Further Than the Universe** (Sora yori mo Tooi Basho) — TV; 2018; 13 odc.; gatunki: Adventure, Comedy, Drama
@@ -65,7 +65,6 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Fool Night** — ONA; 2026; 12 odc.; gatunki: Drama, Psychological, Sci-Fi, Thriller
 - **Free Fire Daybreak** — 2027; gatunki: Action
 - **From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage** (Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Bouken-roku) — ONA; 2026; 12 odc.; gatunki: Action, Adventure, Fantasy
-- **From the New World** (Shinsekai yori) — TV; 2012; 25 odc.; gatunki: Drama, Horror, Mystery, Psychological, Sci-Fi, Supernatural
 - **Fruits Basket (2019)** (Fruits Basket: 1st Season) — TV; 2019; 25 odc.; gatunki: Comedy, Drama, Romance, Slice of Life, Supernatural
 - **Gachiakuta** — TV; 2025; 24 odc.; gatunki: Action, Drama, Fantasy
 - **Girls und Panzer** — TV; 2012; 12 odc.; gatunki: Action, Comedy, Sports
@@ -194,7 +193,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Knights of Sidonia: Love Woven in the Stars** (Sidonia no Kishi: Ai Tsumugu Hoshi) — MOVIE; 2021; obejrzane odc.: 0/1; gatunki: Action, Drama, Mecha, Sci-Fi
 - **Sidonia no Kishi Movie** — MOVIE; 2015; obejrzane odc.: 0/1; gatunki: Action, Fantasy, Mecha, Sci-Fi, Supernatural
 
-## Obejrzane (112)
+## Obejrzane (113)
 
 - **86 EIGHTY-SIX** (86: Eighty Six) — TV; 2021; 11 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
 - **86 EIGHTY-SIX Part 2** (86: Eighty Six Part 2) — TV; 2021; 12 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
@@ -223,6 +222,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Kiznaiver** — TV; 2016; 12 odc.; moja ocena: 9/10; gatunki: Drama, Romance, Sci-Fi
 - **Orange** (orange) — TV; 2016; 13 odc.; moja ocena: 9/10; gatunki: Drama, Romance, Supernatural
 - **Rascal Does Not Dream of Santa Claus** (Seishun Buta Yarou wa Santa Claus no Yume wo Minai) — TV; 2025; 13 odc.; moja ocena: 9/10; gatunki: Drama, Mystery, Psychological, Romance, Supernatural
+- **SAKAMOTO DAYS Part 2** — ONA; 2025; 11 odc.; moja ocena: 9/10; gatunki: Action, Comedy
 - **Steins;Gate** — TV; 2011; 24 odc.; moja ocena: 9/10; gatunki: Drama, Psychological, Sci-Fi, Thriller
 - **Steins;Gate: Egoistic Poriomania** (Steins;Gate: Oukoubakko no Poriomania) — OVA; 2012; 1 odc.; moja ocena: 9/10; gatunki: Comedy, Romance, Sci-Fi
 - **That Time I Got Reincarnated as a Slime Season 2** (Tensei Shitara Slime Datta Ken 2nd Season) — TV; 2021; 12 odc.; moja ocena: 9/10; gatunki: Action, Adventure, Comedy, Fantasy

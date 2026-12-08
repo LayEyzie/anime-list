@@ -1,20 +1,24 @@
 {
  "user": "LayEyzie",
- "updated": "2026-12-08 14:06",
+ "updated": "2026-12-08 23:37",
  "current": [
   {
-   "title": "SAKAMOTO DAYS Part 2",
-   "romaji": "SAKAMOTO DAYS Part 2",
-   "progress": 10,
-   "episodes": 11,
+   "title": "From the New World",
+   "romaji": "Shinsekai yori",
+   "progress": 4,
+   "episodes": 25,
    "score": null,
-   "format": "ONA",
-   "year": 2025,
+   "format": "TV",
+   "year": 2012,
    "genres": [
-    "Action",
-    "Comedy"
+    "Drama",
+    "Horror",
+    "Mystery",
+    "Psychological",
+    "Sci-Fi",
+    "Supernatural"
    ],
-   "url": "https://anilist.co/anime/184237"
+   "url": "https://anilist.co/anime/13125"
   }
  ],
  "repeating": [],
@@ -709,24 +713,6 @@
     "Fantasy"
    ],
    "url": "https://anilist.co/anime/208044"
-  },
-  {
-   "title": "From the New World",
-   "romaji": "Shinsekai yori",
-   "progress": 0,
-   "episodes": 25,
-   "score": null,
-   "format": "TV",
-   "year": 2012,
-   "genres": [
-    "Drama",
-    "Horror",
-    "Mystery",
-    "Psychological",
-    "Sci-Fi",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/13125"
   },
   {
    "title": "Fruits Basket (2019)",
@@ -3024,6 +3010,20 @@
     "Supernatural"
    ],
    "url": "https://anilist.co/anime/171046"
+  },
+  {
+   "title": "SAKAMOTO DAYS Part 2",
+   "romaji": "SAKAMOTO DAYS Part 2",
+   "progress": 11,
+   "episodes": 11,
+   "score": 9,
+   "format": "ONA",
+   "year": 2025,
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "url": "https://anilist.co/anime/184237"
   },
   {
    "title": "Steins;Gate",
