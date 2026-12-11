@@ -1,11 +1,11 @@
 {
  "user": "LayEyzie",
- "updated": "2026-12-10 18:59",
+ "updated": "2026-12-11 08:48",
  "current": [
   {
    "title": "From the New World",
    "romaji": "Shinsekai yori",
-   "progress": 7,
+   "progress": 9,
    "episodes": 25,
    "score": null,
    "format": "TV",
@@ -1844,6 +1844,21 @@
     "Supernatural"
    ],
    "url": "https://anilist.co/anime/143200"
+  },
+  {
+   "title": "Super Cube",
+   "romaji": "Chao Neng Lifang",
+   "progress": 0,
+   "episodes": 12,
+   "score": null,
+   "format": "ONA",
+   "year": 2025,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "url": "https://anilist.co/anime/166442"
   },
   {
    "title": "Suzume",

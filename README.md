@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-10 18:59 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-11 08:48 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -13,13 +13,13 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 ## Oglądam teraz (1)
 
-- **From the New World** (Shinsekai yori) — TV; 2012; obejrzane odc.: 7/25; gatunki: Drama, Horror, Mystery, Psychological, Sci-Fi, Supernatural
+- **From the New World** (Shinsekai yori) — TV; 2012; obejrzane odc.: 9/25; gatunki: Drama, Horror, Mystery, Psychological, Sci-Fi, Supernatural
 
 ## Oglądam ponownie (0)
 
 - (brak)
 
-## Planuję obejrzeć (160)
+## Planuję obejrzeć (161)
 
 - **5 Centimeters per Second** (Byousoku 5 Centimeter) — MOVIE; 2007; 3 odc.; gatunki: Drama, Romance, Slice of Life
 - **A Place Further Than the Universe** (Sora yori mo Tooi Basho) — TV; 2018; 13 odc.; gatunki: Adventure, Comedy, Drama
@@ -138,6 +138,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **SPY x FAMILY** (SPY×FAMILY) — TV; 2022; 12 odc.; gatunki: Action, Comedy, Slice of Life, Supernatural
 - **Summer Ghost** — MOVIE; 2021; 1 odc.; gatunki: Drama, Supernatural
 - **Summer Pockets** — TV; 2025; 26 odc.; gatunki: Drama, Romance, Slice of Life, Supernatural
+- **Super Cube** (Chao Neng Lifang) — ONA; 2025; 12 odc.; gatunki: Action, Adventure, Fantasy
 - **Suzume** (Suzume no Tojimari) — MOVIE; 2022; 1 odc.; gatunki: Adventure, Fantasy, Mystery, Supernatural
 - **Sword Art Online** — TV; 2012; 25 odc.; gatunki: Action, Adventure, Fantasy, Romance
 - **Synduality Noir** (SYNDUALITY Noir) — TV; 2023; 12 odc.; gatunki: Action, Mecha, Sci-Fi
