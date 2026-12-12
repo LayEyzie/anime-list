@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-11 10:09 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-12 02:53 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -13,7 +13,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 ## Oglądam teraz (1)
 
-- **From the New World** (Shinsekai yori) — TV; 2012; obejrzane odc.: 9/25; gatunki: Drama, Horror, Mystery, Psychological, Sci-Fi, Supernatural
+- **From the New World** (Shinsekai yori) — TV; 2012; obejrzane odc.: 11/25; gatunki: Drama, Horror, Mystery, Psychological, Sci-Fi, Supernatural
 
 ## Oglądam ponownie (0)
 
