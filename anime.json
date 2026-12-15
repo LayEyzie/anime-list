@@ -1,26 +1,7 @@
 {
  "user": "LayEyzie",
- "updated": "2026-12-14 16:33",
- "current": [
-  {
-   "title": "From the New World",
-   "romaji": "Shinsekai yori",
-   "progress": 19,
-   "episodes": 25,
-   "score": null,
-   "format": "TV",
-   "year": 2012,
-   "genres": [
-    "Drama",
-    "Horror",
-    "Mystery",
-    "Psychological",
-    "Sci-Fi",
-    "Supernatural"
-   ],
-   "url": "https://anilist.co/anime/13125"
-  }
- ],
+ "updated": "2026-12-15 09:55",
+ "current": [],
  "repeating": [],
  "planning": [
   {
@@ -3523,6 +3504,24 @@
     "Supernatural"
    ],
    "url": "https://anilist.co/anime/11741"
+  },
+  {
+   "title": "From the New World",
+   "romaji": "Shinsekai yori",
+   "progress": 25,
+   "episodes": 25,
+   "score": 8.6,
+   "format": "TV",
+   "year": 2012,
+   "genres": [
+    "Drama",
+    "Horror",
+    "Mystery",
+    "Psychological",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "url": "https://anilist.co/anime/13125"
   },
   {
    "title": "KONOSUBA -An Explosion on This Wonderful World!",

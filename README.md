@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-14 16:33 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-15 09:55 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -11,9 +11,9 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - Jeśli po ponownym pobraniu nadal nie ma zmian, powiedz użytkownikowi, że lista odświeża się co godzinę (zdarza się opóźnienie) i że może wymusić odświeżenie: github.com/LayEyzie/anime-list, zakładka Actions, przycisk Run workflow. Zasugeruj też sprawdzenie, czy pozycja na AniList nie jest oznaczona jako prywatna.
 - Przy polecaniu nie proponuj tytułów z sekcji Obejrzane ani Porzucone i bierz pod uwagę oceny użytkownika.
 
-## Oglądam teraz (1)
+## Oglądam teraz (0)
 
-- **From the New World** (Shinsekai yori) — TV; 2012; obejrzane odc.: 19/25; gatunki: Drama, Horror, Mystery, Psychological, Sci-Fi, Supernatural
+- (brak)
 
 ## Oglądam ponownie (0)
 
@@ -194,7 +194,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Knights of Sidonia: Love Woven in the Stars** (Sidonia no Kishi: Ai Tsumugu Hoshi) — MOVIE; 2021; obejrzane odc.: 0/1; gatunki: Action, Drama, Mecha, Sci-Fi
 - **Sidonia no Kishi Movie** — MOVIE; 2015; obejrzane odc.: 0/1; gatunki: Action, Fantasy, Mecha, Sci-Fi, Supernatural
 
-## Obejrzane (113)
+## Obejrzane (114)
 
 - **86 EIGHTY-SIX** (86: Eighty Six) — TV; 2021; 11 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
 - **86 EIGHTY-SIX Part 2** (86: Eighty Six Part 2) — TV; 2021; 12 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
@@ -255,6 +255,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Another** — TV; 2012; 12 odc.; moja ocena: 8.6/10; gatunki: Horror, Mystery, Psychological, Supernatural, Thriller
 - **Classroom of the Elite Season 2** (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season) — TV; 2022; 13 odc.; moja ocena: 8.6/10; gatunki: Drama, Mystery, Psychological
 - **Fate/Zero Season 2** (Fate/Zero 2nd Season) — TV; 2012; 12 odc.; moja ocena: 8.6/10; gatunki: Action, Drama, Fantasy, Supernatural
+- **From the New World** (Shinsekai yori) — TV; 2012; 25 odc.; moja ocena: 8.6/10; gatunki: Drama, Horror, Mystery, Psychological, Sci-Fi, Supernatural
 - **KONOSUBA -An Explosion on This Wonderful World!** (Kono Subarashii Sekai ni Bakuen wo!) — TV; 2023; 12 odc.; moja ocena: 8.6/10; gatunki: Adventure, Comedy, Fantasy
 - **Lord of Mysteries** (Guimi Zhi Zhu: Xiaochou Pian) — ONA; 2025; 13 odc.; moja ocena: 8.6/10; gatunki: Action, Drama, Fantasy, Mystery, Supernatural, Thriller
 - **Love, Chunibyo & Other Delusions** (Chuunibyou demo Koi ga Shitai!) — TV; 2012; 12 odc.; moja ocena: 8.6/10; gatunki: Comedy, Drama, Romance, Slice of Life
