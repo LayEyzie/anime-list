@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-16 18:54 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-17 00:14 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -13,7 +13,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 ## Oglądam teraz (1)
 
-- **Great Pretender** (GREAT PRETENDER) — ONA; 2020; obejrzane odc.: 4/23; gatunki: Action, Comedy, Drama, Thriller
+- **Great Pretender** (GREAT PRETENDER) — ONA; 2020; obejrzane odc.: 8/23; gatunki: Action, Comedy, Drama, Thriller
 
 ## Oglądam ponownie (0)
 
