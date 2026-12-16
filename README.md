@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-15 13:37 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-16 05:30 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -11,15 +11,15 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - Jeśli po ponownym pobraniu nadal nie ma zmian, powiedz użytkownikowi, że lista odświeża się co godzinę (zdarza się opóźnienie) i że może wymusić odświeżenie: github.com/LayEyzie/anime-list, zakładka Actions, przycisk Run workflow. Zasugeruj też sprawdzenie, czy pozycja na AniList nie jest oznaczona jako prywatna.
 - Przy polecaniu nie proponuj tytułów z sekcji Obejrzane ani Porzucone i bierz pod uwagę oceny użytkownika.
 
-## Oglądam teraz (0)
+## Oglądam teraz (1)
 
-- (brak)
+- **Great Pretender** (GREAT PRETENDER) — ONA; 2020; obejrzane odc.: 4/23; gatunki: Action, Comedy, Drama, Thriller
 
 ## Oglądam ponownie (0)
 
 - (brak)
 
-## Planuję obejrzeć (161)
+## Planuję obejrzeć (160)
 
 - **5 Centimeters per Second** (Byousoku 5 Centimeter) — MOVIE; 2007; 3 odc.; gatunki: Drama, Romance, Slice of Life
 - **A Place Further Than the Universe** (Sora yori mo Tooi Basho) — TV; 2018; 13 odc.; gatunki: Adventure, Comedy, Drama
@@ -70,7 +70,6 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Girls und Panzer** — TV; 2012; 12 odc.; gatunki: Action, Comedy, Sports
 - **GOBLIN SLAYER** (Goblin Slayer) — TV; 2018; 12 odc.; gatunki: Action, Adventure, Fantasy
 - **Golden Time** — TV; 2013; 24 odc.; gatunki: Drama, Romance
-- **Great Pretender** (GREAT PRETENDER) — ONA; 2020; 23 odc.; gatunki: Action, Comedy, Drama, Thriller
 - **Grimgar of Fantasy and Ash** (Hai to Gensou no Grimgar) — TV; 2016; 12 odc.; gatunki: Action, Adventure, Drama, Fantasy
 - **GROTESQQQUE** — MOVIE; 2026; 3 odc.; gatunki: Action, Comedy, Drama, Sci-Fi, Slice of Life, Supernatural
 - **Guilty Crown** — TV; 2011; 22 odc.; gatunki: Action, Drama, Mecha, Psychological, Romance, Sci-Fi

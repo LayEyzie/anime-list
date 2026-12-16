@@ -1,7 +1,24 @@
 {
  "user": "LayEyzie",
- "updated": "2026-12-15 13:37",
- "current": [],
+ "updated": "2026-12-16 05:30",
+ "current": [
+  {
+   "title": "Great Pretender",
+   "romaji": "GREAT PRETENDER",
+   "progress": 4,
+   "episodes": 23,
+   "score": null,
+   "format": "ONA",
+   "year": 2020,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/110349"
+  }
+ ],
  "repeating": [],
  "planning": [
   {
@@ -770,22 +787,6 @@
     "Romance"
    ],
    "url": "https://anilist.co/anime/17895"
-  },
-  {
-   "title": "Great Pretender",
-   "romaji": "GREAT PRETENDER",
-   "progress": 0,
-   "episodes": 23,
-   "score": null,
-   "format": "ONA",
-   "year": 2020,
-   "genres": [
-    "Action",
-    "Comedy",
-    "Drama",
-    "Thriller"
-   ],
-   "url": "https://anilist.co/anime/110349"
   },
   {
    "title": "Grimgar of Fantasy and Ash",
