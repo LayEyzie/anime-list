@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-16 05:30 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-16 07:29 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -19,7 +19,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 - (brak)
 
-## Planuję obejrzeć (160)
+## Planuję obejrzeć (161)
 
 - **5 Centimeters per Second** (Byousoku 5 Centimeter) — MOVIE; 2007; 3 odc.; gatunki: Drama, Romance, Slice of Life
 - **A Place Further Than the Universe** (Sora yori mo Tooi Basho) — TV; 2018; 13 odc.; gatunki: Adventure, Comedy, Drama
@@ -86,6 +86,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **I'm Getting Married to a Girl I Hate in My Class** (Class no Daikirai na Joshi to Kekkon Suru Koto ni Natta.) — TV; 2025; 12 odc.; gatunki: Comedy, Romance
 - **ID: INVADED** — TV; 2020; 13 odc.; gatunki: Drama, Mystery, Psychological, Sci-Fi, Thriller
 - **In/Spectre** (Kyokou Suiri) — TV; 2020; 12 odc.; gatunki: Comedy, Mystery, Romance, Supernatural
+- **Inexpressive Kashiwada and Expressive Oota** (Kao ni Denai Kashiwada-san to Kao ni Deru Oota-kun) — TV; 2025; 12 odc.; gatunki: Comedy, Romance, Slice of Life
 - **Insomniacs After School** (Kimi wa Houkago Insomnia) — TV; 2023; 13 odc.; gatunki: Romance, Slice of Life
 - **Is It Wrong to Try to Pick Up Girls in a Dungeon?** (Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka) — TV; 2015; 13 odc.; gatunki: Action, Adventure, Comedy, Fantasy, Romance
 - **Jormungand** — TV; 2012; 12 odc.; gatunki: Action, Adventure
