@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-17 13:53 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-17 17:54 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -155,7 +155,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **The Familiar of Zero** (Zero no Tsukaima) — TV; 2006; 13 odc.; gatunki: Action, Adventure, Comedy, Ecchi, Fantasy, Romance
 - **The Fragrant Flower Blooms With Dignity** (Kaoru Hana wa Rin to Saku) — TV; 2025; 13 odc.; gatunki: Comedy, Drama, Romance
 - **The Future Diary** (Mirai Nikki) — TV; 2011; 26 odc.; gatunki: Action, Horror, Mystery, Psychological, Supernatural, Thriller
-- **The Guy She Was Interested In Wasn't a Guy At All** (Ki ni Natteru Hito ga Otoko ja Nakatta) — TV; 2027; gatunki: Music, Romance
+- **The Guy She Was Interested In Wasn't a Guy At All** (Ki ni Natteru Hito ga Otoko ja Nakatta) — TV; 2027; 12 odc.; gatunki: Music, Romance
 - **The Misfit of Demon King Academy: History’s Strongest Demon King Reincarnates and Goes to School with His Descendants** (Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou) — TV; 2020; 13 odc.; gatunki: Action, Comedy, Fantasy
 - **The Orbital Children** (Chikyuugai Shounen Shoujo) — ONA; 2022; 6 odc.; gatunki: Adventure, Sci-Fi
 - **The Quintessential Quintuplets** (Go-toubun no Hanayome) — TV; 2019; 12 odc.; gatunki: Comedy, Drama, Romance, Slice of Life
