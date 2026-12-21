@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-21 19:52 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-21 21:26 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -13,13 +13,13 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 ## Oglądam teraz (1)
 
-- **Great Pretender** (GREAT PRETENDER) — ONA; 2020; obejrzane odc.: 13/23; gatunki: Action, Comedy, Drama, Thriller
+- **Re:ZERO -Starting Life in Another World-** (Re:Zero kara Hajimeru Isekai Seikatsu) — TV; 2016; obejrzane odc.: 0/25; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Romance, Thriller
 
 ## Oglądam ponownie (0)
 
 - (brak)
 
-## Planuję obejrzeć (161)
+## Planuję obejrzeć (160)
 
 - **5 Centimeters per Second** (Byousoku 5 Centimeter) — MOVIE; 2007; 3 odc.; gatunki: Drama, Romance, Slice of Life
 - **A Place Further Than the Universe** (Sora yori mo Tooi Basho) — TV; 2018; 13 odc.; gatunki: Adventure, Comedy, Drama
@@ -123,7 +123,6 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Plunderer** — TV; 2020; 24 odc.; gatunki: Action, Adventure, Comedy, Drama, Ecchi, Fantasy, Romance
 - **PSYCHO-PASS** — TV; 2012; 22 odc.; gatunki: Action, Psychological, Sci-Fi, Thriller
 - **Rascal Does Not Dream of a Dear Friend** (Seishun Buta Yarou wa Dear Friend no Yume wo Minai) — MOVIE; 2026; 1 odc.; gatunki: Drama, Psychological, Romance, Supernatural
-- **Re:ZERO -Starting Life in Another World-** (Re:Zero kara Hajimeru Isekai Seikatsu) — TV; 2016; 25 odc.; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Romance, Thriller
 - **Reign of the Seven Spellblades** (Nanatsu no Maken ga Shihai Suru) — TV; 2023; 15 odc.; gatunki: Action, Fantasy
 - **Secrets of the Silent Witch** (Silent Witch: Chinmoku no Majo no Kakushigoto) — TV; 2025; 13 odc.; gatunki: Drama, Fantasy
 - **Sentenced to Be a Hero** (Yuusha Kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku) — TV; 2026; 12 odc.; gatunki: Action, Drama, Fantasy
@@ -194,7 +193,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Knights of Sidonia: Love Woven in the Stars** (Sidonia no Kishi: Ai Tsumugu Hoshi) — MOVIE; 2021; obejrzane odc.: 0/1; gatunki: Action, Drama, Mecha, Sci-Fi
 - **Sidonia no Kishi Movie** — MOVIE; 2015; obejrzane odc.: 0/1; gatunki: Action, Fantasy, Mecha, Sci-Fi, Supernatural
 
-## Obejrzane (114)
+## Obejrzane (115)
 
 - **86 EIGHTY-SIX** (86: Eighty Six) — TV; 2021; 11 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
 - **86 EIGHTY-SIX Part 2** (86: Eighty Six Part 2) — TV; 2021; 12 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
@@ -240,6 +239,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **WIND BREAKER** — TV; 2024; 13 odc.; moja ocena: 8.9/10; gatunki: Action, Comedy, Drama
 - **WIND BREAKER Season 2** — TV; 2025; 12 odc.; moja ocena: 8.9/10; gatunki: Action, Comedy, Drama
 - **Fate/stay night: Unlimited Blade Works** — TV; 2014; 13 odc.; moja ocena: 8.8/10; gatunki: Action, Fantasy, Supernatural
+- **Great Pretender** (GREAT PRETENDER) — ONA; 2020; 23 odc.; moja ocena: 8.8/10; gatunki: Action, Comedy, Drama, Thriller
 - **Love, Chunibyo & Other Delusions: Take on Me** (Chuunibyou demo Koi ga Shitai!: Take On Me) — MOVIE; 2018; 1 odc.; moja ocena: 8.8/10; gatunki: Comedy, Drama, Romance, Slice of Life
 - **Noragami** — TV; 2014; 12 odc.; moja ocena: 8.8/10; gatunki: Action, Adventure, Comedy, Supernatural
 - **Orange: Future** (orange: Mirai) — MOVIE; 2016; 1 odc.; moja ocena: 8.8/10; gatunki: Drama, Psychological, Romance, Sci-Fi, Supernatural

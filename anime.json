@@ -1,22 +1,25 @@
 {
  "user": "LayEyzie",
- "updated": "2026-12-21 19:52",
+ "updated": "2026-12-21 21:26",
  "current": [
   {
-   "title": "Great Pretender",
-   "romaji": "GREAT PRETENDER",
-   "progress": 13,
-   "episodes": 23,
+   "title": "Re:ZERO -Starting Life in Another World-",
+   "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu",
+   "progress": 0,
+   "episodes": 25,
    "score": null,
-   "format": "ONA",
-   "year": 2020,
+   "format": "TV",
+   "year": 2016,
    "genres": [
     "Action",
-    "Comedy",
+    "Adventure",
     "Drama",
+    "Fantasy",
+    "Psychological",
+    "Romance",
     "Thriller"
    ],
-   "url": "https://anilist.co/anime/110349"
+   "url": "https://anilist.co/anime/21355"
   }
  ],
  "repeating": [],
@@ -1613,25 +1616,6 @@
     "Supernatural"
    ],
    "url": "https://anilist.co/anime/199340"
-  },
-  {
-   "title": "Re:ZERO -Starting Life in Another World-",
-   "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu",
-   "progress": 0,
-   "episodes": 25,
-   "score": null,
-   "format": "TV",
-   "year": 2016,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Fantasy",
-    "Psychological",
-    "Romance",
-    "Thriller"
-   ],
-   "url": "https://anilist.co/anime/21355"
   },
   {
    "title": "Reign of the Seven Spellblades",
@@ -3284,6 +3268,22 @@
     "Supernatural"
    ],
    "url": "https://anilist.co/anime/19603"
+  },
+  {
+   "title": "Great Pretender",
+   "romaji": "GREAT PRETENDER",
+   "progress": 23,
+   "episodes": 23,
+   "score": 8.8,
+   "format": "ONA",
+   "year": 2020,
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/110349"
   },
   {
    "title": "Love, Chunibyo & Other Delusions: Take on Me",
