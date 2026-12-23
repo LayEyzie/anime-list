@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-23 19:11 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-23 23:51 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -13,7 +13,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 ## Oglądam teraz (1)
 
-- **Re:ZERO -Starting Life in Another World-** (Re:Zero kara Hajimeru Isekai Seikatsu) — TV; 2016; obejrzane odc.: 7/25; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Romance, Thriller
+- **Re:ZERO -Starting Life in Another World-** (Re:Zero kara Hajimeru Isekai Seikatsu) — TV; 2016; obejrzane odc.: 10/25; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Romance, Thriller
 
 ## Oglądam ponownie (0)
 
