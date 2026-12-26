@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-26 19:00 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-26 21:25 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -20,9 +20,10 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 - (brak)
 
-## Planuję obejrzeć (160)
+## Planuję obejrzeć (161)
 
 - **5 Centimeters per Second** (Byousoku 5 Centimeter) — MOVIE; 2007; 3 odc.; gatunki: Drama, Romance, Slice of Life
+- **A Certain Scientific Railgun** (Toaru Kagaku no Railgun) — TV; 2009; 24 odc.; gatunki: Action, Fantasy, Sci-Fi
 - **A Place Further Than the Universe** (Sora yori mo Tooi Basho) — TV; 2018; 13 odc.; gatunki: Adventure, Comedy, Drama
 - **A Town Where You Live** (Kimi no Iru Machi) — TV; 2013; 12 odc.; gatunki: Drama, Romance, Slice of Life
 - **Akame ga Kill!** — TV; 2014; 24 odc.; gatunki: Action, Adventure, Drama, Fantasy, Horror, Psychological, Thriller

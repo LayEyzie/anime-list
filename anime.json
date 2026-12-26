@@ -1,6 +1,6 @@
 {
  "user": "LayEyzie",
- "updated": "2026-12-26 19:00",
+ "updated": "2026-12-26 21:25",
  "current": [
   {
    "title": "Re:ZERO -Starting Life in Another World- Season 2",
@@ -53,6 +53,21 @@
     "Slice of Life"
    ],
    "url": "https://anilist.co/anime/1689"
+  },
+  {
+   "title": "A Certain Scientific Railgun",
+   "romaji": "Toaru Kagaku no Railgun",
+   "progress": 0,
+   "episodes": 24,
+   "score": null,
+   "format": "TV",
+   "year": 2009,
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "url": "https://anilist.co/anime/6213"
   },
   {
    "title": "A Place Further Than the Universe",
