@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-26 21:25 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-26 22:42 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -11,10 +11,9 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - Jeśli po ponownym pobraniu nadal nie ma zmian, powiedz użytkownikowi, że lista odświeża się co godzinę (zdarza się opóźnienie) i że może wymusić odświeżenie: github.com/LayEyzie/anime-list, zakładka Actions, przycisk Run workflow. Zasugeruj też sprawdzenie, czy pozycja na AniList nie jest oznaczona jako prywatna.
 - Przy polecaniu nie proponuj tytułów z sekcji Obejrzane ani Porzucone i bierz pod uwagę oceny użytkownika.
 
-## Oglądam teraz (2)
+## Oglądam teraz (1)
 
 - **Re:ZERO -Starting Life in Another World- Season 2** (Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season) — TV; 2020; obejrzane odc.: 0/13; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Thriller
-- **Re:ZERO -Starting Life in Another World- OVAs** (Re:Zero kara Hajimeru Isekai Seikatsu OVA) — OVA; 2018; obejrzane odc.: 1/2; gatunki: Comedy, Drama, Fantasy, Psychological
 
 ## Oglądam ponownie (0)
 
@@ -195,7 +194,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Knights of Sidonia: Love Woven in the Stars** (Sidonia no Kishi: Ai Tsumugu Hoshi) — MOVIE; 2021; obejrzane odc.: 0/1; gatunki: Action, Drama, Mecha, Sci-Fi
 - **Sidonia no Kishi Movie** — MOVIE; 2015; obejrzane odc.: 0/1; gatunki: Action, Fantasy, Mecha, Sci-Fi, Supernatural
 
-## Obejrzane (116)
+## Obejrzane (117)
 
 - **86 EIGHTY-SIX** (86: Eighty Six) — TV; 2021; 11 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
 - **86 EIGHTY-SIX Part 2** (86: Eighty Six Part 2) — TV; 2021; 12 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
@@ -214,6 +213,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Lycoris Recoil -Friends are thieves of time.-** (Lycoris Recoil: Friends are thieves of time.) — ONA; 2025; 6 odc.; moja ocena: 9.5/10; gatunki: Comedy, Slice of Life
 - **Solo Leveling Season 2 -Arise from the Shadow-** (Ore dake Level Up na Ken: Season 2 - Arise from the Shadow) — TV; 2025; 13 odc.; moja ocena: 9.5/10; gatunki: Action, Adventure, Fantasy
 - **Tengoku Daimakyo** (Tengoku Daimakyou) — TV; 2023; 13 odc.; moja ocena: 9.5/10; gatunki: Adventure, Mystery, Sci-Fi, Thriller
+- **Re:ZERO -Starting Life in Another World- OVAs** (Re:Zero kara Hajimeru Isekai Seikatsu OVA) — OVA; 2018; 2 odc.; moja ocena: 9.3/10; gatunki: Comedy, Drama, Fantasy, Psychological
 - **Summer Time Rendering** (Summer Time Render) — TV; 2022; 25 odc.; moja ocena: 9.3/10; gatunki: Action, Drama, Mystery, Supernatural, Thriller
 - **Call of the Night** (Yofukashi no Uta) — TV; 2022; 13 odc.; moja ocena: 9.2/10; gatunki: Comedy, Psychological, Romance, Slice of Life, Supernatural
 - **Hell’s Paradise** (Jigokuraku) — TV; 2023; 13 odc.; moja ocena: 9.2/10; gatunki: Action, Adventure, Mystery, Supernatural

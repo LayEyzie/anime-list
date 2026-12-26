@@ -1,6 +1,6 @@
 {
  "user": "LayEyzie",
- "updated": "2026-12-26 21:25",
+ "updated": "2026-12-26 22:42",
  "current": [
   {
    "title": "Re:ZERO -Starting Life in Another World- Season 2",
@@ -19,22 +19,6 @@
     "Thriller"
    ],
    "url": "https://anilist.co/anime/108632"
-  },
-  {
-   "title": "Re:ZERO -Starting Life in Another World- OVAs",
-   "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu OVA",
-   "progress": 1,
-   "episodes": 2,
-   "score": null,
-   "format": "OVA",
-   "year": 2018,
-   "genres": [
-    "Comedy",
-    "Drama",
-    "Fantasy",
-    "Psychological"
-   ],
-   "url": "https://anilist.co/anime/100049"
   }
  ],
  "repeating": [],
@@ -2878,6 +2862,22 @@
     "Thriller"
    ],
    "url": "https://anilist.co/anime/155783"
+  },
+  {
+   "title": "Re:ZERO -Starting Life in Another World- OVAs",
+   "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu OVA",
+   "progress": 2,
+   "episodes": 2,
+   "score": 9.3,
+   "format": "OVA",
+   "year": 2018,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Psychological"
+   ],
+   "url": "https://anilist.co/anime/100049"
   },
   {
    "title": "Summer Time Rendering",
