@@ -1,25 +1,40 @@
 {
  "user": "LayEyzie",
- "updated": "2026-12-26 00:53",
+ "updated": "2026-12-26 02:44",
  "current": [
   {
-   "title": "Re:ZERO -Starting Life in Another World-",
-   "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu",
-   "progress": 23,
-   "episodes": 25,
+   "title": "Re:ZERO -Starting Life in Another World- Season 2",
+   "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season",
+   "progress": 0,
+   "episodes": 13,
    "score": null,
    "format": "TV",
-   "year": 2016,
+   "year": 2020,
    "genres": [
     "Action",
     "Adventure",
     "Drama",
     "Fantasy",
     "Psychological",
-    "Romance",
     "Thriller"
    ],
-   "url": "https://anilist.co/anime/21355"
+   "url": "https://anilist.co/anime/108632"
+  },
+  {
+   "title": "Re:ZERO -Starting Life in Another World- OVAs",
+   "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu OVA",
+   "progress": 1,
+   "episodes": 2,
+   "score": null,
+   "format": "OVA",
+   "year": 2018,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Psychological"
+   ],
+   "url": "https://anilist.co/anime/100049"
   }
  ],
  "repeating": [],
@@ -2735,6 +2750,25 @@
     "Fantasy"
    ],
    "url": "https://anilist.co/anime/182255"
+  },
+  {
+   "title": "Re:ZERO -Starting Life in Another World-",
+   "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu",
+   "progress": 25,
+   "episodes": 25,
+   "score": 9.8,
+   "format": "TV",
+   "year": 2016,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Psychological",
+    "Romance",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/21355"
   },
   {
    "title": "Call of the Night Season 2",

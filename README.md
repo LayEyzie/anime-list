@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-26 00:53 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-26 02:44 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -11,9 +11,10 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - Jeśli po ponownym pobraniu nadal nie ma zmian, powiedz użytkownikowi, że lista odświeża się co godzinę (zdarza się opóźnienie) i że może wymusić odświeżenie: github.com/LayEyzie/anime-list, zakładka Actions, przycisk Run workflow. Zasugeruj też sprawdzenie, czy pozycja na AniList nie jest oznaczona jako prywatna.
 - Przy polecaniu nie proponuj tytułów z sekcji Obejrzane ani Porzucone i bierz pod uwagę oceny użytkownika.
 
-## Oglądam teraz (1)
+## Oglądam teraz (2)
 
-- **Re:ZERO -Starting Life in Another World-** (Re:Zero kara Hajimeru Isekai Seikatsu) — TV; 2016; obejrzane odc.: 23/25; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Romance, Thriller
+- **Re:ZERO -Starting Life in Another World- Season 2** (Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season) — TV; 2020; obejrzane odc.: 0/13; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Thriller
+- **Re:ZERO -Starting Life in Another World- OVAs** (Re:Zero kara Hajimeru Isekai Seikatsu OVA) — OVA; 2018; obejrzane odc.: 1/2; gatunki: Comedy, Drama, Fantasy, Psychological
 
 ## Oglądam ponownie (0)
 
@@ -193,7 +194,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Knights of Sidonia: Love Woven in the Stars** (Sidonia no Kishi: Ai Tsumugu Hoshi) — MOVIE; 2021; obejrzane odc.: 0/1; gatunki: Action, Drama, Mecha, Sci-Fi
 - **Sidonia no Kishi Movie** — MOVIE; 2015; obejrzane odc.: 0/1; gatunki: Action, Fantasy, Mecha, Sci-Fi, Supernatural
 
-## Obejrzane (115)
+## Obejrzane (116)
 
 - **86 EIGHTY-SIX** (86: Eighty Six) — TV; 2021; 11 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
 - **86 EIGHTY-SIX Part 2** (86: Eighty Six Part 2) — TV; 2021; 12 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
@@ -205,6 +206,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Rascal Does Not Dream of Bunny Girl Senpai** (Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai) — TV; 2018; 13 odc.; moja ocena: 10/10; gatunki: Comedy, Drama, Mystery, Psychological, Romance, Supernatural
 - **Your Name.** (Kimi no Na wa.) — MOVIE; 2016; 1 odc.; moja ocena: 10/10; gatunki: Drama, Romance, Supernatural
 - **Frieren: Beyond Journey’s End Season 2** (Sousou no Frieren 2nd Season) — TV; 2026; 10 odc.; moja ocena: 9.8/10; gatunki: Adventure, Drama, Fantasy
+- **Re:ZERO -Starting Life in Another World-** (Re:Zero kara Hajimeru Isekai Seikatsu) — TV; 2016; 25 odc.; moja ocena: 9.8/10; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Romance, Thriller
 - **Call of the Night Season 2** (Yofukashi no Uta Season 2) — TV; 2025; 12 odc.; moja ocena: 9.5/10; gatunki: Comedy, Psychological, Romance, Slice of Life, Supernatural
 - **DARLING in the FRANXX** (Darling in the Franxx) — TV; 2018; 24 odc.; moja ocena: 9.5/10; gatunki: Action, Drama, Mecha, Psychological, Romance, Sci-Fi
 - **Lycoris Recoil** — TV; 2022; 13 odc.; moja ocena: 9.5/10; gatunki: Action, Slice of Life
