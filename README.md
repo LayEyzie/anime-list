@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-26 22:42 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-27 01:00 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -13,7 +13,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 ## Oglądam teraz (1)
 
-- **Re:ZERO -Starting Life in Another World- Season 2** (Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season) — TV; 2020; obejrzane odc.: 0/13; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Thriller
+- **Re:ZERO -Starting Life in Another World- Season 2** (Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season) — TV; 2020; obejrzane odc.: 3/13; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Thriller
 
 ## Oglądam ponownie (0)
 
