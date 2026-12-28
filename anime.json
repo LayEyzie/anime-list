@@ -1,11 +1,11 @@
 {
  "user": "LayEyzie",
- "updated": "2026-12-28 04:16",
+ "updated": "2026-12-28 08:59",
  "current": [
   {
    "title": "Re:ZERO -Starting Life in Another World- Season 2 Part 2",
    "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season Part 2",
-   "progress": 2,
+   "progress": 4,
    "episodes": 12,
    "score": null,
    "format": "TV",
@@ -20,24 +20,6 @@
     "Thriller"
    ],
    "url": "https://anilist.co/anime/119661"
-  },
-  {
-   "title": "Re:ZERO -Starting Life in Another World- Season 2",
-   "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season",
-   "progress": 13,
-   "episodes": 13,
-   "score": null,
-   "format": "TV",
-   "year": 2020,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Fantasy",
-    "Psychological",
-    "Thriller"
-   ],
-   "url": "https://anilist.co/anime/108632"
   }
  ],
  "repeating": [],
@@ -2850,6 +2832,24 @@
     "Slice of Life"
    ],
    "url": "https://anilist.co/anime/179706"
+  },
+  {
+   "title": "Re:ZERO -Starting Life in Another World- Season 2",
+   "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season",
+   "progress": 13,
+   "episodes": 13,
+   "score": 9.5,
+   "format": "TV",
+   "year": 2020,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Psychological",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/108632"
   },
   {
    "title": "Solo Leveling Season 2 -Arise from the Shadow-",
