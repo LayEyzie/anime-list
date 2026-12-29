@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-29 03:20 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-29 05:55 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -13,7 +13,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 ## Oglądam teraz (1)
 
-- **Re:ZERO -Starting Life in Another World- Season 2 Part 2** (Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season Part 2) — TV; 2021; obejrzane odc.: 9/12; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Romance, Thriller
+- **Re:ZERO -Starting Life in Another World- Season 3** (Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season) — TV; 2024; obejrzane odc.: 0/16; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Romance, Thriller
 
 ## Oglądam ponownie (0)
 
@@ -194,7 +194,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Knights of Sidonia: Love Woven in the Stars** (Sidonia no Kishi: Ai Tsumugu Hoshi) — MOVIE; 2021; obejrzane odc.: 0/1; gatunki: Action, Drama, Mecha, Sci-Fi
 - **Sidonia no Kishi Movie** — MOVIE; 2015; obejrzane odc.: 0/1; gatunki: Action, Fantasy, Mecha, Sci-Fi, Supernatural
 
-## Obejrzane (118)
+## Obejrzane (119)
 
 - **86 EIGHTY-SIX** (86: Eighty Six) — TV; 2021; 11 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
 - **86 EIGHTY-SIX Part 2** (86: Eighty Six Part 2) — TV; 2021; 12 odc.; moja ocena: 10/10; gatunki: Action, Drama, Mecha, Sci-Fi
@@ -207,6 +207,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **Your Name.** (Kimi no Na wa.) — MOVIE; 2016; 1 odc.; moja ocena: 10/10; gatunki: Drama, Romance, Supernatural
 - **Frieren: Beyond Journey’s End Season 2** (Sousou no Frieren 2nd Season) — TV; 2026; 10 odc.; moja ocena: 9.8/10; gatunki: Adventure, Drama, Fantasy
 - **Re:ZERO -Starting Life in Another World-** (Re:Zero kara Hajimeru Isekai Seikatsu) — TV; 2016; 25 odc.; moja ocena: 9.8/10; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Romance, Thriller
+- **Re:ZERO -Starting Life in Another World- Season 2 Part 2** (Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season Part 2) — TV; 2021; 12 odc.; moja ocena: 9.8/10; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Romance, Thriller
 - **Call of the Night Season 2** (Yofukashi no Uta Season 2) — TV; 2025; 12 odc.; moja ocena: 9.5/10; gatunki: Comedy, Psychological, Romance, Slice of Life, Supernatural
 - **DARLING in the FRANXX** (Darling in the Franxx) — TV; 2018; 24 odc.; moja ocena: 9.5/10; gatunki: Action, Drama, Mecha, Psychological, Romance, Sci-Fi
 - **Lycoris Recoil** — TV; 2022; 13 odc.; moja ocena: 9.5/10; gatunki: Action, Slice of Life

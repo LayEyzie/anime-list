@@ -1,15 +1,15 @@
 {
  "user": "LayEyzie",
- "updated": "2026-12-29 03:20",
+ "updated": "2026-12-29 05:55",
  "current": [
   {
-   "title": "Re:ZERO -Starting Life in Another World- Season 2 Part 2",
-   "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season Part 2",
-   "progress": 9,
-   "episodes": 12,
+   "title": "Re:ZERO -Starting Life in Another World- Season 3",
+   "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season",
+   "progress": 0,
+   "episodes": 16,
    "score": null,
    "format": "TV",
-   "year": 2021,
+   "year": 2024,
    "genres": [
     "Action",
     "Adventure",
@@ -19,7 +19,7 @@
     "Romance",
     "Thriller"
    ],
-   "url": "https://anilist.co/anime/119661"
+   "url": "https://anilist.co/anime/163134"
   }
  ],
  "repeating": [],
@@ -2769,6 +2769,25 @@
     "Thriller"
    ],
    "url": "https://anilist.co/anime/21355"
+  },
+  {
+   "title": "Re:ZERO -Starting Life in Another World- Season 2 Part 2",
+   "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season Part 2",
+   "progress": 12,
+   "episodes": 12,
+   "score": 9.8,
+   "format": "TV",
+   "year": 2021,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Psychological",
+    "Romance",
+    "Thriller"
+   ],
+   "url": "https://anilist.co/anime/119661"
   },
   {
    "title": "Call of the Night Season 2",
