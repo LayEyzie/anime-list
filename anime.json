@@ -1,11 +1,11 @@
 {
  "user": "LayEyzie",
- "updated": "2026-12-30 03:12",
+ "updated": "2026-12-30 08:50",
  "current": [
   {
    "title": "Re:ZERO -Starting Life in Another World- Season 3",
    "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season",
-   "progress": 2,
+   "progress": 7,
    "episodes": 16,
    "score": null,
    "format": "TV",
@@ -228,6 +228,23 @@
     "Supernatural"
    ],
    "url": "https://anilist.co/anime/5081"
+  },
+  {
+   "title": "Berserk of Gluttony",
+   "romaji": "Boushoku no Berserk",
+   "progress": 0,
+   "episodes": 12,
+   "score": null,
+   "format": "TV",
+   "year": 2023,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "url": "https://anilist.co/anime/156039"
   },
   {
    "title": "Beyond the Boundary",

@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-30 03:12 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2026-12-30 08:50 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -13,13 +13,13 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 ## Oglądam teraz (1)
 
-- **Re:ZERO -Starting Life in Another World- Season 3** (Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season) — TV; 2024; obejrzane odc.: 2/16; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Romance, Thriller
+- **Re:ZERO -Starting Life in Another World- Season 3** (Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season) — TV; 2024; obejrzane odc.: 7/16; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Romance, Thriller
 
 ## Oglądam ponownie (0)
 
 - (brak)
 
-## Planuję obejrzeć (161)
+## Planuję obejrzeć (162)
 
 - **5 Centimeters per Second** (Byousoku 5 Centimeter) — MOVIE; 2007; 3 odc.; gatunki: Drama, Romance, Slice of Life
 - **A Certain Scientific Railgun** (Toaru Kagaku no Railgun) — TV; 2009; 24 odc.; gatunki: Action, Fantasy, Sci-Fi
@@ -34,6 +34,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 - **B: The Beginning** — ONA; 2018; 12 odc.; gatunki: Action, Mystery, Psychological, Supernatural, Thriller
 - **Baccano!** — TV; 2007; 13 odc.; gatunki: Action, Mystery, Supernatural
 - **Bakemonogatari** — TV; 2009; 15 odc.; gatunki: Comedy, Drama, Mystery, Psychological, Romance, Supernatural
+- **Berserk of Gluttony** (Boushoku no Berserk) — TV; 2023; 12 odc.; gatunki: Action, Adventure, Drama, Fantasy, Romance
 - **Beyond the Boundary** (Kyoukai no Kanata) — TV; 2013; 12 odc.; gatunki: Action, Drama, Fantasy, Slice of Life, Supernatural
 - **Black Butler** (Kuroshitsuji) — TV; 2008; 24 odc.; gatunki: Action, Comedy, Fantasy, Mystery, Supernatural
 - **Black Clover** — TV; 2017; 170 odc.; gatunki: Action, Adventure, Comedy, Fantasy
