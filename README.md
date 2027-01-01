@@ -1,6 +1,6 @@
 # Lista anime użytkownika LayEyzie (AniList)
 
-Ostatnia aktualizacja: 2026-12-31 23:11 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
+Ostatnia aktualizacja: 2027-01-01 01:22 (czas polski). Źródło: https://anilist.co/user/LayEyzie/animelist
 
 Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
@@ -13,7 +13,7 @@ Oceny są w skali 1–10; brak oceny = jeszcze nie ocenione.
 
 ## Oglądam teraz (1)
 
-- **Re:ZERO -Starting Life in Another World- Season 3** (Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season) — TV; 2024; obejrzane odc.: 9/16; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Romance, Thriller
+- **Re:ZERO -Starting Life in Another World- Season 3** (Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season) — TV; 2024; obejrzane odc.: 10/16; gatunki: Action, Adventure, Drama, Fantasy, Psychological, Romance, Thriller
 
 ## Oglądam ponownie (0)
 
